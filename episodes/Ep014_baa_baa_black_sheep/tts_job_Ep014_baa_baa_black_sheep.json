@@ -1,0 +1,146 @@
+{
+ "engine": "fish",
+ "model": "s2.1-pro-free",
+ "lines": [
+  {
+   "id": "h1",
+   "text": "[cheerful, excited little child] ब्ररर… सर्दी!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "h2",
+   "text": "[warm, gentle storyteller for small children] मैं-मैं!",
+   "voice": "12fe929771554f0085fc1525cd99f5d8"
+  },
+  {
+   "id": "v1",
+   "text": "[cheerful, excited little child] मैं-मैं काली भेड़, ऊन है क्या पास?",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "v2",
+   "text": "[warm, gentle storyteller for small children] हाँ जी, हाँ जी, तीन थैले ख़ास!",
+   "voice": "12fe929771554f0085fc1525cd99f5d8"
+  },
+  {
+   "id": "v3",
+   "text": "[warm, gentle storyteller for small children] एक दादा को, एक दादी को,",
+   "voice": "12fe929771554f0085fc1525cd99f5d8"
+  },
+  {
+   "id": "v4",
+   "text": "[warm, gentle storyteller for small children] एक मुन्ने को, जो रहता पास!",
+   "voice": "12fe929771554f0085fc1525cd99f5d8"
+  },
+  {
+   "id": "m0",
+   "text": "[squeaky, playful, fast little voice] Wool! Wool!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "e1_a",
+   "text": "[happy children cheering together] Baa, baa, black sheep, have you any wool?",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "e1_b",
+   "text": "[happy children cheering together] Baa, baa, black sheep, have you any wool?",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "e2_a",
+   "text": "[happy children cheering together] Yes sir, yes sir, three bags full!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "e2_b",
+   "text": "[happy children cheering together] Yes sir, yes sir, three bags full!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "e3_a",
+   "text": "[happy children cheering together] One for the master, one for the dame,",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "e3_b",
+   "text": "[happy children cheering together] One for the master, one for the dame,",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "e4a_a",
+   "text": "[happy children cheering together] and one for the little boy",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "e4a_b",
+   "text": "[happy children cheering together] and one for the little boy",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "e4b_a",
+   "text": "[happy children cheering together] who lives down the lane!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "e4b_b",
+   "text": "[happy children cheering together] who lives down the lane!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "t1",
+   "text": "[cheerful, excited little child] और मेरे लिए?",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "t2",
+   "text": "[warm, gentle storyteller for small children] झट-झट! चौथा थैला!",
+   "voice": "12fe929771554f0085fc1525cd99f5d8"
+  },
+  {
+   "id": "m1",
+   "text": "[squeaky, playful, fast little voice] मेरी टोपी! मेरी टोपी!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "t3",
+   "text": "[cheerful, excited little child] धन्यवाद, ऊनी!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "t4_a",
+   "text": "[happy children cheering together] Thank you, Oonie!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "t4_b",
+   "text": "[happy children cheering together] Thank you, Oonie!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "d1",
+   "text": "[cheerful, excited little child] एक, दो, तीन, चार!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "d2_a",
+   "text": "[happy children cheering together] One, two, three, four!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "d2_b",
+   "text": "[happy children cheering together] One, two, three, four!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "g1",
+   "text": "[cheerful, excited little child] कल फिर मिलेंगे!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "g2",
+   "text": "[squeaky, playful, fast little voice] Tomorrow! Tomorrow!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  }
+ ]
+}

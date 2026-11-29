@@ -1,0 +1,7 @@
+# Ep14 — Stage 7 Music & sound plan
+- Song: music_gm.make_song seed **47**, prog_id **1**, 120 bpm (beat 0.5 s), C major; xylophone lead (Golu theme colour) + glockenspiel sparkles + nylon guitar + acoustic bass + light kit. ORIGINAL melody generated from chord tones — deliberately NOT the traditional 'Twinkle / Ah! vous dirai-je, maman' tune that Baa Baa Black Sheep is usually sung to, and not any channel's arrangement.
+- Music sits at 70% under the cold hook until Oonie pops up (opens on the POP), holds its breath (40%) under the big 'झट-झट' shake, then opens for the pom-pom + thank-you (finale lift on 'धन्यवाद').
+- Chimes (glockenspiel) on: Oonie's pop, Mithu's hat, thank-you, recap.
+- Voices on top: music ducks up to 60% under voice; kids' chorus +3.5 dB; SFX 0.12–0.3; mix loudnorm −14 LUFS, TP −1.
+- SFX (bundled HyperFrames/Pixabay only): whoosh-short wind + click-soft teeth-chatter on every shiver; boing (pitched pop + soft bass) on the pop-up; whoosh-short + pop for every puff→sack; click-soft on 'तुम?'; pops on every badge flash in the English verse and the 1-2-3-4 recap; riser → whoosh → boing for the big shake + sack 4; pop + sparkle for the hat; chime on thank-you; whoosh-short on exits. Full list with seconds in sfx_cues.json.
+- Event times (s): {"pop": 2.84, "s1": 9.51, "s2": 10.36, "s3": 11.6, "you": 12.48, "e1": 15.21, "t1": 29.35, "shake": 30.42, "s4": 31.93, "hat": 32.67, "thanks": 35.08, "recap": 38.63, "bye": 45.07, "exit": 46.68, "DUR": 49.75}

@@ -1,0 +1,4 @@
+# Ep15 animation & build
+- src/gen_episode.py (from Ep13 rigs + Ep7 kitchen), src/timing.py, src/audio.py. `hyperframes check`: 0 errors (warnings: file size/sub-composition structure as in every episode; contrast fixed by darkening orange/green card colours).
+- Style-frame iterations (snapshots): v1 black carrot bar (filter + rotate 180) and carrots stuck in the air (rotation+svgOrigin on the same group as x/y) and pea face drifting to Golu's trunk (scale+svgOrigin on a translated group) → fixed with #crK/#crrK split, filter outside rotations, pea face fades without scale. v2 characters too small → base camera 1.22× (origin 500,1640), close-up 1.6×, payoff 1.42×; Bunny moved to x 830 so her face stays left of the Shorts buttons.
+- Acting: every mood change is a take (anticipation lean → swing → settle; worried face holds 8 s; breath 1.4 s; reactions held). Ears/arms offset; blinks offset per character every ~3.1 s.
