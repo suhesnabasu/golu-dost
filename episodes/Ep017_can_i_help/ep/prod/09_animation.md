@@ -1,0 +1,4 @@
+# Ep 17 — Animation & build (Stage 9)
+- gen_episode.py (built from Ep14's meadow + Ep15's Bunny/worry rigs) → index.html, one GSAP timeline, all finite repeats; lip-sync = pre-drawn mouths toggled by opacity with svgOrigin (Golu "-62 -314", Oonie "0 82", Bunny "0 -204"); kids' chorus drives Golu's and Bunny's mouths.
+- Acting: anticipation squash before Bunny's jumps, offset ears (never in unison), held reactions, blinks offset per character every 3.3 s, idle breathing/bob on beat.
+- `hyperframes check`: 0 errors. Snapshots at every shot change reviewed; fixes made in build: Oonie hidden in frame 1 (set head up at t=0), spinning mitten rendered black under f3d (filter removed from the rotating group), push-in cut Oonie's ear (1.55× → 1.4×, origin 950), caught mitten covered Golu's eye (now held sideways right of the face).

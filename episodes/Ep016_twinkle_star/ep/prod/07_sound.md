@@ -1,0 +1,7 @@
+# Ep16 — Stage 7 Music & sound plan
+- Song: music_gm.make_song seed **59**, prog_id **2**, 120 bpm (beat 0.5 s), C major; xylophone lead (Golu theme colour) + glockenspiel sparkles + nylon guitar + acoustic bass + light kit. ORIGINAL melody generated from chord tones — deliberately NOT the "Ah! vous dirai-je, maman" / Twinkle tune, and not any channel's arrangement.
+- Shape: bright from the first frame (the TING), music holds its breath (45%) while Golu reaches up for the star, then opens on the wink; finale lift on the together-recap "तारा, चाँद, आसमान!"; soft tail into the loop.
+- Glockenspiel chimes on: star pop (0.1 s), moon wakes, Mithu's hat, counting.
+- Voices on top: music ducks to ~40% under voice; kids' chorus +3.5 dB; SFX 0.14–0.3; mix loudnorm −14 LUFS, TP −1.
+- SFX (bundled HyperFrames/Pixabay only): sparkle+pop on the star pop (TING), boing on Oonie's pop-up, sparkle+pop when the moon opens its eyes, whoosh-short + sparkle on the tilt up to the sky, pings on the diamond glints, riser under the reach, sparkle + ping on the wink, whoosh-short + pop + sparkle for the falling sparkle → Mithu's hat, chime on the recap, pops on each recap word and on each counted star, click-soft on "तुम भी गिनना!", whoosh-short on the exit, a last sparkle on the loop. Full list with seconds in sfx_cues.json.
+- Event times (s): {"ting": 0.1, "pop": 2.62, "moon": 7.18, "sky": 11.3, "wink": 33.74, "fall": 34.09, "hat": 35.35, "exit": 50.52, "DUR": 52.0}
