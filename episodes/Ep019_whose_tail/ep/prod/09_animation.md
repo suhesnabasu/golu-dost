@@ -1,0 +1,4 @@
+# Ep19 animation & build
+gen_episode.py (Ep13 riddle engine) → index.html: template GOLU v2 + Bunny v2 + Mithu, NEW haystack, squirrel/puppy/peacock heads (clip under the hay line), tails clipped above the hay shoulder (y<1430) rising/sinking in y, peacock fan = 9 feathers opened with attr-transform rotate tweens (no svgOrigin), Mithu hat #12.
+Acting: Golu giggle wobble + ear flick, kind head-shake, trunk points (+30…+38° = right), happy hops with offset arms, no-no trunk wag; Bunny zoom/overshoot, ✗ sad, paw-up wait, stars; Mithu looks back at his own tail, talks twice per line; animals wiggle (transformOrigin 50% 100%).
+hyperframes check: 0 errors (2 contrast warnings on the small badge/pill text — accepted). Snapshots 0.3–58.6 s reviewed: first pass tails invisible (behind the hay) → re-staged upward; hat lowered + enlarged; squirrel tail redrawn as glossy fluffy lobes.

@@ -1,0 +1,22 @@
+# Ep 18 — Storyboard & shot list (1080×1920, one continuous set; camera = #cam/#punch moves inside the set)
+
+Fixed positions (screen direction never changes): Pari (x≈110) and Chintu (x≈300) LEFT on the ghat, Golu (x≈520) centre-left, the fish's spot RIGHT at x≈790 (waterline y≈1330), Mithu upper-left on the peepal branch, sun upper-right (below the watermark box), series badge top-left, word cards top-centre (y≈400–640). Faces stay above y≈1450 (Shorts caption zone) and left of x≈900 (Shorts buttons).
+Base framing = wide 1.06 punch (origin 50% 60%). Times are approximate and get re-timed to the real Fish durations in 08_voices.md / timing.json.
+
+| # | time | framing / camera | on screen + acting | text card | SFX / music |
+|---|---|---|---|---|---|
+| 1 | 0.0–2.0 | wide, punch 1.12→1.06 on the splash | frame 1: still water, one ripple at the fish spot, all three look at it. 0.1 s SPLASH: fish leaps out of the ripple (stretch on take-off, arc up to y≈950, spin ½, squash on re-entry), splash crown + droplets; Golu's ears flap (offset L/R), happy eyes on "वाह!" | छपाक! / SPLASH! (by 0.5 s) | splash = pop + whoosh-short + sparkle; Golu theme intro |
+| 2 | 2.0–4.6 | slow push 1.06→1.1 toward the fish | fish pops up to the waterline and BOWS (crown sparkle); Golu's trunk points at her (−22°); kids lean in, pupils on the fish | मछली / Fish | pop on card, ping on the crown |
+| 3 | 4.6–6.4 | hold | Mithu talks (head bob, jaw ×2), "Fish! Fish!" — the EN line pulses twice | (Fish ×2 pulse) | — |
+| 4 | 6.4–9.6 | ease back to 1.06 | Golu's trunk sweeps across the pond; 3 ripple rings open in sequence L→R; lily pads bob | पानी / Water | whoosh-short on the sweep, 3 soft pings |
+| 5 | 9.6–11.0 | hold | Mithu "Water! Water!", wing flap | (Water ×2) | — |
+| 6 | verse 1 | wide, beat pulses on each line start | everybody sways on the beat (Golu body, kids offset +.25 s); v1: fish rises, crown sparkle, tail wag; v2: kids sing (mouths), fish swims a small loop | मछली जल की रानी है / Fish is the queen of the water | pops on line starts |
+| 7 | v3 | push 1.06→1.12 on Golu+fish | Golu's trunk reaches −40° toward the fish (stops ABOVE the rail, body upright) → fish O-mouth, "bloop" dive under, bubbles → Golu "oops" (look down, ears droop), trunk back to 0 | डर जाएगी / She'll get shy & hide | bloop = low pop, bubbles = 3 tiny pops; music dips |
+| 8 | v4 | ease back | kids wave (Pari armR, Chintu armL, offset), Golu waves trunk gently, the fish peeks up and SMILES (grin) | दूर से देखो / Look from far away | sparkle on the smile |
+| 9 | verse 2 (EN) | wide, small pulses | kids sing on screen (mouths), sway; e1 fish small leap; e2 ripples sparkle; e3 kids "oh!" both arms up, fish ducks briefly (shy, O); e4 everybody waves, fish happy eyes | मछली रानी / Little fish, the water queen → पानी / Water → हाथ हिलाओ! / Wave hello! | pops on cards |
+| 10 | twist | wide | Golu: "नमस्ते, मछली रानी!" gentle trunk wave; fish winks + grins; kids "छपाक! छपाक!" — fish DOUBLE leap (two arcs), the 2nd splash flips a pink lotus petal high in a lazy zig-zag arc… onto Mithu's head (hat #11, drop-in) | नमस्ते! / Hello! → छपाक! छपाक! / SPLASH! SPLASH! → मेरी टोपी! / My hat! | 2 splashes, whoosh-short on the petal flight, pop + sparkle on landing |
+| 11 | lesson | push to 1.1 on Golu | Golu happy closed eyes, trunk gently down; kids nod; fish twirls once in the water (ripple ring) | पानी में रहने दो! / Let her stay in the water! | chime |
+| 12 | count | wide | 3 baby fish pop up one by one at x 700/800/900 next to the queen (who moves aside to x≈620?) — NO: queen stays at 790 raised; babies peek at 660/760/880 below her; number badges 1-2-3 above them; Golu's pupils follow 1→2→3; kids' line flashes each badge again | एक · दो · तीन / One · Two · Three | sparkle + pop per baby, pops on flashes |
+| 13 | bye + loop | wide → punch 1.12 into the loop | Golu waves trunk to the viewer, kids wave; Mithu "Tomorrow! Tomorrow!" — babies + queen dive one by one (ripples), Mithu's petal blows off at the very end, water goes still with one ripple; all look at the fish spot = frame 1 | कल फिर मिलेंगे! / See you tomorrow! | whoosh-short, soft tail into the loop |
+
+Continuity checks: Golu always centre-left facing front, trunk curls right toward the fish; kids never cross Golu; the fish always enters/leaves the water at the same spot (ripple marks it); the railing is visible in every frame.

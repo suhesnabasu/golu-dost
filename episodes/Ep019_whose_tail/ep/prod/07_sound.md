@@ -1,0 +1,3 @@
+# Ep19 music & sound
+- Song: music_gm.make_song(seed=71, prog_id=2, 120 bpm, C major family), chimes on r1/b2b/r3/k2, finale at k2; Golu theme motif via make_song intro/finale. Music dips to 0.4 in the three thinking pauses (c1→r1, c2→b2b, c3→r3); ducks 70% under voices; mix loudnorm −14 LUFS (measured −14.3).
+- SFX (bundled Pixabay set, 0.2–0.35): whoosh-short at the hook, each riddle start and the loop; whoosh on Bunny's zoom; impact-bass-1 + click-soft on the wrong guess; pop on tail curl / train; 4 click-soft ticks = puppy wag; riser (1.45 s) into the peacock fan + sparkle; sparkles on answers and facts; pop on the hat; 3 pops on the recap pills; chime on "कल फिर मिलेंगे!". Cue list: sfx_cues.json.

@@ -1,0 +1,9 @@
+# Ep19 storyboard (re-timed to real voice durations, DUR 58.75 s)
+One locked wide shot (world shifted up 170 px; faces above the Shorts caption zone), camera = #punch punch-ins on every new word, 1.07 push on the peacock reveal.
+- 0–3.8 HOOK: hay rustles + straw puff, fluffy squirrel tail rises out of the hay's left shoulder and swishes; Golu giggles (happy eyes, wobble, trunk curls) → card किसकी पूँछ? / Whose tail? → trunk points at the tail.
+- 3.8–15.1 RIDDLE 1: Bunny zooms in from the left, "बिल्ली!" → ✗ + sad mouth; Golu shakes head kindly, trunk points, tail curls; ? bubble pause; tail sinks, squirrel head pops over the hay → गिलहरी card, Golu hop + arm; Mithu ×2; chorus; tail-blanket wraps round the squirrel (eyes close cosily) + card पूँछ = कंबल.
+- 15.4–29.4 RIDDLE 2: short tail wags fast; Bunny starts, stops, paw up "मेरी बारी?"; Golu "हाँ, बनी! पूँछ हिल रही है…"; pause; Bunny "पिल्ला!" (happy eyes + stars, double hop); puppy pops, tongue on "भौं-भौं!"; शाबाश, बनी! card + Golu arm; Mithu ×2; chorus; puppy + Golu wiggle together (wag card).
+- 29.7–44.9 RIDDLE 3: long green feather train rises diagonally; Mithu twists to his own tail "मेरी पूँछ!"; Golu chuckles with him, trunk follows the train; pause + riser; train sinks, 9-feather fan opens over the hay with the peacock head → मोर card; both arms up (offset); Mithu ×2; chorus; fan shimmers wider (पंख = पंखा); one feather floats down onto Mithu → "मेरी टोपी!".
+- 44.9–49.7 LESSON: squirrel tail peeks again; Golu faces the viewer, trunk no-no wag; card देखो, खींचो मत! / Look, don't pull!; kids chorus.
+- 49.7–54.5 RECAP: squirrel → puppy → peacock heads pop one by one with 3 pills; trunk points; kids "Squirrel, puppy, peacock!".
+- 54.5–end BYE: कल फिर मिलेंगे! card, trunk wave; Mithu "Tomorrow!"; Bunny zooms out, hat off, hay rustles + squirrel tail rises = frame 1 (loop).
