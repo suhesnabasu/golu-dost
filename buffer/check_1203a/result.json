@@ -1,0 +1,929 @@
+{
+ "job": "check_1203a",
+ "results": [],
+ "raw": [
+  [
+   200,
+   {
+    "data": {
+     "__type": {
+      "fields": [
+       {
+        "name": "account",
+        "args": []
+       },
+       {
+        "name": "assets",
+        "args": [
+         {
+          "name": "after",
+          "type": {
+           "name": "String",
+           "kind": "SCALAR",
+           "ofType": null
+          }
+         },
+         {
+          "name": "first",
+          "type": {
+           "name": "Int",
+           "kind": "SCALAR",
+           "ofType": null
+          }
+         },
+         {
+          "name": "input",
+          "type": {
+           "name": null,
+           "kind": "NON_NULL",
+           "ofType": {
+            "name": "AssetsInput"
+           }
+          }
+         }
+        ]
+       },
+       {
+        "name": "dailyPostingLimits",
+        "args": [
+         {
+          "name": "input",
+          "type": {
+           "name": null,
+           "kind": "NON_NULL",
+           "ofType": {
+            "name": "DailyPostingLimitsInput"
+           }
+          }
+         }
+        ]
+       },
+       {
+        "name": "channel",
+        "args": [
+         {
+          "name": "input",
+          "type": {
+           "name": null,
+           "kind": "NON_NULL",
+           "ofType": {
+            "name": "ChannelInput"
+           }
+          }
+         }
+        ]
+       },
+       {
+        "name": "channels",
+        "args": [
+         {
+          "name": "input",
+          "type": {
+           "name": null,
+           "kind": "NON_NULL",
+           "ofType": {
+            "name": "ChannelsInput"
+           }
+          }
+         }
+        ]
+       },
+       {
+        "name": "aggregatedPostMetrics",
+        "args": [
+         {
+          "name": "input",
+          "type": {
+           "name": null,
+           "kind": "NON_NULL",
+           "ofType": {
+            "name": "AggregatedPostMetricsInput"
+           }
+          }
+         }
+        ]
+       },
+       {
+        "name": "snippets",
+        "args": [
+         {
+          "name": "after",
+          "type": {
+           "name": "String",
+           "kind": "SCALAR",
+           "ofType": null
+          }
+         },
+         {
+          "name": "first",
+          "type": {
+           "name": "Int",
+           "kind": "SCALAR",
+           "ofType": null
+          }
+         },
+         {
+          "name": "input",
+          "type": {
+           "name": null,
+           "kind": "NON_NULL",
+           "ofType": {
+            "name": "SnippetsInput"
+           }
+          }
+         }
+        ]
+       },
+       {
+        "name": "collaborationNotes",
+        "args": [
+         {
+          "name": "after",
+          "type": {
+           "name": "String",
+           "kind": "SCALAR",
+           "ofType": null
+          }
+         },
+         {
+          "name": "first",
+          "type": {
+           "name": "Int",
+           "kind": "SCALAR",
+           "ofType": null
+          }
+         },
+         {
+          "name": "input",
+          "type": {
+           "name": null,
+           "kind": "NON_NULL",
+           "ofType": {
+            "name": "CollaborationNotesInput"
+           }
+          }
+         }
+        ]
+       },
+       {
+        "name": "post",
+        "args": [
+         {
+          "name": "input",
+          "type": {
+           "name": null,
+           "kind": "NON_NULL",
+           "ofType": {
+            "name": "PostInput"
+           }
+          }
+         }
+        ]
+       },
+       {
+        "name": "posts",
+        "args": [
+         {
+          "name": "after",
+          "type": {
+           "name": "String",
+           "kind": "SCALAR",
+           "ofType": null
+          }
+         },
+         {
+          "name": "first",
+          "type": {
+           "name": "Int",
+           "kind": "SCALAR",
+           "ofType": null
+          }
+         },
+         {
+          "name": "input",
+          "type": {
+           "name": null,
+           "kind": "NON_NULL",
+           "ofType": {
+            "name": "PostsInput"
+           }
+          }
+         }
+        ]
+       },
+       {
+        "name": "contentItem",
+        "args": [
+         {
+          "name": "input",
+          "type": {
+           "name": null,
+           "kind": "NON_NULL",
+           "ofType": {
+            "name": "ContentItemInput"
+           }
+          }
+         }
+        ]
+       },
+       {
+        "name": "contentItems",
+        "args": [
+         {
+          "name": "after",
+          "type": {
+           "name": "String",
+           "kind": "SCALAR",
+           "ofType": null
+          }
+         },
+         {
+          "name": "first",
+          "type": {
+           "name": "Int",
+           "kind": "SCALAR",
+           "ofType": null
+          }
+         },
+         {
+          "name": "input",
+          "type": {
+           "name": null,
+           "kind": "NON_NULL",
+           "ofType": {
+            "name": "ContentItemsInput"
+           }
+          }
+         }
+        ]
+       },
+       {
+        "name": "tag",
+        "args": [
+         {
+          "name": "input",
+          "type": {
+           "name": null,
+           "kind": "NON_NULL",
+           "ofType": {
+            "name": "TagByIdInput"
+           }
+          }
+         }
+        ]
+       },
+       {
+        "name": "tagsV2",
+        "args": [
+         {
+          "name": "after",
+          "type": {
+           "name": "String",
+           "kind": "SCALAR",
+           "ofType": null
+          }
+         },
+         {
+          "name": "first",
+          "type": {
+           "name": "Int",
+           "kind": "SCALAR",
+           "ofType": null
+          }
+         },
+         {
+          "name": "input",
+          "type": {
+           "name": null,
+           "kind": "NON_NULL",
+           "ofType": {
+            "name": "TagsInput"
+           }
+          }
+         }
+        ]
+       },
+       {
+        "name": "selectableTeamMembers",
+        "args": [
+         {
+          "name": "after",
+          "type": {
+           "name": "String",
+           "kind": "SCALAR",
+           "ofType": null
+          }
+         },
+         {
+          "name": "first",
+          "type": {
+           "name": "Int",
+           "kind": "SCALAR",
+           "ofType": null
+          }
+         },
+         {
+          "name": "input",
+          "type": {
+           "name": null,
+           "kind": "NON_NULL",
+           "ofType": {
+            "name": "SelectableTeamMembersInput"
+           }
+          }
+         }
+        ]
+       },
+       {
+        "name": "instagramAudio",
+        "args": [
+         {
+          "name": "input",
+          "type": {
+           "name": null,
+           "kind": "NON_NULL",
+           "ofType": {
+            "name": "InstagramAudioInput"
+           }
+          }
+         }
+        ]
+       },
+       {
+        "name": "searchInstagramAudio",
+        "args": [
+         {
+          "name": "input",
+          "type": {
+           "name": null,
+           "kind": "NON_NULL",
+           "ofType": {
+            "name": "SearchInstagramAudioInput"
+           }
+          }
+         }
+        ]
+       },
+       {
+        "name": "trendingInstagramAudio",
+        "args": [
+         {
+          "name": "input",
+          "type": {
+           "name": null,
+           "kind": "NON_NULL",
+           "ofType": {
+            "name": "TrendingInstagramAudioInput"
+           }
+          }
+         }
+        ]
+       },
+       {
+        "name": "instagramAudioCatalog",
+        "args": [
+         {
+          "name": "input",
+          "type": {
+           "name": null,
+           "kind": "NON_NULL",
+           "ofType": {
+            "name": "InstagramAudioCatalogInput"
+           }
+          }
+         }
+        ]
+       },
+       {
+        "name": "searchInstagramAudioCatalog",
+        "args": [
+         {
+          "name": "input",
+          "type": {
+           "name": null,
+           "kind": "NON_NULL",
+           "ofType": {
+            "name": "SearchInstagramAudioCatalogInput"
+           }
+          }
+         }
+        ]
+       },
+       {
+        "name": "configuration",
+        "args": [
+         {
+          "name": "input",
+          "type": {
+           "name": null,
+           "kind": "NON_NULL",
+           "ofType": {
+            "name": "ConfigurationInput"
+           }
+          }
+         }
+        ]
+       },
+       {
+        "name": "postTemplate",
+        "args": [
+         {
+          "name": "input",
+          "type": {
+           "name": null,
+           "kind": "NON_NULL",
+           "ofType": {
+            "name": "PostTemplateInput"
+           }
+          }
+         }
+        ]
+       },
+       {
+        "name": "postTemplates",
+        "args": [
+         {
+          "name": "after",
+          "type": {
+           "name": "String",
+           "kind": "SCALAR",
+           "ofType": null
+          }
+         },
+         {
+          "name": "first",
+          "type": {
+           "name": "Int",
+           "kind": "SCALAR",
+           "ofType": null
+          }
+         },
+         {
+          "name": "input",
+          "type": {
+           "name": null,
+           "kind": "NON_NULL",
+           "ofType": {
+            "name": "PostTemplatesInput"
+           }
+          }
+         }
+        ]
+       },
+       {
+        "name": "ideaGroups",
+        "args": [
+         {
+          "name": "input",
+          "type": {
+           "name": null,
+           "kind": "NON_NULL",
+           "ofType": {
+            "name": "IdeaGroupsInput"
+           }
+          }
+         }
+        ]
+       },
+       {
+        "name": "ideas",
+        "args": [
+         {
+          "name": "after",
+          "type": {
+           "name": "String",
+           "kind": "SCALAR",
+           "ofType": null
+          }
+         },
+         {
+          "name": "first",
+          "type": {
+           "name": "Int",
+           "kind": "SCALAR",
+           "ofType": null
+          }
+         },
+         {
+          "name": "input",
+          "type": {
+           "name": null,
+           "kind": "NON_NULL",
+           "ofType": {
+            "name": "IdeasInput"
+           }
+          }
+         }
+        ]
+       }
+      ]
+     }
+    }
+   }
+  ],
+  [
+   200,
+   {
+    "data": {
+     "__type": {
+      "inputFields": [
+       {
+        "name": "filter",
+        "type": {
+         "name": "PostsFiltersInput",
+         "kind": "INPUT_OBJECT",
+         "ofType": null
+        }
+       },
+       {
+        "name": "organizationId",
+        "type": {
+         "name": null,
+         "kind": "NON_NULL",
+         "ofType": {
+          "name": "OrganizationId",
+          "kind": "SCALAR",
+          "ofType": null
+         }
+        }
+       },
+       {
+        "name": "sort",
+        "type": {
+         "name": null,
+         "kind": "LIST",
+         "ofType": {
+          "name": null,
+          "kind": "NON_NULL",
+          "ofType": {
+           "name": "PostSortInput"
+          }
+         }
+        }
+       }
+      ]
+     }
+    }
+   }
+  ],
+  [
+   200,
+   {
+    "data": {
+     "__type": {
+      "inputFields": [
+       {
+        "name": "channelIds",
+        "type": {
+         "name": null,
+         "kind": "LIST",
+         "ofType": {
+          "name": null,
+          "kind": "NON_NULL",
+          "ofType": {
+           "name": "ChannelId"
+          }
+         }
+        }
+       },
+       {
+        "name": "dueAt",
+        "type": {
+         "name": "DateTimeComparator",
+         "kind": "INPUT_OBJECT",
+         "ofType": null
+        }
+       },
+       {
+        "name": "dueAtPresence",
+        "type": {
+         "name": "DateTimePresence",
+         "kind": "ENUM",
+         "ofType": null
+        }
+       },
+       {
+        "name": "postTypes",
+        "type": {
+         "name": null,
+         "kind": "LIST",
+         "ofType": {
+          "name": null,
+          "kind": "NON_NULL",
+          "ofType": {
+           "name": "PostType"
+          }
+         }
+        }
+       },
+       {
+        "name": "status",
+        "type": {
+         "name": null,
+         "kind": "LIST",
+         "ofType": {
+          "name": null,
+          "kind": "NON_NULL",
+          "ofType": {
+           "name": "PostStatus"
+          }
+         }
+        }
+       },
+       {
+        "name": "tags",
+        "type": {
+         "name": "TagComparator",
+         "kind": "INPUT_OBJECT",
+         "ofType": null
+        }
+       },
+       {
+        "name": "createdAt",
+        "type": {
+         "name": "DateTimeComparator",
+         "kind": "INPUT_OBJECT",
+         "ofType": null
+        }
+       }
+      ]
+     }
+    }
+   }
+  ],
+  [
+   200,
+   {
+    "data": {
+     "__type": {
+      "fields": [
+       {
+        "name": "id",
+        "type": {
+         "name": null,
+         "kind": "NON_NULL",
+         "ofType": {
+          "name": "PostId"
+         }
+        }
+       },
+       {
+        "name": "allowedActions",
+        "type": {
+         "name": null,
+         "kind": "NON_NULL",
+         "ofType": {
+          "name": null
+         }
+        }
+       },
+       {
+        "name": "assets",
+        "type": {
+         "name": null,
+         "kind": "NON_NULL",
+         "ofType": {
+          "name": null
+         }
+        }
+       },
+       {
+        "name": "author",
+        "type": {
+         "name": "Author",
+         "kind": "OBJECT",
+         "ofType": null
+        }
+       },
+       {
+        "name": "channel",
+        "type": {
+         "name": null,
+         "kind": "NON_NULL",
+         "ofType": {
+          "name": "Channel"
+         }
+        }
+       },
+       {
+        "name": "channelId",
+        "type": {
+         "name": null,
+         "kind": "NON_NULL",
+         "ofType": {
+          "name": "ChannelId"
+         }
+        }
+       },
+       {
+        "name": "channelService",
+        "type": {
+         "name": null,
+         "kind": "NON_NULL",
+         "ofType": {
+          "name": "Service"
+         }
+        }
+       },
+       {
+        "name": "contentItemId",
+        "type": {
+         "name": "ContentItemId",
+         "kind": "SCALAR",
+         "ofType": null
+        }
+       },
+       {
+        "name": "dueAt",
+        "type": {
+         "name": "DateTime",
+         "kind": "SCALAR",
+         "ofType": null
+        }
+       },
+       {
+        "name": "error",
+        "type": {
+         "name": "PostPublishingError",
+         "kind": "OBJECT",
+         "ofType": null
+        }
+       },
+       {
+        "name": "externalLink",
+        "type": {
+         "name": "String",
+         "kind": "SCALAR",
+         "ofType": null
+        }
+       },
+       {
+        "name": "ideaId",
+        "type": {
+         "name": "IdeaId",
+         "kind": "SCALAR",
+         "ofType": null
+        }
+       },
+       {
+        "name": "isCustomScheduled",
+        "type": {
+         "name": null,
+         "kind": "NON_NULL",
+         "ofType": {
+          "name": "Boolean"
+         }
+        }
+       },
+       {
+        "name": "metadata",
+        "type": {
+         "name": "PostMetadata",
+         "kind": "UNION",
+         "ofType": null
+        }
+       },
+       {
+        "name": "metrics",
+        "type": {
+         "name": null,
+         "kind": "LIST",
+         "ofType": {
+          "name": null
+         }
+        }
+       },
+       {
+        "name": "metricsUpdatedAt",
+        "type": {
+         "name": "DateTime",
+         "kind": "SCALAR",
+         "ofType": null
+        }
+       },
+       {
+        "name": "notificationStatus",
+        "type": {
+         "name": "NotificationStatus",
+         "kind": "ENUM",
+         "ofType": null
+        }
+       },
+       {
+        "name": "schedulingType",
+        "type": {
+         "name": "SchedulingType",
+         "kind": "ENUM",
+         "ofType": null
+        }
+       },
+       {
+        "name": "sentAt",
+        "type": {
+         "name": "DateTime",
+         "kind": "SCALAR",
+         "ofType": null
+        }
+       },
+       {
+        "name": "sharedNow",
+        "type": {
+         "name": null,
+         "kind": "NON_NULL",
+         "ofType": {
+          "name": "Boolean"
+         }
+        }
+       },
+       {
+        "name": "shareMode",
+        "type": {
+         "name": null,
+         "kind": "NON_NULL",
+         "ofType": {
+          "name": "ShareMode"
+         }
+        }
+       },
+       {
+        "name": "status",
+        "type": {
+         "name": null,
+         "kind": "NON_NULL",
+         "ofType": {
+          "name": "PostStatus"
+         }
+        }
+       },
+       {
+        "name": "tags",
+        "type": {
+         "name": null,
+         "kind": "NON_NULL",
+         "ofType": {
+          "name": null
+         }
+        }
+       },
+       {
+        "name": "text",
+        "type": {
+         "name": null,
+         "kind": "NON_NULL",
+         "ofType": {
+          "name": "String"
+         }
+        }
+       },
+       {
+        "name": "via",
+        "type": {
+         "name": null,
+         "kind": "NON_NULL",
+         "ofType": {
+          "name": "PostVia"
+         }
+        }
+       },
+       {
+        "name": "createdAt",
+        "type": {
+         "name": null,
+         "kind": "NON_NULL",
+         "ofType": {
+          "name": "DateTime"
+         }
+        }
+       },
+       {
+        "name": "updatedAt",
+        "type": {
+         "name": null,
+         "kind": "NON_NULL",
+         "ofType": {
+          "name": "DateTime"
+         }
+        }
+       }
+      ]
+     }
+    }
+   }
+  ],
+  [
+   200,
+   {
+    "data": {
+     "account": {
+      "organizations": [
+       {
+        "id": "6b03d77b07e3daab80249d82",
+        "name": "My organization"
+       }
+      ]
+     }
+    }
+   }
+  ]
+ ]
+}
