@@ -1,0 +1,27 @@
+# Ep21 Voices — Fish Audio S2.1 Pro via the Drive drop-box
+- Job tts_job_Ep021_sharing_teddy.json uploaded to the public folder (Drive 1PFDLiK1SpbguXsB59Wy7KnXbIwIAilem); the GitHub poller returned all 26 takes in ~3 min (done.txt all "ok"). No Kokoro.
+- Roles fixed per bible: golu/mithu = "Girl kid" voice (Mithu squeaky tag), bunny = "indian girl", kids = 2 takes merged by fish_prep.py.
+- fish_prep.py: trimmed, levelled; durations (s):
+  - h1 (golu): 1.03
+  - h2 (bunny): 1.03
+  - m1 (mithu): 1.92
+  - m2 (mithu): 1.17
+  - s1 (golu): 1.6
+  - s2 (bunny): 1.42
+  - s3 (golu): 1.71
+  - s4 (bunny): 0.81
+  - i1 (golu): 2.24
+  - w1 (golu): 1.92
+  - w2 (mithu): 2.05
+  - k1 (kids): 2.06
+  - b1 (bunny): 0.86
+  - b2 (golu): 2.15
+  - g1 (golu): 2.02
+  - m3 (mithu): 1.63
+  - k2 (kids): 2.35
+  - l1 (golu): 2.42
+  - l2 (kids): 2.83
+  - e1 (golu): 1.85
+  - e2 (golu): 1.39
+  - e3 (kids): 1.32
+- All lines 0.8–2.9 s (no silent file). Bunny speaks fast (b1 0.86 s) — fits her character. Cue sheet + storyboard re-timed to these durations (timing.py → timing.json, DUR 47.5 s).
