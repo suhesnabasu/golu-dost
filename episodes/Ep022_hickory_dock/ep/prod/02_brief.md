@@ -1,0 +1,14 @@
+# Ep 22 — Brief · गोलू की कविता #5 · टिक-टिक घड़ी / Hickory Dickory Dock
+- **Slot:** Sunday 6 Dec 2026, 11:00 IST (rhyme day per GROWTH RULES §4). Evening slot's latest (Ep21) = story/feelings → today = rhyme (गाना), different type. Sunday: YouTube gets this 11:00 episode (+ the Sunday compilation); 18:00 goes IG/FB only.
+- **Title (YT):** टिक-टिक घड़ी ⏰ Hickory Dickory Dock | Hindi & English Rhymes for Kids #shorts
+- **Type:** traditional public-domain rhyme (Hickory Dickory Dock, Tommy Thumb's Pretty Song Book c.1744, no author). Hindi verse = OUR OWN words; English verse = the traditional text (kids' chorus). Melody = our own music_gm (new seed), never the known tune.
+- **Setting:** Golu's KITCHEN on a sunny winter late morning (Ep7/Ep15 kitchen re-lit by day: pale-blue winter sky in the window with soft sun + mist, warm cream walls, teal counter, checked floor). NEW hero prop: a tall glossy wooden pendulum clock बड़ी घड़ी (dome top, big cream face with chubby 12/3/6/9, brass pendulum) standing right of Golu. Old small wall clock removed.
+- **Cast:** Golu (v2, scarf; centre-left), NEW mouse friend **चुनमुन / Chunmun** (tiny, round, lilac-grey, big pink ears, glossy eyes, pink nose, curly tail, no scarf; silent — squeaks are SFX), Mithu on the window sill (left), Pari & Chintu (left, small) sing the kids' lines. Bunny and Oonie rest.
+- **Learning goal:** ऊपर / Up and नीचे / Down; घड़ी / Clock; counting the chimes: एक बजा / One o'clock, दो बजे / Two o'clock.
+- **Emotional beat:** surprise → delight → giggly tickle → pride ("I can go up and down too!").
+- **Running gag:** Mithu's hat #15 — this time the "hat" is alive: Chunmun lands on his head ("मेरी टोपी! मेरी टोपी!") and then hops off waving. Mithu repeats everything twice ("Up! Up!", "Clock! Clock!").
+- **Golu twist:** the clock strikes TWO, Chunmun leaps onto Golu's head and slides down his trunk like a slide ("गुदगुदी!") — only an elephant can do that. Golu is never scared of the mouse (no elephant-fears-mouse trope).
+- **Callback:** Rhymes series #5 (after Ep18 pond); kitchen set from Ep7/Ep15; Mithu's hat list.
+- **Length target:** ~46 s (rhyme Shorts 40–50 s; Ep18 = 46 s).
+- **Hook (0–2 s):** frame 1 = Golu looking up at the tall clock, pendulum swinging, tiny mouse peeking from the mouse-hole. "टिक-टिक… टन!" → ZOOM! the mouse races up the clock.
+- **Loop:** ends with Chunmun back in his hole peeking, Golu looking up at the clock, pendulum swinging = frame 1; last words "टिक… टिक…" style tease via Mithu "Tomorrow! Tomorrow!".

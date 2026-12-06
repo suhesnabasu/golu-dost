@@ -1,0 +1,6 @@
+# Ep23 — Stage 9 Animation & build
+gen_episode.py (Ep21 engine + Ep20 hut/clothes rig) → index.html; timing.py → timing.json; audio.py → assets/song.mp3 + lips.json.
+- World in one wrapper zoomed 1.3× (first snapshot pass: the cast was too small with a half-empty sky); camera #cam (origin 0 0) pushes 1.08 on each riddle spot, 1.16 on Golu for the question (fixed point chosen so Mithu stays below the card).
+- Fixes from snapshot passes: Golu moved left and the carrot spot right (Golu hid the carrot top); hut moved right (nameplate text was cut at the left edge — check error text_box_overflow); Mithu moved onto the visible roof peak; radish shading + lilac stroke (white radish vanished against the sky) and its shoulder raised above the soil; radish flight arc kept below the cards; radish hat clipped to the top dome and raised (first version covered Mithu's eye; a sideways version looked like a blade).
+- Acting: hook tug (lean yoyo, leaves stretch) → slip (trunk/arm fly up) → flop (y drop + squash on #gsq) → worried brows → giggle + hop up; Bunny zoom-stop-paw-wait; offset ears/arms, blinks every 3.2 s (offset per character), Mithu bob + wing, plant sway, cloud drift.
+- `hyperframes check`: 0 errors (warnings = small badge/contrast notes as in earlier episodes).
