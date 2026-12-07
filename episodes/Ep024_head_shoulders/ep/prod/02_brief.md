@@ -1,0 +1,13 @@
+# Ep024 — Brief
+- **Title:** सिर, कंधे, घुटने, पंजे | Head, Shoulders, Knees and Toes
+- **Series badge:** गोलू की कविता #6 · Golu's Rhymes  (Monday = traditional public-domain rhyme day, GROWTH RULES §4)
+- **Type:** गाना — traditional PD rhyme (anonymous, first printed 1912) + body-parts learning (शरीर के अंग). Evening Ep23 = riddle → morning = rhyme ✔
+- **Setting (NEW):** the आंगनवाड़ी / school COURTYARD on a sunny winter morning — morning exercise time. Cream school wall with a window and a sign "आंगनवाड़ी", a neem tree on the left (Mithu's branch), low brick wall with painted handprints, a brass school bell, a chalk rangoli circle on the ground, sunny patch.
+- **Cast:** Golu (centre, winter cap+sweater+yellow mittens from Ep20, scarf on top), Pari (left), Chintu (right), Mithu (tree branch, top-left). (Chunmun stays home this time — keeps the frame uncluttered for the actions.)
+- **Learning goal:** सिर Head · कंधे Shoulders · घुटने Knees · पंजे Toes · आँखें Eyes · कान Ears · मुँह Mouth · नाक Nose — each said ≥3× (Golu Hindi, kids English, fast recap), each lit by a coloured glow ring on Golu's body when named.
+- **Emotional beat:** Golu's clumsy try (can't reach his toes → flops) → joy of moving together → pride ("मेरी नाक… इतनी लम्बी!").
+- **Running gags:** Mithu repeats twice; Mithu's hat #17 = a PAPER BOAT (from the next-hat ideas) blown onto him by Golu's trumpeting trunk; Golu's trunk is his NOSE (twist).
+- **Callbacks:** Rhymes series #6; Golu's winter clothes (Ep20); paper-boat hat idea from Ep20–23 notes.
+- **Length target:** ~45 s (rhyme with two verses + fast round).
+- **Loop:** last frame = Golu bending toward his toes with the "पंजे छुओ" card, the same as frame 1.
+- **Music:** music_gm new seed 79, prog 2, 120 bpm — our own melody (NOT Tavern in the Town / Mulberry Bush).

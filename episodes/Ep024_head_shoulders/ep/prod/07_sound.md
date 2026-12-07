@@ -1,0 +1,99 @@
+# Ep024 — Music & sound plan
+- Song: music_gm.make_song seed 79, prog_id 2, 120 bpm (beat 0.5 s), our own melody (NOT Tavern in the Town / Mulberry Bush); Golu theme motif on intro and finale per make_song; chimes at flop, boat landing, fast round, bye; finale at g3.
+- Character colours: xylophone/bass under Golu, kids' chorus over strummed guitar; music ducks 70% under every voice; music steps back for the flop and the toot.
+- Mix: voices on top, SFX 0.14–0.34, loudnorm −14 LUFS / TP −1 (measured final: −14.5 LUFS, peak −1.2 dBFS).
+
+## Voice cue sheet (start s, dur s)
+- h1 0.20 (2.19)
+- m0 2.54 (1.86)
+- c1 4.60 (1.60)
+- v1 6.45 (3.16)
+- v2 9.71 (1.63)
+- v5 11.44 (3.41)
+- v6 14.95 (2.87)
+- e1 18.12 (3.15)
+- e2 21.37 (1.37)
+- e5 22.84 (2.65)
+- e6 25.59 (3.62)
+- e7 29.31 (1.59)
+- n1 31.20 (2.53)
+- n2 33.83 (1.52)
+- m2 35.45 (2.56)
+- f1 38.31 (0.75)
+- f2 39.16 (0.95)
+- x1 40.21 (2.60)
+- x3 42.91 (2.46)
+- g1 45.72 (1.75)
+- g2 47.57 (1.03)
+- g3 48.85 (2.46)
+- m3 51.41 (2.58)
+
+## Word onsets (karaoke + poses)
+- v1: [6.45, 7.11, 8.07, 8.98]
+- v2: [9.71, 10.68]
+- v5: [11.44, 12.35, 13.22, 14.23]
+- v6: [14.95, 15.55, 16.18, 17.21]
+- e1: [18.12, 18.68, 19.98, 20.83]
+- e2: [21.37, 22.39]
+- e5: [23.1, 23.8, 24.32, 25.21]
+- e6: [25.59, 26.13, 27.51, 28.62]
+- e7: [29.31, 30.34]
+- x1: [40.21, 40.79, 41.4, 42.3]
+- x3: [42.91, 43.59, 44.4, 44.99]
+
+## SFX
+- whoosh-short 1.11 vol 0.2
+- impact-bass-1 1.7 vol 0.34
+- pop 1.72 vol 0.24
+- whoosh-short 4.6 vol 0.22
+- pop 4.72 vol 0.26
+- pop 6.45 vol 0.18
+- click-soft 7.11 vol 0.18
+- pop 8.07 vol 0.18
+- click-soft 8.98 vol 0.18
+- pop 9.71 vol 0.18
+- click-soft 10.68 vol 0.18
+- pop 11.44 vol 0.18
+- click-soft 12.35 vol 0.18
+- pop 13.22 vol 0.18
+- click-soft 14.23 vol 0.18
+- pop 14.95 vol 0.18
+- click-soft 15.55 vol 0.18
+- pop 16.18 vol 0.18
+- click-soft 17.21 vol 0.18
+- pop 18.12 vol 0.18
+- click-soft 18.68 vol 0.18
+- pop 19.98 vol 0.18
+- click-soft 20.83 vol 0.18
+- pop 21.37 vol 0.18
+- click-soft 22.39 vol 0.18
+- pop 23.1 vol 0.18
+- click-soft 23.8 vol 0.18
+- pop 24.32 vol 0.18
+- click-soft 25.21 vol 0.18
+- pop 25.59 vol 0.18
+- click-soft 26.13 vol 0.18
+- pop 27.51 vol 0.18
+- click-soft 28.62 vol 0.18
+- pop 29.31 vol 0.18
+- click-soft 30.34 vol 0.18
+- pop 40.21 vol 0.16
+- click-soft 40.79 vol 0.16
+- pop 41.4 vol 0.16
+- click-soft 42.3 vol 0.16
+- pop 42.91 vol 0.16
+- click-soft 43.59 vol 0.16
+- pop 44.4 vol 0.16
+- click-soft 44.99 vol 0.16
+- riser 32.04 vol 0.14
+- whoosh 33.78 vol 0.26
+- whoosh-short 34.23 vol 0.2
+- pop 34.83 vol 0.32
+- sparkle 34.88 vol 0.24
+- pop 38.31 vol 0.28
+- whoosh-short 40.11 vol 0.22
+- sparkle 42.91 vol 0.26
+- pop 46.51 vol 0.24
+- sparkle 46.59 vol 0.2
+- chime 48.85 vol 0.3
+- whoosh-short 54.45 vol 0.18

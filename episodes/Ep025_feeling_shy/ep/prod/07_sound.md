@@ -1,0 +1,61 @@
+# Ep 25 — Music & sound design (Stage 7)
+- Score: music_gm.make_song seed 101, prog 0, 120 bpm (beat 0.5 s), original melody, real GM samples (guitar, xylophone, glockenspiel, bass, light kit). Golu theme chimes on the hook chime, the hat landing, the taught word card, Chunmun's wave-back, the plate landing and the lesson; finale lift on the chorus "It's okay to feel shy!".
+- Music dips: soft middle (0.55) from g1a to o3 (noticing + Oonie); thinking pause 0.25 (28.49–29.29 s) before Chunmun waves back; question pause 0.3 (42.47–43.47 s).
+- Ducking: music × (1 − 0.7·voice envelope); voices always on top. Mix loudnorm −14 LUFS, TP −1 (measured −14.5 LUFS integrated on the final mp4).
+- Character colours: Golu xylophone/bass bed; Bunny's dash = whoosh; Chunmun = pops (silent mouse, squeaks are pops); Mithu bobs on his lines.
+- SFX (HyperFrames bundled library, Pixabay licence), peak-aligned 1 frame after the picture, 0.16–0.34:
+  - pop @ 0.9 s (vol 0.2)
+  - chime @ 0.9 s (vol 0.3)
+  - pop @ 1.4 s (vol 0.3)
+  - whoosh-short @ 3.01 s (vol 0.18)
+  - pop @ 7.72 s (vol 0.26)
+  - whoosh @ 7.97 s (vol 0.3)
+  - whoosh-short @ 8.22 s (vol 0.16)
+  - pop @ 8.79 s (vol 0.3)
+  - sparkle @ 8.84 s (vol 0.22)
+  - pop @ 16.26 s (vol 0.24)
+  - whoosh-short @ 20.67 s (vol 0.18)
+  - pop @ 27.25 s (vol 0.2)
+  - sparkle @ 29.39 s (vol 0.34)
+  - pop @ 30.14 s (vol 0.22)
+  - whoosh-short @ 31.42 s (vol 0.2)
+  - pop @ 32.32 s (vol 0.28)
+  - whoosh @ 32.32 s (vol 0.24)
+  - pop @ 33.97 s (vol 0.3)
+  - click-soft @ 34.12 s (vol 0.3)
+  - whoosh-short @ 35.53 s (vol 0.18)
+  - pop @ 36.03 s (vol 0.26)
+  - sparkle @ 37.4 s (vol 0.3)
+  - whoosh @ 40.95 s (vol 0.2)
+  - chime @ 43.47 s (vol 0.26)
+  - whoosh-short @ 45.05 s (vol 0.16)
+  - pop @ 46.3 s (vol 0.2)
+- Story event times (timing.json):
+- ch0: 0.9
+- pk1: 1.15
+- shy1: 1.7
+- duck1: 3.01
+- pk2: 7.42
+- dash: 7.97
+- duck2: 8.22
+- doily: 8.09
+- hat: 8.79
+- back: 20.52
+- pk3: 26.85
+- think: 28.49
+- waveback: 29.29
+- join: 31.42
+- hop: 31.82
+- slide: 32.32
+- plate: 33.47
+- bisc: 34.12
+- bow: 35.33
+- dback: 36.03
+- moral: 37.4
+- you: 41.1
+- pause: 42.47
+- bye: 43.47
+- home: 45.05
+- duckh: 46.1
+- loop: 46.51
+- DUR: 47.5

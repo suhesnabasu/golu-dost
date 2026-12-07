@@ -1,0 +1,37 @@
+[Parsed_ebur128_0 @ 0x55740b3a5ec0] Summary:
+
+  Integrated loudness:
+    I:         -14.5 LUFS
+    Threshold: -24.7 LUFS
+
+  Loudness range:
+    LRA:         2.5 LU
+    Threshold: -34.7 LUFS
+    LRA low:   -16.1 LUFS
+    LRA high:  -13.5 LUFS
+
+  True peak:
+
+Per-line voice levels (before mix):
+h1: rms -16.2 dBFS, peak -3.4
+m1: rms -15.1 dBFS, peak -2.1
+m2: rms -16.0 dBFS, peak -4.4
+b1: rms -15.6 dBFS, peak -3.5
+m3: rms -15.5 dBFS, peak -1.5
+g1a: rms -15.7 dBFS, peak -2.7
+g1b: rms -15.9 dBFS, peak -2.1
+g2: rms -16.0 dBFS, peak -2.3
+m4: rms -17.3 dBFS, peak -4.2
+b2: rms -15.4 dBFS, peak -1.8
+o1: rms -15.8 dBFS, peak -3.8
+o2: rms -17.8 dBFS, peak -1.5
+o3: rms -16.0 dBFS, peak -3.0
+k1: rms -17.3 dBFS, peak -2.6
+g3: rms -16.5 dBFS, peak -5.0
+m5: rms -16.5 dBFS, peak -5.3
+g4: rms -15.7 dBFS, peak -2.4
+k2: rms -18.1 dBFS, peak -4.6
+e1: rms -15.1 dBFS, peak -1.5
+e2: rms -15.4 dBFS, peak -4.0
+e3: rms -18.1 dBFS, peak -5.3
+Music bed normalised to -20 LUFS and ducked 70% under voices; final mix -14 LUFS target.
