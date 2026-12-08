@@ -1,0 +1,12 @@
+# Ep26 — Stage 6 Storyboard & shot list (times from timing.json)
+One wide set (portrait), screen direction fixed: Golu LEFT (in front of hut door), marigold bush front-right of Golu, rose bush + pot centre-right in the bed, Bunny far right on the crate, Mithu top-left on the roof. Cards top (y 428), badge y 296.
+1. 0–2.2 HOOK (wide 1.0): frame 1 = Golu leaning right over the marigold bush, eyes closed, trunk sniff-wiggle; card "वाह, फूल!". Breeze lines sweep L→R (whoosh-short), the fallen bloom hops onto the outside of the trunk tip (pop + sparkle + punch).
+2. 2.2–4.0: Golu straightens, trunk up −40°, cross-eyed at the bloom, O-mouth "अरे! फूल मेरी नाक पर!", little hop, giggle (happy eyes).
+3. 4.2–11 ORANGE: push 1.12 on Golu; looks down at his scarf, bloom wiggles; "नारंगी!" card; left arm pats the scarf tail + scarf glow on "मेरा मफ़लर भी नारंगी!"; back to wide; Mithu bobs "Orange! Orange!"; kids chorus — the trunk-bloom bounces twice, Bunny hops.
+4. 11.2–18.4 PINK: Golu points (trunk +30) at the rose bush (sways); Bunny zooms left with speed lines, stops, paw up "मेरी बारी?"; Golu nods (happy eyes); card "तुम बताओ!" + "?" over the roses, push 1.1 on the roses, 1.0 s pause (music dips, 2 ticks); Bunny "गुलाबी!" — roses shake + sparkle, card गुलाबी/Pink; back to wide; Mithu "Pink! Pink!"; kids chorus — Bunny cheers, 3 roses bounce.
+5. 18.5–27 PURPLE: Golu points at the pot, petunias sway; "तुम बताओ!" + "?" 1.0 s pause; kids "बैंगनी!" — the fallen bloom shoots up and lands on Mithu's head (squash, sparkle); "मेरी टोपी! मेरी टोपी!" chest puff; "Purple! Purple!"; kids chorus; Golu + Bunny hop.
+6. 27.3–32 BROWN: push 1.1 toward the pot; "और ये गमला? भूरा!" — pot bounces tok-tok (2 clicks), card भूरा/Brown; back to wide; Mithu "Brown! Brown!"; kids.
+7. 32.2–38.7 RECAP: "चलो फिर से!" both arms up + hop; recap pills pop one per colour on y1 (trunk-bloom, roses, Mithu's hat, pot bounce in turn; Golu's eyes follow), then pulse again on the kids' English y2; pills out.
+8. 39.0–42.5 LESSON: Golu leans back to the bush and sets the marigold back (flight), straightens; "फूल देखो, तोड़ो मत!" card; hearts float up on the kids' line; confetti in the 4 colours.
+9. 42.7–45.4 QUESTION: push 1.25 on Golu (Bunny leaves frame), lean to camera, right arm out, 1.0 s pause.
+10. 45.4–48.75 BYE + LOOP: wide; trunk wave "कल फिर मिलेंगे!"; kids "See you tomorrow!" — Bunny waves, Mithu bows and the petunia drops back into the pot; Golu leans back over the bush, eyes close (= frame 1), card "वाह, फूल!" pops at DUR−0.45.
