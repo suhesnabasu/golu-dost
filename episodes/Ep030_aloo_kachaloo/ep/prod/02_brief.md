@@ -1,0 +1,15 @@
+# Ep030 — Brief
+- **Title:** आलू कचालू 🥔 | Aloo Kachaloo Rhyme in Hindi & English for Kids | Golu & Dost #shorts
+- **Series badge:** गोलू की कविता #8 · Golu's Rhymes (Friday 11 Dec = rhyme day per GROWTH RULES §4; morning slot 11:00 IST)
+- **Type:** गाना — traditional public-domain HINDI folk rhyme "आलू कचालू बेटा कहाँ गए थे" (anonymous oral folk; UT Austin Hindi nursery-rhyme collection lists it with no author; no film/label) + learning: ACTION WORDS (doing words) सोना/Sleep, काँपना/Shiver, हँसना/Laugh, नाचना/Dance. Evening Ep29 = story → morning rhyme ✔ (different type). Rebalances rhymes toward Hindi (5 English-origin vs 2 Hindi so far).
+- **Lines kept / rewritten:** traditional line 1–2 kept ("आलू कचालू बेटा, कहाँ गए थे? / बैंगन की टोकरी में सो रहे थे"); "…ने लात मारी, रो रहे थे" (kicking) → OUR "ठंडी हवा आई, तो काँप रहे थे" (winter); "मम्मी ने प्यार किया, हँस रहे थे" → Golu twist "गोलू ने गले लगाया, हँस रहे थे"; "पापा ने पैसे दिए, नाच रहे थे" (money) → "ढोलक बजी, तो नाच रहे थे". English verse = OUR OWN words.
+- **Setting:** Golu's winter VEGETABLE PATCH beside the hut on a sunny late morning (Ep23 patch idea + Ep26/28 hut/sky/zoom re-used): raised soil bed with leafy tops behind, a wicker BASKET (टोकरी) full of glossy purple brinjals (बैंगन) in front, frost specks, lifting mist.
+- **Cast:** Golu (Ep20 winter clothes + scarf tail + yellow knot), Bunny on her crate with a NEW little DHOLAK (she drums fast — her speed helps again), Mithu on the hut roof, kids' chorus (off-screen), NEW silent prop-character **आलू कचालू / Aloo Kachaloo** — our own small glossy golden potato with potato-eye speckles, big plum eyes, rosy cheeks, tiny arms and feet (never a known potato toy design: no hat, no detachable parts, no ears/nose/moustache).
+- **Learning goal:** 4 action words, each ≥3× (Hindi verse card, English verse, recap pills + act-along): सो रहे थे Sleeping · काँप रहे थे Shivering · हँस रहे थे Laughing · नाच रहे थे Dancing.
+- **Emotional beat:** curiosity (where is Aloo?) → peek (he is asleep among the brinjals) → cold wind, brrr → warm hug from Golu → joy (dholak dance).
+- **Running gags:** Mithu repeats twice ("Where? Where?", "Dancing! Dancing!", "मेरी टोपी!" ×2, "Tomorrow!" ×2); Mithu's hat #23 = a brinjal's green leafy cap (calyx) that pops off during the dance; Golu's trunk curls for the hug; Bunny is fast (drums super fast).
+- **Callbacks:** Rhymes #8; Ep23 vegetable patch; Ep20 winter clothes; Ep17/Ep21 kindness (noticing a friend is cold → hug).
+- **Hook (0–2 s):** Golu peeks into the wobbling basket, big card "आलू कहाँ? / Where is Aloo?" + "Z z z" floats up → Aloo pops up yawning.
+- **Length target:** ~46–50 s.
+- **Loop:** Aloo burrows back into the basket to sleep; last frame = Golu peeking + card "आलू कहाँ?" = frame 1.
+- **Music:** music_gm new seed 127, prog 1, 120 bpm — our own melody (never a channel's Aloo Kachaloo tune).

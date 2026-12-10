@@ -1,0 +1,14 @@
+# Ep028 — Brief
+- **Title:** हम्प्टी डम्प्टी | Humpty Dumpty Rhyme in Hindi & English for Kids | Golu & Dost #shorts
+- **Series badge:** गोलू की कविता #7 · Golu's Rhymes (traditional PD rhyme slot — next_post_date_11 was the stale Wed 9 Dec = rhyme day; the run started 14:05 IST after the 9 Dec slot, so it posts Thu 10 Dec 11:00 IST per RUNBOOK, as on 2 Dec)
+- **Type:** गाना — traditional public-domain rhyme (Humpty Dumpty, first printed 1797, Roud 13026, no author) + opposites learning ऊपर/नीचे (Up/Down). Evening Ep27 = riddle, morning Ep26 = colours → rhyme ✔
+- **Setting (NEW):** the lane beside Golu's hut on a sunny winter morning: knee-high brick wall मुंडेर (right of centre), a charpai (चारपाई) with a patchwork रजाई airing in the धूप (sun), lifting white mist, frost specks. Hut on the left (Ep20/26 hut), Mithu on its roof.
+- **Cast:** Golu (Ep20 winter clothes, scarf + yellow knot + scarf tail on top), Bunny, Mithu, kids' chorus (off-screen), NEW silent prop-character **हम्प्टी / Humpty** — our own glossy egg design (cream shell, rosy cheeks, tiny red muffler, little arms/feet; no bow-tie, no suit, no crown).
+- **Learning goal:** opposites ऊपर Up · नीचे Down — each ≥3× (hook, verse, recap, viewer action), with big arrow cards.
+- **Emotional beat:** suspense (Humpty wobbles… falls!) → teamwork save (Bunny spots the quilt "रजाई! जल्दी!", Golu pushes the charpai under him) → joy (boing! back up) → it becomes a bouncing game.
+- **Safety beat:** "ऊँचे पर, संभल के! — Be careful up high!" (no cracking, no injury; nobody climbs).
+- **Running gags:** Mithu repeats twice ("Down! Down!"); Mithu's hat #21 = Humpty's red muffler (given back by a bow for the loop); Bunny's speed now HELPS.
+- **Callbacks:** Rhymes series #7; Golu's winter clothes (Ep20); hut set (Ep20/23/26); Bunny's patience → helpfulness arc.
+- **Length target:** ~50 s (rhyme with two verses + recap).
+- **Loop:** last frame = Golu crouched to hop toward the wall with the "ऊपर? / Up?" card, Humpty wobbling on top = frame 1.
+- **Music:** music_gm new seed 113, prog 0, 120 bpm — own melody (never the known Humpty tune).

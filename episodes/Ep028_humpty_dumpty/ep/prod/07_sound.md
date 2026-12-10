@@ -1,0 +1,6 @@
+# Ep028 — Music & sound plan
+- Song: music_gm.make_song(seed=113, prog_id=0, 120 bpm, beat 0.5 s) — our own melody/arrangement (strummed guitar, xylophone, glockenspiel, bass, light kit); NOT the known Humpty Dumpty tune. Chimes on: up 3.77, land 14.03, seat 16.72, hat 27.44, again 31.38, lesson l2 39.55, bye 46.77; finale lift at y2 44.26. MIDI saved as song.mid.
+- Music dips: suspense while Humpty tips and falls (11.33–14.03 → 0.35), viewer pause (45.82–46.77 → 0.35). Voices always on top (music ducks under the voice envelope by 70%).
+- SFX (bundled HyperFrames/Pixabay library, 0.18–0.36, peaks aligned 1 frame after the picture): see sfx_cues.json (43 hits) — pop+impact-bass on the flop, whoosh on scene beats, whoosh→pop "boing" on every quilt landing (no hard thud, no crack), sparkle on the saves, 8 pops on the recap words, clicks in the viewer pause, chime on bye.
+- Mix: loudnorm −14 LUFS / −1 dBTP → assets/song.mp3.
+- Cue sheet (line, start s): [['h1', 0.16], ['h2', 2.24], ['c1', 3.77], ['v1', 6.01], ['v2', 7.97], ['v3', 10.08], ['b1', 12.46], ['v4', 14.08], ['v5', 15.97], ['m0', 18.26], ['e1', 19.04], ['e2', 21.23], ['e3', 23.36], ['e4', 26.29], ['m1', 29.13], ['r0', 31.38], ['r1', 32.92], ['r2', 35.53], ['l1', 37.82], ['l2', 39.55], ['y1', 41.11], ['y2', 44.26], ['g1', 46.77], ['m2', 48.02]]

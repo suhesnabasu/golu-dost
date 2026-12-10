@@ -1,0 +1,196 @@
+{
+ "engine": "fish",
+ "model": "s2.1-pro-free",
+ "lines": [
+  {
+   "id": "h1",
+   "text": "[cheerful, excited little child] आलू कहाँ गए?",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "h2",
+   "text": "[squeaky, playful, fast little voice] Where? Where?",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "c1",
+   "text": "[cheerful, excited little child] हा-हा! चलो, गाएँ!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "v1",
+   "text": "[cheerful, excited little child] आलू कचालू बेटा, कहाँ गए थे?",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "v2_a",
+   "text": "[happy children cheering together] बैंगन की टोकरी में सो रहे थे!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "v2_b",
+   "text": "[happy children cheering together] बैंगन की टोकरी में सो रहे थे!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "v3",
+   "text": "[sweet, soft, giggly little girl] ठंडी हवा आई, तो काँप रहे थे!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "v4_a",
+   "text": "[happy children cheering together] गोलू ने गले लगाया, हँस रहे थे!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "v4_b",
+   "text": "[happy children cheering together] गोलू ने गले लगाया, हँस रहे थे!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "v5",
+   "text": "[cheerful, excited little child] ढोलक बजी, तो नाच रहे थे!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "m0",
+   "text": "[squeaky, playful, fast little voice] Dancing! Dancing!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "e1_a",
+   "text": "[happy children cheering together] Aloo Kachaloo, where were you?",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "e1_b",
+   "text": "[happy children cheering together] Aloo Kachaloo, where were you?",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "e2_a",
+   "text": "[happy children cheering together] Sleeping in the basket, shivering too!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "e2_b",
+   "text": "[happy children cheering together] Sleeping in the basket, shivering too!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "e3_a",
+   "text": "[happy children cheering together] Golu gave a hug, laughing, hee-hee!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "e3_b",
+   "text": "[happy children cheering together] Golu gave a hug, laughing, hee-hee!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "e4_a",
+   "text": "[happy children cheering together] Dancing, dancing, one, two, three!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "e4_b",
+   "text": "[happy children cheering together] Dancing, dancing, one, two, three!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "m1",
+   "text": "[squeaky, playful, fast little voice] मेरी टोपी! मेरी टोपी!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "r0",
+   "text": "[cheerful, excited little child] चलो फिर से! करके दिखाओ!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "r1a",
+   "text": "[cheerful, excited little child] सोओ!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "r2a_a",
+   "text": "[happy children cheering together] Sleep!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "r2a_b",
+   "text": "[happy children cheering together] Sleep!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "r1b",
+   "text": "[cheerful, excited little child] काँपो!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "r2b_a",
+   "text": "[happy children cheering together] Shiver!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "r2b_b",
+   "text": "[happy children cheering together] Shiver!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "r1c",
+   "text": "[cheerful, excited little child] हँसो!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "r2c_a",
+   "text": "[happy children cheering together] Laugh!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "r2c_b",
+   "text": "[happy children cheering together] Laugh!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "r1d",
+   "text": "[cheerful, excited little child] नाचो!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "r2d_a",
+   "text": "[happy children cheering together] Dance!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "r2d_b",
+   "text": "[happy children cheering together] Dance!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "y1",
+   "text": "[cheerful, excited little child] तुम भी नाचो!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "y2_a",
+   "text": "[happy children cheering together] Dance with us!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "y2_b",
+   "text": "[happy children cheering together] Dance with us!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "g1",
+   "text": "[cheerful, excited little child] कल फिर मिलेंगे!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "m2",
+   "text": "[squeaky, playful, fast little voice] Tomorrow! Tomorrow!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  }
+ ]
+}
