@@ -1,0 +1,12 @@
+# Ep32 brief — गोलू के आकार #2 / Golu's Shapes #2: तारा, दिल, आयत / Star, Heart, Rectangle
+- **Slot:** MORNING, Sunday 13 Dec 2026 11:00 IST (next_post_date_11 was the stale Sat 12 Dec → not a rhyme day by the rule; the 12 Dec slot had passed when this run started at 19:34 IST → next day per RUNBOOK).
+- **Type:** सीखो (learning — shapes). Evening Ep31 = riddle, morning Ep30 = rhyme → learning. Series badge "गोलू के आकार #2 · Golu's Shapes".
+- **Setting:** the आंगनवाड़ी school COURTYARD (Ep24 set) on a misty winter morning: "shape day" — a paper-cut garland बंदनवार (yellow STAR, pink-red HEART, green RECTANGLE) strung along the school wall; rangoli circle on the yard; neem tree + Mithu on the branch; windows with blue shutters (real rectangles!).
+- **Cast:** Golu (Ep20 winter clothes + Ep26 scarf tail + yellow knot), Pari (left) & Chintu (right) = kids' chorus on screen, Bunny (on a low wooden stool, centre-right; patience arc "मेरी बारी?"), Mithu on the neem branch (hat gag).
+- **Learning goal:** तारा / Star (5 points — counted with number pops 1–5), दिल / Heart, आयत / Rectangle (long sides + short sides; "like a window"). Each said ≥3× (Hindi first, English by Mithu ×2 + kids).
+- **Emotional beat:** surprise + pride: Golu gets bopped by a falling paper star (comic), Mithu proud of his new heart hat, Bunny WAITS for her turn and gets it right ("शाबाश, बनी!").
+- **Running gags:** trunk-is-my-nose ("तारा मेरी नाक पर!"); Mithu repeats twice; Mithu's hat #25 = the paper HEART (bows it back to the garland for the loop); Bunny's patience arc.
+- **Callback:** Golu's Shapes #1 (Ep7: circle/square/triangle) — the courtyard rangoli circle is a quiet nod; Ep7 continuity thread "Shapes #2: Star, Heart, Rectangle" is closed by this episode.
+- **Length target:** ~35 s (learning Short 25–35 s; allow ≤38 s).
+- **Loop:** last 0.5 s = the star hangs back on the garland and starts to slip — frame 1 = the star dropping toward Golu's trunk with the card "ये कौन सा आकार? / Which shape?".
+- **Safety/kindness:** paper shapes are light and soft; nobody hurt; nothing pulled off by force (the breeze/knot slips).

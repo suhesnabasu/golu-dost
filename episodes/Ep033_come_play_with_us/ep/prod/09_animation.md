@@ -1,0 +1,6 @@
+# Ep33 — Animation & build (Stage 9)
+- Built from src_Ep028 gen_episode.py (lane set, Humpty rig, Golu Ep20 rig, Bunny v2, Mithu) → /home/claude/ep33/gen_episode.py; timing.py, audio.py adapted; helpers shared.
+- HyperFrames kit used: character acting (anticipation dip → bop → settle; offset arms/ears; blinks every ~3.2 s staggered per character; holds after reactions), spring-pop cards (back.out), badge, beat-locked idle (Golu body/head, Mithu bob, Bunny head sway on the 0.5 s grid), hearts + sparkles on payoffs, scene tint for the mood change, punch pulse on cards (no camera push — Mithu on the roof).
+- GSAP rules followed: Humpty only by attr-transform tweens on #hd; ball/crown flights = attr-transform arcs with explicit mid points (paths stay below the word cards); no f3d on spinning props; lip-sync by opacity toggles + scaleY with svgOrigin (Golu "-62 -314", Bunny "0 -204").
+- QA-driven fixes during build: ball moved to the OUTSIDE of the trunk curl (first version covered Golu's right eye); Humpty's lap moved down (ball covered his mouth); cards raised to top 384 px / lesson card 368 px with smaller type (cards touched Mithu's crown hat); Bunny's paw raise −160° → −105° (was hidden behind her head).
+- `hyperframes check`: 0 errors. Snapshots at 26 moments reviewed (contact sheets in prod/qa/).

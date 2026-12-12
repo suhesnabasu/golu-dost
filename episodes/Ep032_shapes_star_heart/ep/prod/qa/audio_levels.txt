@@ -1,0 +1,1 @@
+Integrated loudness -14.6 LUFS (target -14), LRA 2.0; voice line RMS ≈ -14 dB; music during viewer pause -28 dB (dip works). SFX 0.16–0.3. Duration 42.75 s, 1080x1920 30 fps.

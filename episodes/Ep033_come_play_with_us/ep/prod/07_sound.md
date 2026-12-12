@@ -1,0 +1,6 @@
+# Ep33 — Music & sound plan (Stage 7)
+- Score: music_gm.make_song seed **133**, prog_id **2**, 120 bpm (beat 0.5 s), real FluidR3 GM samples (MIT); Golu-theme motif opens/closes (same make_song intro/finale), chimes on 1.41, 14.34, 26.53, 28.26, 32.62, 36.66, 36.81 s, finale on e2. MIDI saved as song.mid.
+- Story dynamics: music softens to 45 % during the left-out moment (7.16–11.95 s) and dips to 30 % during the viewer pause (13.29–14.29 s); opens up again on the invite.
+- Character colours via SFX placement: pops on every catch/landing (Bunny/Golu), sparkles on the payoffs.
+- Voices on top: music ducks 70 % under the voice envelope; SFX 0.14–0.30 (HyperFrames bundled library, Pixabay licence), aligned so the transient lands 1 frame after the picture; final mix loudnorm −14 LUFS / −1 dBTP.
+- SFX list (38): whoosh-short@0.28; pop@0.66; whoosh@0.71; pop@1.16; pop@1.41; sparkle@1.46; whoosh-short@2.77; pop@3.37; whoosh-short@4.5; pop@5.05; whoosh-short@6.36; pop@6.91; whoosh@11.85; click-soft@13.39; click-soft@13.89; whoosh@14.34; sparkle@15.52; pop@19.2; whoosh-short@20.25; pop@20.85; whoosh-short@21.26; pop@21.86; whoosh-short@23.18; pop@23.78; whoosh@23.88; pop@25.03; pop@25.43; whoosh-short@25.88; pop@26.53; sparkle@26.58; whoosh-short@30.72; sparkle@32.62; whoosh-short@35.96; pop@36.66; whoosh-short@35.81; pop@36.41; chime@36.81; whoosh-short@39.28
