@@ -1,0 +1,5 @@
+# Ep034 — Animation & build
+- gen_episode.py = Ep31 base (Golu v2 + Ep20 clothes + scarf tail + yellow knot, Bunny v2, glossy Mithu, mango tree, stump, glossy duck/cow/puppy heads, helpers) + Ep19 haystack (local coords, scale .8) + Ep30 dholak + oonie.py + NEW straw tuft prop/hat #27, farm sign, hay shake/puff, animal turn, Oonie shy→perk rig use, 2×2 recap pills + e4 pill row.
+- Fixes after snapshots: wPup and wHat cards overlapped (wPup now leaves at the hat); animals floated above the hay → head centres lowered (cow 1332, pup 1330); sign text hidden behind the stump → drawn after the stump; centre straw tuft covered the animals' mouths → moved to the hay's right shoulder; e4 pill "क्वैक-क्वैक" wrapped → nowrap 54 px, 286 px pills; "किसकी क्या आवाज़?" held ≥1.4 s.
+- HyperFrames 0.9.72 check: 0 errors. Warnings reviewed: idle head-bob vs nod overlaps (sub-0.3 s, invisible), intentional loop card in the last 0.5 s, world group overflow (world zoom by design), sign text in the bottom safe zone (decoration; the farm word is also a card), arm/trunk pivots by design.
+- Render: delivery quality, setsid background + poll.
