@@ -1,26 +1,11 @@
 {
- "job": "probe_queue_1214",
+ "job": "probe_queue2_1214",
  "action": "raw",
  "queries": [
   {
-   "query": "{ __schema { queryType { fields { name args { name type { name kind ofType { name kind } } } } } } }"
-  },
-  {
-   "query": "query($n:String!){ __type(name:$n){ name inputFields{ name type{ name kind ofType{ name kind ofType{ name kind } } } } enumValues{ name } } }",
+   "query": "query($o:OrganizationId!){ posts(first:100, input:{organizationId:$o, filter:{status:[scheduled,sending]}}) { edges { node { id dueAt status channelId } } pageInfo { hasNextPage } } }",
    "variables": {
-    "n": "PostsInput"
-   }
-  },
-  {
-   "query": "query($n:String!){ __type(name:$n){ name inputFields{ name type{ name kind ofType{ name kind ofType{ name kind } } } } enumValues{ name } } }",
-   "variables": {
-    "n": "PostsFiltersInput"
-   }
-  },
-  {
-   "query": "query($n:String!){ __type(name:$n){ name enumValues{ name } } }",
-   "variables": {
-    "n": "PostStatus"
+    "o": "6b03d77b07e3daab80249d82"
    }
   }
  ]
