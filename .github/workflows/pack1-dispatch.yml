@@ -1,0 +1,31 @@
+name: Pack 1 dispatcher
+# Posts the 9 Day 1-3 videos in order (pack1/order.json) through Buffer, ONLY when Buffer's scheduled queue is empty.
+# Does nothing until state.enabled is true (branch `buffer`, pack1/state.json). Manual run options:
+#   dry_run=true  -> print what it would post, post nothing;  set_enabled=true|false -> switch it on/off.
+on:
+  schedule:
+    - cron: '7,37 * * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run: { description: "print only", default: "false" }
+      set_enabled: { description: "true / false / empty", default: "" }
+permissions:
+  contents: write
+concurrency:
+  group: pack1-dispatch
+  cancel-in-progress: false
+jobs:
+  dispatch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - name: Dispatch
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          DRY_RUN: ${{ github.event.inputs.dry_run == 'true' && '1' || '0' }}
+          SET_ENABLED: ${{ github.event.inputs.set_enabled }}
+        run: |
+          pip install -q requests
+          python pack1/dispatch.py
