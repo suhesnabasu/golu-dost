@@ -1,0 +1,136 @@
+{
+ "engine": "fish",
+ "model": "s2.1-pro-free",
+ "lines": [
+  {
+   "id": "h1",
+   "text": "[cheerful, excited little child] अरे… अरे-अरे!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "m1",
+   "text": "[squeaky, playful, fast little voice] मेरी टोपी! मेरी टोपी!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "b1",
+   "text": "[sweet, soft, giggly little girl] मेरी गेंद कहाँ है?",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "g1",
+   "text": "[cheerful, excited little child] चलो, खिलौने समेटो!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k1_a",
+   "text": "[happy children cheering together] Tidy up!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k1_b",
+   "text": "[happy children cheering together] Tidy up!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "g2",
+   "text": "[cheerful, excited little child] डिब्बा! ब्लॉक… डिब्बे में!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "m2",
+   "text": "[squeaky, playful, fast little voice] Box! Box!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "b2",
+   "text": "[sweet, soft, giggly little girl] मेरी बारी?",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "b3",
+   "text": "[sweet, soft, giggly little girl] गाड़ी… अलमारी में!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "m3",
+   "text": "[squeaky, playful, fast little voice] Cupboard! Cupboard!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "g4",
+   "text": "[cheerful, excited little child] टेडी भी… अलमारी में!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "b4",
+   "text": "[sweet, soft, giggly little girl] मेरी गेंद! मिल गई!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "m4",
+   "text": "[squeaky, playful, fast little voice] ये भी! ये भी!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "g5",
+   "text": "[cheerful, excited little child] वाह! सब साफ़… एकदम साफ़!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "m5",
+   "text": "[squeaky, playful, fast little voice] Clean! Clean!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "g6",
+   "text": "[cheerful, excited little child] खेलो, फिर समेटो!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k4_a",
+   "text": "[happy children cheering together] Play, then tidy up!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k4_b",
+   "text": "[happy children cheering together] Play, then tidy up!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "r1",
+   "text": "[cheerful, excited little child] समेटो! डिब्बा, अलमारी, साफ़!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "r2_a",
+   "text": "[happy children cheering together] Tidy up! Box, cupboard, clean!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "r2_b",
+   "text": "[happy children cheering together] Tidy up! Box, cupboard, clean!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "e1",
+   "text": "[cheerful, excited little child] तुम्हारे खिलौने कहाँ रहते हैं?",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "e2",
+   "text": "[cheerful, excited little child] कल फिर मिलेंगे!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "e3_a",
+   "text": "[happy children cheering together] See you tomorrow!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "e3_b",
+   "text": "[happy children cheering together] See you tomorrow!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  }
+ ]
+}

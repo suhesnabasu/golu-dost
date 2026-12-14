@@ -1,0 +1,7 @@
+# Ep35 — Stage 9: animation & build
+- Built from src_Ep031 (riddle format v5 + magnifier bubble + Golu Ep20 winter rig + Bunny v2 + Mithu v2) and src_Ep018 (pond set pieces, Fish Queen, ripples, splashes, lily pads) — gen_episode.py + props35.py (NEW frog, turtle, lily-pad hat) in src_Ep035.
+- One locked wide frame (no camera pushes: high perch rule Ep30/33); world group translate(0,−70); emphasis via the characters' own rigs (hops, squash, nods).
+- Acting: hook bubble pop → hop + offset ears; Fish Queen O-mouth → leap with rotation + splash → happy → wink; frog squash/stretch hop (anticipation .12 s, up .25 s, land with squash + splash); turtle drifts like a stone then head pops (attr scale) + flipper paddles; Bunny paw −140° while waiting, Golu nods twice; blinks every ~3.2 s offset per character; breathing + head sway on the beat.
+- Only attr-transform tweens for props/flights (pad flight, turtle, lens, sac) — no scale+transformOrigin on SVG groups (bible rule). Mithu pupil offsets clamped ±5 px.
+- `hyperframes check`: 0 errors (15 overlap warnings on #g-head / #m-wing idle tweens, same pattern as earlier episodes). Snapshots at every shot change reviewed (fixes: cards moved right of Mithu's hat; lens icons de-scaled; recap animals shown one at a time; turtle path moved off Golu's ear; SVG "टर्र" text replaced by sound arcs because the lens text shaped the conjunct badly).
+- Render: hyperframes 0.9.72 `render -q delivery`; audio re-muxed from assets/song.mp3 (render AAC was −11.5 LUFS) → −14.5 LUFS / −1.2 dBTP.
