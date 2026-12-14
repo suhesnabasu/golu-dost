@@ -1,0 +1,452 @@
+{
+ "job": "introspect_delete_1214",
+ "key_present": true,
+ "raw": [
+  [
+   200,
+   {
+    "data": {
+     "__type": {
+      "fields": [
+       {
+        "name": "createPinterestBoard",
+        "args": [
+         {
+          "name": "input",
+          "type": {
+           "name": null,
+           "kind": "NON_NULL",
+           "ofType": {
+            "name": "CreatePinterestBoardInput"
+           }
+          }
+         }
+        ]
+       },
+       {
+        "name": "refreshPinterestBoards",
+        "args": [
+         {
+          "name": "input",
+          "type": {
+           "name": null,
+           "kind": "NON_NULL",
+           "ofType": {
+            "name": "RefreshPinterestBoardsInput"
+           }
+          }
+         }
+        ]
+       },
+       {
+        "name": "createSnippet",
+        "args": [
+         {
+          "name": "input",
+          "type": {
+           "name": null,
+           "kind": "NON_NULL",
+           "ofType": {
+            "name": "CreateSnippetInput"
+           }
+          }
+         }
+        ]
+       },
+       {
+        "name": "deleteSnippet",
+        "args": [
+         {
+          "name": "input",
+          "type": {
+           "name": null,
+           "kind": "NON_NULL",
+           "ofType": {
+            "name": "DeleteSnippetInput"
+           }
+          }
+         }
+        ]
+       },
+       {
+        "name": "updateSnippet",
+        "args": [
+         {
+          "name": "input",
+          "type": {
+           "name": null,
+           "kind": "NON_NULL",
+           "ofType": {
+            "name": "UpdateSnippetInput"
+           }
+          }
+         }
+        ]
+       },
+       {
+        "name": "createCollaborationNote",
+        "args": [
+         {
+          "name": "input",
+          "type": {
+           "name": null,
+           "kind": "NON_NULL",
+           "ofType": {
+            "name": "CreateCollaborationNoteInput"
+           }
+          }
+         }
+        ]
+       },
+       {
+        "name": "deleteCollaborationNote",
+        "args": [
+         {
+          "name": "input",
+          "type": {
+           "name": null,
+           "kind": "NON_NULL",
+           "ofType": {
+            "name": "DeleteCollaborationNoteInput"
+           }
+          }
+         }
+        ]
+       },
+       {
+        "name": "updateCollaborationNote",
+        "args": [
+         {
+          "name": "input",
+          "type": {
+           "name": null,
+           "kind": "NON_NULL",
+           "ofType": {
+            "name": "UpdateCollaborationNoteInput"
+           }
+          }
+         }
+        ]
+       },
+       {
+        "name": "createPost",
+        "args": [
+         {
+          "name": "input",
+          "type": {
+           "name": null,
+           "kind": "NON_NULL",
+           "ofType": {
+            "name": "CreatePostInput"
+           }
+          }
+         }
+        ]
+       },
+       {
+        "name": "deletePost",
+        "args": [
+         {
+          "name": "input",
+          "type": {
+           "name": null,
+           "kind": "NON_NULL",
+           "ofType": {
+            "name": "DeletePostInput"
+           }
+          }
+         }
+        ]
+       },
+       {
+        "name": "editPost",
+        "args": [
+         {
+          "name": "input",
+          "type": {
+           "name": null,
+           "kind": "NON_NULL",
+           "ofType": {
+            "name": "EditPostInput"
+           }
+          }
+         }
+        ]
+       },
+       {
+        "name": "movePostInQueue",
+        "args": [
+         {
+          "name": "input",
+          "type": {
+           "name": null,
+           "kind": "NON_NULL",
+           "ofType": {
+            "name": "MovePostInQueueInput"
+           }
+          }
+         }
+        ]
+       },
+       {
+        "name": "publishPostNow",
+        "args": [
+         {
+          "name": "input",
+          "type": {
+           "name": null,
+           "kind": "NON_NULL",
+           "ofType": {
+            "name": "PublishPostNowInput"
+           }
+          }
+         }
+        ]
+       },
+       {
+        "name": "addPostToContentItem",
+        "args": [
+         {
+          "name": "input",
+          "type": {
+           "name": null,
+           "kind": "NON_NULL",
+           "ofType": {
+            "name": "AddPostToContentItemInput"
+           }
+          }
+         }
+        ]
+       },
+       {
+        "name": "createContentItem",
+        "args": [
+         {
+          "name": "input",
+          "type": {
+           "name": null,
+           "kind": "NON_NULL",
+           "ofType": {
+            "name": "CreateContentItemInput"
+           }
+          }
+         }
+        ]
+       },
+       {
+        "name": "createContentItemDraft",
+        "args": [
+         {
+          "name": "input",
+          "type": {
+           "name": null,
+           "kind": "NON_NULL",
+           "ofType": {
+            "name": "CreateContentItemDraftInput"
+           }
+          }
+         }
+        ]
+       },
+       {
+        "name": "deleteContentItem",
+        "args": [
+         {
+          "name": "input",
+          "type": {
+           "name": null,
+           "kind": "NON_NULL",
+           "ofType": {
+            "name": "DeleteContentItemInput"
+           }
+          }
+         }
+        ]
+       },
+       {
+        "name": "promoteContentItemDraftToPosts",
+        "args": [
+         {
+          "name": "input",
+          "type": {
+           "name": null,
+           "kind": "NON_NULL",
+           "ofType": {
+            "name": "PromoteContentItemDraftToPostsInput"
+           }
+          }
+         }
+        ]
+       },
+       {
+        "name": "removePostFromContentItem",
+        "args": [
+         {
+          "name": "input",
+          "type": {
+           "name": null,
+           "kind": "NON_NULL",
+           "ofType": {
+            "name": "RemovePostFromContentItemInput"
+           }
+          }
+         }
+        ]
+       },
+       {
+        "name": "updateContentItem",
+        "args": [
+         {
+          "name": "input",
+          "type": {
+           "name": null,
+           "kind": "NON_NULL",
+           "ofType": {
+            "name": "UpdateContentItemInput"
+           }
+          }
+         }
+        ]
+       },
+       {
+        "name": "updateContentItemDraft",
+        "args": [
+         {
+          "name": "input",
+          "type": {
+           "name": null,
+           "kind": "NON_NULL",
+           "ofType": {
+            "name": "UpdateContentItemDraftInput"
+           }
+          }
+         }
+        ]
+       },
+       {
+        "name": "createTag",
+        "args": [
+         {
+          "name": "input",
+          "type": {
+           "name": null,
+           "kind": "NON_NULL",
+           "ofType": {
+            "name": "CreateTagInput"
+           }
+          }
+         }
+        ]
+       },
+       {
+        "name": "deleteTag",
+        "args": [
+         {
+          "name": "input",
+          "type": {
+           "name": null,
+           "kind": "NON_NULL",
+           "ofType": {
+            "name": "DeleteTagInput"
+           }
+          }
+         }
+        ]
+       },
+       {
+        "name": "updateTag",
+        "args": [
+         {
+          "name": "input",
+          "type": {
+           "name": null,
+           "kind": "NON_NULL",
+           "ofType": {
+            "name": "UpdateTagInput"
+           }
+          }
+         }
+        ]
+       },
+       {
+        "name": "shortenLink",
+        "args": [
+         {
+          "name": "input",
+          "type": {
+           "name": null,
+           "kind": "NON_NULL",
+           "ofType": {
+            "name": "ShortenLinkInput"
+           }
+          }
+         }
+        ]
+       },
+       {
+        "name": "createPostTemplate",
+        "args": [
+         {
+          "name": "input",
+          "type": {
+           "name": null,
+           "kind": "NON_NULL",
+           "ofType": {
+            "name": "CreatePostTemplateInput"
+           }
+          }
+         }
+        ]
+       },
+       {
+        "name": "deletePostTemplate",
+        "args": [
+         {
+          "name": "input",
+          "type": {
+           "name": null,
+           "kind": "NON_NULL",
+           "ofType": {
+            "name": "DeletePostTemplateInput"
+           }
+          }
+         }
+        ]
+       },
+       {
+        "name": "updatePostTemplate",
+        "args": [
+         {
+          "name": "input",
+          "type": {
+           "name": null,
+           "kind": "NON_NULL",
+           "ofType": {
+            "name": "UpdatePostTemplateInput"
+           }
+          }
+         }
+        ]
+       },
+       {
+        "name": "createIdea",
+        "args": [
+         {
+          "name": "input",
+          "type": {
+           "name": null,
+           "kind": "NON_NULL",
+           "ofType": {
+            "name": "CreateIdeaInput"
+           }
+          }
+         }
+        ]
+       }
+      ]
+     }
+    }
+   }
+  ]
+ ]
+}
