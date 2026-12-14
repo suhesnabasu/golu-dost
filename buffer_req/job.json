@@ -1,10 +1,94 @@
 {
- "job": "introspect_delete_1214",
+ "job": "delete_stray_pack1_1214",
  "action": "raw",
  "queries": [
   {
-   "query": "{ __type(name:\"Mutation\"){ fields{ name args{ name type{ name kind ofType{ name } } } } } }",
-   "variables": {}
+   "query": "mutation($i: DeletePostInput!){ deletePost(input:$i){ __typename ... on MutationError { message } } }",
+   "variables": {
+    "i": {
+     "id": "6b20014f8f81ea77ce783b1c"
+    }
+   }
+  },
+  {
+   "query": "mutation($i: DeletePostInput!){ deletePost(input:$i){ __typename ... on MutationError { message } } }",
+   "variables": {
+    "i": {
+     "id": "6b20014fff735548e9bc258f"
+    }
+   }
+  },
+  {
+   "query": "mutation($i: DeletePostInput!){ deletePost(input:$i){ __typename ... on MutationError { message } } }",
+   "variables": {
+    "i": {
+     "id": "6b2001505d36e503a4282e32"
+    }
+   }
+  },
+  {
+   "query": "mutation($i: DeletePostInput!){ deletePost(input:$i){ __typename ... on MutationError { message } } }",
+   "variables": {
+    "i": {
+     "id": "6b2001504cf49780cd12b71e"
+    }
+   }
+  },
+  {
+   "query": "mutation($i: DeletePostInput!){ deletePost(input:$i){ __typename ... on MutationError { message } } }",
+   "variables": {
+    "i": {
+     "id": "6b2001518f81ea77ce783b42"
+    }
+   }
+  },
+  {
+   "query": "mutation($i: DeletePostInput!){ deletePost(input:$i){ __typename ... on MutationError { message } } }",
+   "variables": {
+    "i": {
+     "id": "6b200152444826558692d83e"
+    }
+   }
+  },
+  {
+   "query": "mutation($i: DeletePostInput!){ deletePost(input:$i){ __typename ... on MutationError { message } } }",
+   "variables": {
+    "i": {
+     "id": "6b2001525d36e503a4282e35"
+    }
+   }
+  },
+  {
+   "query": "mutation($i: DeletePostInput!){ deletePost(input:$i){ __typename ... on MutationError { message } } }",
+   "variables": {
+    "i": {
+     "id": "6b2002a08f81ea77ce78a8bc"
+    }
+   }
+  },
+  {
+   "query": "mutation($i: DeletePostInput!){ deletePost(input:$i){ __typename ... on MutationError { message } } }",
+   "variables": {
+    "i": {
+     "id": "6b2002a319a737144a651cb0"
+    }
+   }
+  },
+  {
+   "query": "mutation($i: DeletePostInput!){ deletePost(input:$i){ __typename ... on MutationError { message } } }",
+   "variables": {
+    "i": {
+     "id": "6b2002a4ff735548e9bc8d68"
+    }
+   }
+  },
+  {
+   "query": "mutation($i: DeletePostInput!){ deletePost(input:$i){ __typename ... on MutationError { message } } }",
+   "variables": {
+    "i": {
+     "id": "6b2002a5ff735548e9bc8dcc"
+    }
+   }
   }
  ]
 }
