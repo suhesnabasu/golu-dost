@@ -94,6 +94,44 @@
      "status": "scheduled"
     }
    }
+  ],
+  "d1-1930-haath-dhoo-cut": [
+   {
+    "k": 0,
+    "ok": false,
+    "dueAt": "2026-12-15T02:00:00.000Z",
+    "resp": "You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day."
+   },
+   {
+    "k": 1,
+    "ok": true,
+    "dueAt": "2026-12-15T02:00:00.000Z",
+    "resp": {
+     "id": "6b2002a319a737144a651cb0",
+     "dueAt": "2026-12-15T02:00:00.000Z",
+     "status": "scheduled"
+    }
+   },
+   {
+    "k": 2,
+    "ok": true,
+    "dueAt": "2026-12-15T02:05:00.000Z",
+    "resp": {
+     "id": "6b2002a4ff735548e9bc8d68",
+     "dueAt": "2026-12-15T02:05:00.000Z",
+     "status": "scheduled"
+    }
+   },
+   {
+    "k": 3,
+    "ok": true,
+    "dueAt": "2026-12-15T02:00:00.000Z",
+    "resp": {
+     "id": "6b2002a5ff735548e9bc8dcc",
+     "dueAt": "2026-12-15T02:00:00.000Z",
+     "status": "scheduled"
+    }
+   }
   ]
  }
 }
