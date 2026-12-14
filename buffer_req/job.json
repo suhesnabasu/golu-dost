@@ -1,9 +1,9 @@
 {
- "job": "probe_queue4_1214",
+ "job": "probe_all_1214",
  "action": "raw",
  "queries": [
   {
-   "query": "query($o:OrganizationId!){ posts(first:100, input:{organizationId:$o, filter:{status:[scheduled,sending,needs_approval]}}) { edges { node { id dueAt status channelId } } pageInfo { hasNextPage } } }",
+   "query": "query($o:OrganizationId!){ posts(first:100, input:{organizationId:$o, sort:[{field:dueAt,direction:desc}]}) { edges { node { id dueAt status channelId } } pageInfo { hasNextPage } } }",
    "variables": {
     "o": "6b03d77b07e3daab80249d82"
    }
