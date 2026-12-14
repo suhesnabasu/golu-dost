@@ -5,7 +5,7 @@ Each run (every 30 min): if disabled / queue not empty / nothing left -> do noth
 State: branch `buffer`, pack1/state.json  {"enabled": bool, "done": [job names], "posted": {job: [post results]}}.
 Env: BUFFER_API_KEY, REPO, DRY_RUN ('1' = print only), PACK1_FAKE_QUEUE (tests: integer count instead of calling Buffer)."""
 import datetime, json, os, subprocess, sys
-ORG = "6b03d77b07e3daab80249d82"; MAX_PER_RUN = 2; GAP_H = 3
+ORG = "6b03d77b07e3daab80249d82"; MAX_PER_RUN = 2; GAP_H = 24  # YouTube allows max 2 scheduled/day, so keep videos a day apart
 KEY = os.environ.get("BUFFER_API_KEY", ""); DRY = os.environ.get("DRY_RUN", "0") == "1"
 IST = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
 def sh(*a, check=True): return subprocess.run(a, capture_output=True, text=True, check=check).stdout
@@ -48,12 +48,29 @@ def main():
         st['enabled'] = (se == 'true'); save_state(st); print('enabled set to', st['enabled']); return
     order = json.load(open("pack1/order.json")); todo = [o for o in order if o not in st["done"]]
     print("enabled:", st["enabled"], "| done:", len(st["done"]), "| left:", len(todo))
-    if not todo: print("all 9 videos posted"); return
+    if not todo: print("all videos posted"); return
+    MUT = 'mutation($i: CreatePostInput!){ createPost(input:$i){ ... on PostActionSuccess { post { id dueAt status } } ... on MutationError { message } } }'
+    # Retry failed posts of partly-scheduled videos regardless of queue size (only the failed posts, moved 1 day later each time)
+    if st["enabled"] and not DRY:
+        for name in [o for o in order if o not in st["done"] and st["posted"].get(name)]:
+            job = json.load(open(f"pack1/jobs/{name}.json")); res = st["posted"][name]; changed = False
+            for k, p in enumerate(job["posts"]):
+                if any(r.get("k") == k and r.get("ok") for r in res): continue
+                last = [r for r in res if r.get("k") == k]
+                t = datetime.datetime.strptime(last[-1]["dueAt"], "%Y-%m-%dT%H:%M:00.000Z").replace(tzinfo=datetime.timezone.utc) + datetime.timedelta(days=1) if last else datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=1)
+                while t < datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(minutes=30): t += datetime.timedelta(days=1)
+                inp = {"channelId": p["channelId"], "text": p.get("text", ""), "schedulingType": "automatic", "needsApproval": False,
+                       "assets": [{"video": {"url": p["video_url"]}}], "mode": "customScheduled", "dueAt": iso(t)}; inp.update(p.get("extra", {}))
+                print("RETRY", name, "post", k, iso(t)); out = gql(MUT, {"i": inp}); c = (out.get("data") or {}).get("createPost") or {}
+                ok = bool(c.get("post")); res.append({"k": k, "ok": ok, "dueAt": iso(t), "resp": c.get("post") or c.get("message") or str(out)[:200]}); changed = True; print("  ->", res[-1]["resp"])
+            if all(any(r.get("k") == k and r.get("ok") for r in res) for k in range(len(job["posts"]))): st["done"].append(name)
+        save_state(st)
+    todo = [o for o in order if o not in st["done"] and not st["posted"].get(o)]
+    if not todo: print("nothing new to schedule"); return
     q = pending(); print("pending scheduled posts in Buffer:", q)
     if q != 0: print("queue not empty -> wait"); return
     if not st["enabled"] and not DRY: print("dispatcher DISABLED (state.enabled=false) -> wait"); return
     now = datetime.datetime.now(datetime.timezone.utc); batch = todo[:MAX_PER_RUN]; times = plan_times(now, len(batch))
-    MUT = 'mutation($i: CreatePostInput!){ createPost(input:$i){ ... on PostActionSuccess { post { id dueAt status } } ... on MutationError { message } } }'
     for name, base in zip(batch, times):
         job = json.load(open(f"pack1/jobs/{name}.json")); ok_all = True; res = st["posted"].setdefault(name, [])
         for k, p in enumerate(job["posts"]):
