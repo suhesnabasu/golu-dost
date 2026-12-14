@@ -52,7 +52,7 @@ def main():
     MUT = 'mutation($i: CreatePostInput!){ createPost(input:$i){ ... on PostActionSuccess { post { id dueAt status } } ... on MutationError { message } } }'
     # Retry failed posts of partly-scheduled videos regardless of queue size (only the failed posts, moved 1 day later each time)
     if st["enabled"] and not DRY:
-        for name in [o for o in order if o not in st["done"] and st["posted"].get(name)]:
+        for name in [o for o in order if o not in st["done"] and st["posted"].get(o)]:
             job = json.load(open(f"pack1/jobs/{name}.json")); res = st["posted"][name]; changed = False
             for k, p in enumerate(job["posts"]):
                 if any(r.get("k") == k and r.get("ok") for r in res): continue
