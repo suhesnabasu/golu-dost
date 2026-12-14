@@ -1,0 +1,66 @@
+{
+ "job": "pack1_d2_1930_subah-subah-cut",
+ "action": "post",
+ "posts": [
+  {
+   "channelId": "6b03d8468541f09ecb7195b7",
+   "text": "कुकड़ू-कू! सुबह हो गई! 🌅\nCock-a-doodle-doo! It's morning!\nसुबह की दिनचर्या — A morning routine song in Hindi & English.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#GoodMorningSong #HindiRhymes #MorningRoutine #KidsSongs #GoluAndDost #Shorts",
+   "dueAt": "2026-12-17T14:00:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/pack1_subah-subah-cut.mp4",
+   "extra": {
+    "metadata": {
+     "youtube": {
+      "title": "सुबह-सुबह 🌅 Good Morning Song | Golu #shorts",
+      "madeForKids": true,
+      "privacy": "public",
+      "categoryId": "27",
+      "notifySubscribers": false
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "कुकड़ू-कू! सुबह हो गई! 🌅\nCock-a-doodle-doo! It's morning!\nसुबह की दिनचर्या — A morning routine song in Hindi & English.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#GoodMorningSong #HindiRhymes #MorningRoutine #KidsSongs #GoluAndDost",
+   "dueAt": "2026-12-17T14:00:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/pack1_subah-subah-cut.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "reel",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "",
+   "dueAt": "2026-12-17T14:05:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/pack1_subah-subah-cut.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "कुकड़ू-कू! सुबह हो गई! 🌅\nCock-a-doodle-doo! It's morning!\nसुबह की दिनचर्या — A morning routine song in Hindi & English.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n👉 YouTube: https://www.youtube.com/@youtubesbasu\n\n#GoodMorningSong #HindiRhymes #MorningRoutine #KidsSongs #GoluAndDost",
+   "dueAt": "2026-12-17T14:00:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/pack1_subah-subah-cut.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "reel"
+     }
+    }
+   }
+  }
+ ]
+}

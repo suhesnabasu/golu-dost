@@ -1,0 +1,66 @@
+{
+ "job": "pack1_d2_11_golu-kehta-hai-freeze",
+ "action": "post",
+ "posts": [
+  {
+   "channelId": "6b03d8468541f09ecb7195b7",
+   "text": "गोलू कहता है... नाचो! फिर रुको! 🕺\nGolu says... dance! Now freeze!\nसुनो और करो — A listen-and-move game in Hindi & English.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#GoluSays #PlayAlong #HindiForKids #ToddlerGames #GoluAndDost #Shorts",
+   "dueAt": "2026-12-17T05:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/pack1_golu-kehta-hai-freeze.mp4",
+   "extra": {
+    "metadata": {
+     "youtube": {
+      "title": "गोलू कहता है 🕺 Golu Says | Play Along #shorts",
+      "madeForKids": true,
+      "privacy": "public",
+      "categoryId": "27",
+      "notifySubscribers": false
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "गोलू कहता है... नाचो! फिर रुको! 🕺\nGolu says... dance! Now freeze!\nसुनो और करो — A listen-and-move game in Hindi & English.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#GoluSays #PlayAlong #HindiForKids #ToddlerGames #GoluAndDost",
+   "dueAt": "2026-12-17T05:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/pack1_golu-kehta-hai-freeze.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "reel",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "",
+   "dueAt": "2026-12-17T05:35:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/pack1_golu-kehta-hai-freeze.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "गोलू कहता है... नाचो! फिर रुको! 🕺\nGolu says... dance! Now freeze!\nसुनो और करो — A listen-and-move game in Hindi & English.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n👉 YouTube: https://www.youtube.com/@youtubesbasu\n\n#GoluSays #PlayAlong #HindiForKids #ToddlerGames #GoluAndDost",
+   "dueAt": "2026-12-17T05:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/pack1_golu-kehta-hai-freeze.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "reel"
+     }
+    }
+   }
+  }
+ ]
+}

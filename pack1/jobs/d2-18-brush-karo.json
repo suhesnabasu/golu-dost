@@ -1,0 +1,66 @@
+{
+ "job": "pack1_d2_18_brush-karo",
+ "action": "post",
+ "posts": [
+  {
+   "channelId": "6b03d8468541f09ecb7195b7",
+   "text": "ऊपर-नीचे, ब्रश करो! 🪥\nUp and down, let's brush!\nदाँत साफ़ करना, दो मिनट — A tooth-brushing song in Hindi & English.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#BrushYourTeeth #HindiRhymes #GoodHabits #KidsSongs #GoluAndDost #Shorts",
+   "dueAt": "2026-12-17T12:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/pack1_brush-karo.mp4",
+   "extra": {
+    "metadata": {
+     "youtube": {
+      "title": "ब्रश करो 🪥 Brush Your Teeth Song | Golu #shorts",
+      "madeForKids": true,
+      "privacy": "public",
+      "categoryId": "27",
+      "notifySubscribers": false
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "ऊपर-नीचे, ब्रश करो! 🪥\nUp and down, let's brush!\nदाँत साफ़ करना, दो मिनट — A tooth-brushing song in Hindi & English.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#BrushYourTeeth #HindiRhymes #GoodHabits #KidsSongs #GoluAndDost",
+   "dueAt": "2026-12-17T12:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/pack1_brush-karo.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "reel",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "",
+   "dueAt": "2026-12-17T12:35:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/pack1_brush-karo.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "ऊपर-नीचे, ब्रश करो! 🪥\nUp and down, let's brush!\nदाँत साफ़ करना, दो मिनट — A tooth-brushing song in Hindi & English.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n👉 YouTube: https://www.youtube.com/@youtubesbasu\n\n#BrushYourTeeth #HindiRhymes #GoodHabits #KidsSongs #GoluAndDost",
+   "dueAt": "2026-12-17T12:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/pack1_brush-karo.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "reel"
+     }
+    }
+   }
+  }
+ ]
+}
