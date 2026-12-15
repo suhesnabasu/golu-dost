@@ -1,0 +1,3 @@
+ok g1
+ok g4
+ok g6
