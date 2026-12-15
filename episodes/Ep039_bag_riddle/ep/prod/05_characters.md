@@ -1,0 +1,4 @@
+# Characters & props — Ep039
+Golu v2 (soft-3D, scarf + yellow knot + scarf tail; indoors, no winter clothes) · Oonie (voice nar, .42) · Bunny v2 (.56, on a pink kitchen stool) · Mithu (.7, window sill) · Chunmun (Ep22 rig, 1.1, in the bag) · kids' chorus off-screen. Expressions: curious, startled, happy eyes, Oonie head-tilt, Bunny paw raise.
+NEW: mystery BAG थैला (bag_back/bag_front: purple cloth, gold dots, cream "?" patch, loose gold string, always wide open, never tied/plastic) · Golu's LONG FEELING TRUNK (#lt: stroked path morph D0→D1→D2, wiggles D3/D4; template trunk hidden meanwhile) · नारियल COCONUT (coco_svg, hairy shell + white cut piece, no "eyes": three dark holes looked like a skull) · golden coir MOP wig_svg = Mithu's hat #32 · texture icons (cloud / shiny ball / spiky patch). Reused: Ep21 teddy, Ep33 ball.
+Set: Ep25 kitchen, winter evening, clock + lamp removed, full-width counter, cup shelf, electric string-lights.

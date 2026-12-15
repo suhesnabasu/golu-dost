@@ -1,0 +1,12 @@
+# 02 Brief — Ep37 · गोलू की कहानियाँ #10 / Golu's Stories #10
+- **Title:** जलन होना ठीक है 💛 तारे वाली टोपी | It's Okay to Feel Jealous | Golu & Dost
+- **Type:** कहानी / भावनाएँ (feelings story — JEALOUSY). Evening Mon 14 Dec. Morning Ep36 = habit, last evening Ep35 = riddle → story. New topic (no past episode on jealousy; clears backlog "jealous (Bunny/crown)").
+- **Setting:** Ep28/Ep33 LANE beside Golu's hut, re-lit at WINTER DUSK (indigo→peach sky, first stars, warm window glow, little electric string-lights on the hut eaves for the season). Different from Ep36 (playroom) / Ep35 (pond).
+- **Cast:** Golu (Ep20 winter clothes, scarf tail + yellow knot), Bunny (crate, her Ep33 paper crown), Mithu (hut roof). Humpty sits on his wall as a silent, smiling onlooker (cameo; no action). Kids' chorus off-screen.
+- **Learning goal:** name the feeling "जलन / jealous" (3×+), it's okay to feel it, say it out loud, breathe, then say something kind → happy together.
+- **Emotional beat:** Bunny's ears droop, arms cross, she turns away (cool lilac tint) → Golu notices first (Ep17 rule) → Bunny names it → kind words → Mithu shares.
+- **Running gags:** Mithu repeats twice; Mithu's hat #30 = the gold paper STAR (then he gives it away: "ये लो! ये लो!"); Golu's trunk = his bat ("पों!"); Bunny's "मेरी बारी?" patience arc implicit (she waits, doesn't grab).
+- **Callbacks:** Bunny's paper crown (Ep33), lane + Humpty (Ep28/33), Mithu sharing ("ये लो!" Ep15/21/25).
+- **Lesson line:** "जलन हो, तो बोलो… फिर मिलकर मुस्कुराओ! / Say it, then smile together!"
+- **Length:** ~44 s (story 40–55 s per ALGORITHM RULES).
+- **Loop:** last frame = magic sparkle puts the star back on Golu's trunk in the hook pose + "पों!" card = frame 1.

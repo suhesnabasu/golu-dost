@@ -1,0 +1,191 @@
+{
+ "engine": "fish",
+ "model": "s2.1-pro-free",
+ "lines": [
+  {
+   "id": "g1",
+   "text": "[cheerful, excited little child] अरे! थैला हिल रहा है!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "m1",
+   "text": "[squeaky, playful, fast little voice] What's in the bag? What's in the bag?",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "g2",
+   "text": "[cheerful, excited little child] मेरी सूँड बताएगी… नरम, नरम!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k1_a",
+   "text": "[happy children cheering together] Soft!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k1_b",
+   "text": "[happy children cheering together] Soft!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "g2b",
+   "text": "[cheerful, excited little child] और दो गोल-गोल कान!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "o1",
+   "text": "[warm, gentle storyteller for small children] टेडी!",
+   "voice": "12fe929771554f0085fc1525cd99f5d8"
+  },
+  {
+   "id": "g3",
+   "text": "[cheerful, excited little child] शाबाश, ऊनी! नरम टेडी!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k2_a",
+   "text": "[happy children cheering together] Soft teddy!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k2_b",
+   "text": "[happy children cheering together] Soft teddy!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "g4",
+   "text": "[cheerful, excited little child] अब ये… चिकना, चिकना! और गोल!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k3_a",
+   "text": "[happy children cheering together] Smooth!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k3_b",
+   "text": "[happy children cheering together] Smooth!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "m2",
+   "text": "[squeaky, playful, fast little voice] गेंद! गेंद!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "g5",
+   "text": "[cheerful, excited little child] हाँ! चिकनी गेंद!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k4_a",
+   "text": "[happy children cheering together] Smooth ball!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k4_b",
+   "text": "[happy children cheering together] Smooth ball!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "g6",
+   "text": "[cheerful, excited little child] उई! खुरदरा, खुरदरा! अंदर मीठा पानी!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k5_a",
+   "text": "[happy children cheering together] Rough!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k5_b",
+   "text": "[happy children cheering together] Rough!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "b1",
+   "text": "[sweet, soft, giggly little girl] मेरी बारी?",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "b2",
+   "text": "[sweet, soft, giggly little girl] नारियल!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "g7",
+   "text": "[cheerful, excited little child] शाबाश, बनी! खुरदरा नारियल!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k6_a",
+   "text": "[happy children cheering together] Rough coconut!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k6_b",
+   "text": "[happy children cheering together] Rough coconut!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "m3",
+   "text": "[squeaky, playful, fast little voice] मेरे बाल! मेरे बाल!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "h1_a",
+   "text": "[happy children cheering together] [giggling] हा-हा-हा!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "h1_b",
+   "text": "[happy children cheering together] [giggling] हा-हा-हा!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "g8",
+   "text": "[cheerful, excited little child] पर… थैला अब भी हिल रहा है!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "g9",
+   "text": "[cheerful, excited little child] चुनमुन! तुम थे!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "r1",
+   "text": "[cheerful, excited little child] नरम… चिकना… खुरदरा!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k7_a",
+   "text": "[happy children cheering together] Soft! Smooth! Rough!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k7_b",
+   "text": "[happy children cheering together] Soft! Smooth! Rough!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "g10",
+   "text": "[cheerful, excited little child] तुम्हारे घर में नरम क्या है?",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "e1",
+   "text": "[cheerful, excited little child] कल फिर मिलेंगे!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k8_a",
+   "text": "[happy children cheering together] See you tomorrow!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k8_b",
+   "text": "[happy children cheering together] See you tomorrow!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  }
+ ]
+}

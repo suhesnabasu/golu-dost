@@ -1,0 +1,21 @@
+{
+ "engine": "fish",
+ "model": "s2.1-pro-free",
+ "lines": [
+  {
+   "id": "g1",
+   "text": "[cheerful, excited little child] अरे! इस थैले में क्या है?",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "g4",
+   "text": "[cheerful, excited little child] अब ये… चिकना, चिकना! गोल! टप्पा खाए!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "g6",
+   "text": "[cheerful, excited little child] उई! खुरदरा, खुरदरा! अंदर पानी… छप-छप!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  }
+ ]
+}

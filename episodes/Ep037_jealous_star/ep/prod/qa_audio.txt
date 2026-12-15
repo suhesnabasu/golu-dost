@@ -1,0 +1,2 @@
+[Parsed_ebur128_0 @ 0x55c0631e25c0] t: 41.7       TARGET:-23 LUFS    M: -21.2 S: -16.4     I: -14.6 LUFS       LRA:   2.7 LU
+    I:         -14.6 LUFS

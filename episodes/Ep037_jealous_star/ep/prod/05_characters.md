@@ -1,0 +1,7 @@
+# 05 Characters & world — Ep37
+- **Golu** v2 (gen_episode_template GOLU) + Ep20 winter clothes (pink cap, green sweater, yellow mittens, red socks) + Ep26 orange scarf TAIL + yellow bow-knot; scale .74 at world 300/1730. Expressions: hook pose (trunk −52° with star outside the curl), happy (closed eyes), worried brows #g-worry (notice), nod, look into camera (viewer pause), deep breath (#gsq 1.05 + trunk −42°, frost-breath #g-breath on exhale), arms up cheer, wave.
+- **Bunny** v2 on the crate (505/1640 .5) with her Ep33 PAPER CROWN. NEW this episode: #b-brow pouty brows (jealous), #b-rest wrapper (b-sad/b-smile) so lip-sync keeps the sad mouth; ears droop (L −34 / R +28), arms tuck/cross (±42°), turn-away (#rbunny rotation 7°), crown glow #cglow (gold halo) + #b-stars twinkle.
+- **Mithu** on the hut roof (290/1122 .7). Hat #30 = Golu's gold paper STAR (star_svg, Ep32 garland language) — he KEEPS it; shares its shine as sparkle dust. Soft sympathetic head-tilt on "Jealous! Jealous!" (no teasing). Idea bulb.
+- **Humpty** (Ep28/33) silent cameo on the wall: smile → wow (hat) → worry during the jealous moment → smile → happy/cheer.
+- **Set:** Ep28/33 lane re-lit at WINTER DUSK: sky #2d3f8e→#5b6fb8→#f2a89a→#ffd6b0, smiling crescent-free MOON (860,930 world, out of the watermark box), 8 twinkling stars, lilac hills #a99cd0/#b7a3d0, peach haze, darker sandy ground, NEW electric string-lights (alternating blink) on the hut eaves for the holiday season. No flames.
+- NEW props: gold paper STAR (#star, attr-transform flights), 5 sparkle-dust stars (.dust).

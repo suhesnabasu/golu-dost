@@ -1,0 +1,23 @@
+# 04 Script Review — Ep37 "जलन होना ठीक है / It's Okay to Feel Jealous"
+Verdict: **APPROVED with staging fixes.** No recorded line has to change. The fixes go in action, cards and staging only.
+
+1. **MUST: Payoff must not teach "sulk, then get the thing" (31–36 s, m2/b5).** As written, Bunny sulks ("मुझे भी वो चाहिए!"), pays a compliment, and right away gets the exact object she wanted. That reads as "sulk or flatter and you get it." Fix it in staging and keep the recorded lines. (a) After b4, hold about 0.6 s on Bunny already content *before* anything is given: tint fully back to warm, a soft smile and a small clap for Mithu. She feels better because she said it and was kind, with no reward yet. (b) Mithu has his OWN idea: a lightbulb icon pops over him. (c) He does NOT hand over the star. He keeps it on his head, bows and taps it against Bunny's crown, and gold sparkles spill onto the crown so it glows. m2 "ये लो! ये लो!" now means "here, have some shine," and b5 "मेरा ताज **भी** चमका!" plus k2 "We all shine!" fit even better. Both wear something shiny side by side, which is "happy together," not "Bunny got it." (d) Bunny never reaches for or grabs the star at any point. She keeps both paws on her crown or at her chest.
+2. **MUST: Mithu's "Jealous! Jealous!" (m1) must not read as teasing.** Mithu is the friend she is jealous of, and a parrot chanting her feeling at her can look like mockery. Stage it as soft and kind: head tilt, sympathetic brows, one wing on his chest, no laughing and no pointing. Mix the line about 3 dB lower than his normal repeats. The "जलन / Jealous" card stays up from s1 so the repeat works as a teaching echo.
+3. **SHOULD: Humpty stays neutral or concerned from 8 to 24 s.** A "silent, smiling onlooker" who grins while Bunny is upset looks like he is smirking at her. Give him a small worried brow during the problem and name beats, then a smile from 31 s onward.
+4. **SHOULD: Add a "say something kind" card for g1/b4 (24–31 s).** "…और बोलो!" right after Bunny has already named the feeling is unclear: say what? When b4 starts, show the card "कुछ अच्छा बोलो / Say something kind 💛". The bridge from feeling to kind words then shows on screen, and the bilingual rule is covered for the key action.
+5. **SHOULD: Keep a new beat every 2–3 s in the 7 s TRY block.** For example: breath in (cheeks puff, "गहरी साँस / Deep breath" card pops), breath out (tint lifts with a soft whoosh), Bunny turns back (crate creak or blink), kind line, little heart over Mithu. The 8–13 s problem block also needs its own visible steps: crown touch, then ear droop with a "टप" SFX, then arms cross, then turn plus cool tint.
+6. **SHOULD: Make the viewer pause (v1) clear.** Golu looks straight into the camera and gives a small encouraging nod. Music dips, the question card holds for the full 1.0 s, and no other motion happens except a slow twinkle on the string lights.
+7. **SHOULD: Fix the title to the ALGORITHM RULES.** The current title is about 75 characters, has no #shorts, and uses the wrong pattern. Suggested: "जलन होना ठीक है 💛 It's Okay to Feel Jealous | Golu #shorts". That puts the searched word first, keeps both languages and is 60 characters or fewer.
+8. **SHOULD: Bilingual cards on the lesson lines.** l1/l2 must show the English too: "जलन हो, तो बोलो… फिर मिलकर मुस्कुराओ! / Say it, then smile together!" in Devanagari big and English below. Give b1 a small "चमकता नहीं… / Not shiny…" card so a 2–3-year-old reads the problem.
+9. **NIT: Make the loop reset plainly magic.** The sparkle that carries the star back to Golu's trunk must start from Mithu's head, not Bunny's crown, so nothing looks taken from Bunny. This works automatically with fix 1(c). Bunny's crown keeps its glow until the cut.
+10. **NIT: Patience arc.** During b2, Bunny turns away but stays on her crate and does not hop toward Mithu. That keeps her "fast but learning patience."
+11. **NIT: Series badge.** "गोलू की कहानियाँ #10 / Golu's Stories #10" sits in the top corner from frame 1. Cards start at top 428 px, drawn above the badge (Ep21 layout rule).
+
+Checked OK:
+- **Hindi grammar:** ताज is masculine (चमकता, चमका). जलन is feminine (हुई, थोड़ी-सी). None of Bunny's lines needs a gendered verb.
+- **Feeling handled well:** the feeling is named about 5 times, "जलन होना ठीक है" is said with no shaming, and the breathing step is there.
+- **Mithu's repeats:** he repeats every line twice.
+- **Hook:** the "पों!" bop and the star flip happen inside 3 s.
+- **Length:** about 45 s, inside the 40–55 s story range.
+- **Ending:** the loop and "कल फिर मिलेंगे" are both present.
+- **Copyright and safety:** the cast is original, no brands appear, and nothing scary happens. The string lights are decoration only.
