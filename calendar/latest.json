@@ -1,44 +1,19 @@
 {
- "dry_run": false,
- "ran_at": "2026-12-15T08:39:29.539158+00:00",
+ "dry_run": true,
+ "ran_at": "2026-12-15T08:40:59.123074+00:00",
  "deleted": [
   {
    "id": "6b20ce2f08e878e28e7542b8",
-   "resp": {
-    "data": {
-     "deletePost": {
-      "__typename": "DeletePostSuccess"
-     }
-    }
-   }
+   "dry_run": true
   }
  ],
  "scheduled_before": {
-  "Instagram": 9,
+  "Instagram": 10,
   "Facebook": 10,
-  "YouTube": 8
+  "YouTube": 10
  },
- "missing_future": 81,
- "created": [
-  {
-   "channel": "Instagram",
-   "dueAt": "2026-12-16T14:05:00.000Z",
-   "video": "pack1_haath-dhoo-cut.mp4",
-   "id": "6b20fcc2c9b6d3500d95ebf3"
-  },
-  {
-   "channel": "YouTube",
-   "dueAt": "2026-12-22T05:30:00.000Z",
-   "video": "pack1_chhuk-chhuk-railgadi.mp4",
-   "id": "6b20fcc39500d710273ff7c4"
-  },
-  {
-   "channel": "YouTube",
-   "dueAt": "2026-12-23T05:30:00.000Z",
-   "video": "pack1_aloo-kachaloo.mp4",
-   "id": "6b20fcc322004fc1aaa64511"
-  }
- ],
+ "missing_future": 78,
+ "created": [],
  "refused": [],
  "scheduled_after": {
   "Instagram": 10,

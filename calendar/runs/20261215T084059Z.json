@@ -1,0 +1,56 @@
+{
+ "dry_run": true,
+ "ran_at": "2026-12-15T08:40:59.123074+00:00",
+ "deleted": [
+  {
+   "id": "6b20ce2f08e878e28e7542b8",
+   "dry_run": true
+  }
+ ],
+ "scheduled_before": {
+  "Instagram": 10,
+  "Facebook": 10,
+  "YouTube": 10
+ },
+ "missing_future": 78,
+ "created": [],
+ "refused": [],
+ "scheduled_after": {
+  "Instagram": 10,
+  "Facebook": 10,
+  "YouTube": 10
+ },
+ "still_waiting": 78,
+ "next_waiting": [
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-17T05:30:00.000Z",
+   "video": "pack1_golu-kehta-hai-freeze.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-17T05:35:00.000Z",
+   "video": "pack1_golu-kehta-hai-freeze.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-17T12:30:00.000Z",
+   "video": "pack1_brush-karo.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-17T12:35:00.000Z",
+   "video": "pack1_brush-karo.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-17T14:00:00.000Z",
+   "video": "pack1_subah-subah-cut.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-17T14:05:00.000Z",
+   "video": "pack1_subah-subah-cut.mp4"
+  }
+ ]
+}
