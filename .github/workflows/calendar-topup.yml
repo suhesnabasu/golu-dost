@@ -1,0 +1,43 @@
+name: Calendar top-up
+# Fills Buffer's free slots from calendar/calendar.json (see calendar/topup.py).
+# Runs on a timer, when calendar/tick changes on main (the daily cloud routine bumps it), or by hand.
+# Results (no secrets) go to branch "buffer" under calendar/latest.json and calendar/runs/<time>.json.
+on:
+  schedule:
+    - cron: '23 1,7,13,19 * * *'
+  push:
+    branches: [main]
+    paths: ['calendar/tick']
+  workflow_dispatch:
+    inputs:
+      dry_run: { description: "print the plan only", default: "false" }
+permissions:
+  contents: write
+concurrency:
+  group: calendar-topup
+  cancel-in-progress: false
+jobs:
+  topup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - name: Top up Buffer
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          DRY_RUN: ${{ github.event.inputs.dry_run == 'true' && '1' || '0' }}
+        run: |
+          pip install -q requests
+          python calendar/topup.py
+      - name: Save result
+        if: always()
+        run: |
+          [ -f /tmp/out/result.json ] || exit 0
+          git config user.name buffer-bot; git config user.email buffer-bot@users.noreply.github.com
+          stamp=$(date -u +%Y%m%dT%H%M%SZ)
+          git switch -f buffer
+          mkdir -p calendar/runs
+          cp /tmp/out/result.json calendar/latest.json
+          cp /tmp/out/result.json calendar/runs/$stamp.json
+          git add calendar && git commit -m "Calendar top-up $stamp" && git push origin buffer
