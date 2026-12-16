@@ -1,0 +1,106 @@
+{
+ "dry_run": false,
+ "ran_at": "2026-12-16T06:41:45.669980+00:00",
+ "deleted": [
+  {
+   "id": "6b20ce2f08e878e28e7542b8",
+   "resp": {
+    "data": {
+     "deletePost": {
+      "__typename": "VoidMutationError",
+      "message": "Post not found"
+     }
+    }
+   }
+  }
+ ],
+ "scheduled_before": {
+  "Facebook": 8,
+  "Instagram": 6,
+  "YouTube": 9
+ },
+ "missing_future": 78,
+ "created": [
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-17T05:30:00.000Z",
+   "video": "pack1_golu-kehta-hai-freeze.mp4",
+   "id": "6b2232aaff6a6920647508dc"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-17T05:35:00.000Z",
+   "video": "pack1_golu-kehta-hai-freeze.mp4",
+   "id": "6b2232ab392630679048ea48"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-17T12:30:00.000Z",
+   "video": "pack1_brush-karo.mp4",
+   "id": "6b2232ab15fab30c3c5fb957"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-17T12:35:00.000Z",
+   "video": "pack1_brush-karo.mp4",
+   "id": "6b2232ac1052e0dcc4219b36"
+  },
+  {
+   "channel": "Facebook",
+   "dueAt": "2026-12-18T05:30:00.000Z",
+   "video": "pack1_statue.mp4",
+   "id": "6b2232ad15fab30c3c5fb95b"
+  },
+  {
+   "channel": "Facebook",
+   "dueAt": "2026-12-18T12:30:00.000Z",
+   "video": "pack1_ek-kaur-do-kaur.mp4",
+   "id": "6b2232ad3bd148c2c9b3f8a9"
+  },
+  {
+   "channel": "YouTube",
+   "dueAt": "2026-12-26T05:30:00.000Z",
+   "video": "holiday_golu-xmas-2-chhotu-kho-gaya.mp4",
+   "id": "6b2232ae3bd148c2c9b3f8ac"
+  }
+ ],
+ "refused": [],
+ "scheduled_after": {
+  "Facebook": 10,
+  "Instagram": 10,
+  "YouTube": 10
+ },
+ "still_waiting": 71,
+ "next_waiting": [
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-17T14:00:00.000Z",
+   "video": "pack1_subah-subah-cut.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-17T14:05:00.000Z",
+   "video": "pack1_subah-subah-cut.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-18T05:30:00.000Z",
+   "video": "pack1_statue.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-18T05:35:00.000Z",
+   "video": "pack1_statue.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-18T12:30:00.000Z",
+   "video": "pack1_ek-kaur-do-kaur.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-18T12:35:00.000Z",
+   "video": "pack1_ek-kaur-do-kaur.mp4"
+  }
+ ]
+}
