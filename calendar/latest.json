@@ -1,6 +1,6 @@
 {
  "dry_run": false,
- "ran_at": "2026-12-16T18:09:34.678994+00:00",
+ "ran_at": "2026-12-17T00:59:25.147321+00:00",
  "deleted": [
   {
    "id": "6b20ce2f08e878e28e7542b8",
@@ -15,37 +15,12 @@
   }
  ],
  "scheduled_before": {
-  "Instagram": 9,
-  "Facebook": 7,
+  "Instagram": 10,
+  "Facebook": 10,
   "YouTube": 10
  },
- "missing_future": 71,
- "created": [
-  {
-   "channel": "Instagram",
-   "dueAt": "2026-12-17T14:00:00.000Z",
-   "video": "pack1_subah-subah-cut.mp4",
-   "id": "6b22d3e089f031c42ebe5804"
-  },
-  {
-   "channel": "Facebook",
-   "dueAt": "2026-12-18T14:00:00.000Z",
-   "video": "pack1_jaanwar-ki-awaaz-cut.mp4",
-   "id": "6b22d3e189f031c42ebe5814"
-  },
-  {
-   "channel": "Facebook",
-   "dueAt": "2026-12-19T05:30:00.000Z",
-   "video": "pack1_a-se-anaar.mp4",
-   "id": "6b22d3e2d6a89a4345bf4f37"
-  },
-  {
-   "channel": "Facebook",
-   "dueAt": "2026-12-19T12:30:00.000Z",
-   "video": "pack1_golu-golu-yes-papa.mp4",
-   "id": "6b22d3e3d90576e0312dc3ba"
-  }
- ],
+ "missing_future": 67,
+ "created": [],
  "refused": [],
  "scheduled_after": {
   "Instagram": 10,
