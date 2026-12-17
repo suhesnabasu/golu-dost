@@ -1,0 +1,63 @@
+{
+ "dry_run": false,
+ "ran_at": "2026-12-17T22:57:15.230785+00:00",
+ "deleted": [
+  {
+   "id": "6b20ce2f08e878e28e7542b8",
+   "resp": {
+    "data": {
+     "deletePost": {
+      "__typename": "VoidMutationError",
+      "message": "Post not found"
+     }
+    }
+   }
+  }
+ ],
+ "scheduled_before": {
+  "Facebook": 10,
+  "Instagram": 10,
+  "YouTube": 10
+ },
+ "missing_future": 57,
+ "created": [],
+ "refused": [],
+ "scheduled_after": {
+  "Facebook": 10,
+  "Instagram": 10,
+  "YouTube": 10
+ },
+ "still_waiting": 57,
+ "next_waiting": [
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-19T05:30:00.000Z",
+   "video": "pack1_a-se-anaar.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-19T05:35:00.000Z",
+   "video": "pack1_a-se-anaar.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-19T12:30:00.000Z",
+   "video": "pack1_golu-golu-yes-papa.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-19T12:35:00.000Z",
+   "video": "pack1_golu-golu-yes-papa.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-19T14:00:00.000Z",
+   "video": "pack1_a-aa-i-ee-cut.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-19T14:05:00.000Z",
+   "video": "pack1_a-aa-i-ee-cut.mp4"
+  }
+ ]
+}
