@@ -1,0 +1,11 @@
+# Ep40 brief — हारना ठीक है / It's Okay to Lose
+- Title: हारना ठीक है 🍋 | It's Okay to Lose Story for Kids in Hindi | Golu & Dost #shorts. Series: गोलू की कहानियाँ #11 / Golu's Stories #11.
+- Why this idea: research idea 1 (new feeling निराश/disappointed made concrete, "will it fall?" reads with no sound, existing set + cast). Rejected: missing a friend (quiet hook), please (channel already has the song jaadui-shabd).
+- Type: story / feelings. Last evening Ep39 = riddle; the 17 Dec 11:00 calendar Short = action game. 
+- Setting: आंगनवाड़ी courtyard (Ep24/32) on a clear winter morning, widened into a race lane: start line left, finish post + red ribbon right. World scrolls, racers jog.
+- Cast: Golu (Ep20 winter clothes), Chintu, Bunny (racers), Pari (starter with a green flag), Mithu. Pari + Chintu speak only as the kids' chorus (no single-kid voice exists).
+- Goal: name निराश / Disappointed; it is okay to lose; cheer for the winner. Words 3x: नींबू? (only prop), निराश/Disappointed, हारना ठीक है/It's okay to lose, शाबाश/Well done.
+- Emotional beat: Golu leads, drops his lemon one step from the ribbon, ears droop. Bunny (who lost her lemon too) names the feeling first; one breath; THEN Golu chooses to cheer.
+- Guardrails: Golu never wins, no consolation prize, no trophy; no "रोओ मत"; nobody laughs at him; spoon in the hand, never the mouth.
+- Running gags: Mithu repeats twice; hat #33 = the red FINISH RIBBON; Bunny too fast. Callback: Bunny comforting Golu returns Ep37 (he helped her when she was jealous).
+- Length 45-50 s. Loop: "एक बार और? / Again!" -> whip-pan back to the start line -> wobbling lemon = frame 1.

@@ -1,0 +1,146 @@
+{
+ "engine": "fish",
+ "model": "s2.1-pro-free",
+ "lines": [
+  {
+   "id": "h1",
+   "text": "[cheerful, excited little child] अरे-अरे! नींबू… गिरना मत!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "h2",
+   "text": "[squeaky, playful, fast little voice] Don't fall! Don't fall!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "c1_a",
+   "text": "[happy children cheering together] एक, दो, तीन… चलो!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "c1_b",
+   "text": "[happy children cheering together] एक, दो, तीन… चलो!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "b1",
+   "text": "[sweet, soft, giggly little girl] ज़ूम! अरे… मेरा नींबू!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "g1",
+   "text": "[cheerful, excited little child] मैं सबसे आगे हूँ!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "g2",
+   "text": "[small, surprised, let-down little child] ओह… गिर गया।",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "m2",
+   "text": "[squeaky, playful, fast little voice] Chintu wins! Chintu wins!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "g3",
+   "text": "[sad, quiet, disappointed little child] मैं जीतना चाहता था।",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "b2",
+   "text": "[soft, caring, gentle little girl] गोलू, तुम निराश हो?",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "g4",
+   "text": "[sad, quiet, disappointed little child] हाँ… मैं निराश हूँ।",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "m1",
+   "text": "[gentle, soft, quiet little voice] Disappointed. Disappointed.",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "b3",
+   "text": "[soft, caring, gentle little girl] निराश होना ठीक है।",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "b4",
+   "text": "[soft, caring, gentle little girl] लंबी साँस लो!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "v1",
+   "text": "[gentle, curious little child] क्या तुम्हारे साथ भी ऐसा हुआ है?",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "g5",
+   "text": "[cheerful, excited little child] शाबाश, चिंटू! तुम जीत गए!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "m3",
+   "text": "[squeaky, playful, fast little voice] Well done! Well done!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k1_a",
+   "text": "[happy children cheering together] तुमने भी बढ़िया खेला!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k1_b",
+   "text": "[happy children cheering together] तुमने भी बढ़िया खेला!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "m4",
+   "text": "[squeaky, playful, fast little voice] मेरी टोपी! मेरी टोपी!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "g6",
+   "text": "[cheerful, excited little child] हारना ठीक है!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k2_a",
+   "text": "[happy children cheering together] हारना ठीक है!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k2_b",
+   "text": "[happy children cheering together] हारना ठीक है!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "k3",
+   "text": "[squeaky, playful, fast little voice] It's okay to lose! It's okay to lose!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "g7",
+   "text": "[cheerful, excited little child] खेलने में मज़ा है!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "g8",
+   "text": "[cheerful, excited little child] एक बार और?",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k4_a",
+   "text": "[happy children cheering together] Again! Again!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k4_b",
+   "text": "[happy children cheering together] Again! Again!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  }
+ ]
+}

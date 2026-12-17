@@ -1,0 +1,1 @@
+All 7 review fixes applied (3 MUST: Disappointed is now spoken; lesson said by Golu + kids in Hindi and by Mithu in English; gender-neutral viewer question. 4 NICE: count card, बढ़िया खेला, लंबी, loop reset). The first draft was never recorded.

@@ -1,0 +1,14 @@
+  Integrated loudness:
+    I:         -11.5 LUFS
+    Threshold: -21.9 LUFS
+
+  Loudness range:
+    LRA:         3.1 LU
+    Threshold: -32.0 LUFS
+    LRA low:   -13.8 LUFS
+    LRA high:  -10.7 LUFS
+
+  True peak:
+    Peak:       -1.1 dBFS
+stream,h264,1080,1920,49.000000,1470
+stream,aac,49.000000,2298
