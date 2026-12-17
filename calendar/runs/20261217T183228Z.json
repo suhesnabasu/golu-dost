@@ -1,0 +1,88 @@
+{
+ "dry_run": false,
+ "ran_at": "2026-12-17T18:32:24.620705+00:00",
+ "deleted": [
+  {
+   "id": "6b20ce2f08e878e28e7542b8",
+   "resp": {
+    "data": {
+     "deletePost": {
+      "__typename": "VoidMutationError",
+      "message": "Post not found"
+     }
+    }
+   }
+  }
+ ],
+ "scheduled_before": {
+  "Facebook": 9,
+  "Instagram": 7,
+  "YouTube": 10
+ },
+ "missing_future": 61,
+ "created": [
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-18T12:30:00.000Z",
+   "video": "pack1_ek-kaur-do-kaur.mp4",
+   "id": "6b242ab9b5fafaab5ff37ea9"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-18T14:00:00.000Z",
+   "video": "pack1_jaanwar-ki-awaaz-cut.mp4",
+   "id": "6b242abab5fafaab5ff37eaa"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-18T14:05:00.000Z",
+   "video": "pack1_jaanwar-ki-awaaz-cut.mp4",
+   "id": "6b242abbe9232525cb4ec634"
+  },
+  {
+   "channel": "Facebook",
+   "dueAt": "2026-12-20T05:30:00.000Z",
+   "video": "pack1_tika-se-dar.mp4",
+   "id": "6b242abcb5fafaab5ff38095"
+  }
+ ],
+ "refused": [],
+ "scheduled_after": {
+  "Facebook": 10,
+  "Instagram": 10,
+  "YouTube": 10
+ },
+ "still_waiting": 57,
+ "next_waiting": [
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-19T05:30:00.000Z",
+   "video": "pack1_a-se-anaar.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-19T05:35:00.000Z",
+   "video": "pack1_a-se-anaar.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-19T12:30:00.000Z",
+   "video": "pack1_golu-golu-yes-papa.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-19T12:35:00.000Z",
+   "video": "pack1_golu-golu-yes-papa.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-19T14:00:00.000Z",
+   "video": "pack1_a-aa-i-ee-cut.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-19T14:05:00.000Z",
+   "video": "pack1_a-aa-i-ee-cut.mp4"
+  }
+ ]
+}
