@@ -1,6 +1,6 @@
 {
  "dry_run": false,
- "ran_at": "2026-12-17T00:59:25.147321+00:00",
+ "ran_at": "2026-12-17T07:26:08.120410+00:00",
  "deleted": [
   {
    "id": "6b20ce2f08e878e28e7542b8",
@@ -15,30 +15,45 @@
   }
  ],
  "scheduled_before": {
-  "Instagram": 10,
-  "Facebook": 10,
-  "YouTube": 10
+  "Instagram": 8,
+  "Facebook": 9,
+  "YouTube": 9
  },
  "missing_future": 67,
- "created": [],
+ "created": [
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-17T14:05:00.000Z",
+   "video": "pack1_subah-subah-cut.mp4",
+   "id": "6b238e90f2e4ce8c6e6a493e"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-18T05:30:00.000Z",
+   "video": "pack1_statue.mp4",
+   "id": "6b238e914de1011d290586a7"
+  },
+  {
+   "channel": "Facebook",
+   "dueAt": "2026-12-19T14:00:00.000Z",
+   "video": "pack1_a-aa-i-ee-cut.mp4",
+   "id": "6b238e91df101201b0df46a0"
+  },
+  {
+   "channel": "YouTube",
+   "dueAt": "2026-12-27T05:30:00.000Z",
+   "video": "holiday_golu-xmas-3-tohfe.mp4",
+   "id": "6b238e92f2e4ce8c6e6a4994"
+  }
+ ],
  "refused": [],
  "scheduled_after": {
   "Instagram": 10,
   "Facebook": 10,
   "YouTube": 10
  },
- "still_waiting": 67,
+ "still_waiting": 63,
  "next_waiting": [
-  {
-   "channel": "Instagram",
-   "dueAt": "2026-12-17T14:05:00.000Z",
-   "video": "pack1_subah-subah-cut.mp4"
-  },
-  {
-   "channel": "Instagram",
-   "dueAt": "2026-12-18T05:30:00.000Z",
-   "video": "pack1_statue.mp4"
-  },
   {
    "channel": "Instagram",
    "dueAt": "2026-12-18T05:35:00.000Z",
@@ -58,6 +73,16 @@
    "channel": "Instagram",
    "dueAt": "2026-12-18T14:00:00.000Z",
    "video": "pack1_jaanwar-ki-awaaz-cut.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-18T14:05:00.000Z",
+   "video": "pack1_jaanwar-ki-awaaz-cut.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-19T05:30:00.000Z",
+   "video": "pack1_a-se-anaar.mp4"
   }
  ]
 }
