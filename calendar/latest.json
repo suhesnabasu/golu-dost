@@ -1,6 +1,6 @@
 {
  "dry_run": false,
- "ran_at": "2026-12-18T12:41:27.634390+00:00",
+ "ran_at": "2026-12-18T14:07:20.157389+00:00",
  "deleted": [
   {
    "id": "6b20ce2f08e878e28e7542b8",
@@ -15,53 +15,23 @@
   }
  ],
  "scheduled_before": {
-  "Instagram": 6,
-  "Facebook": 7,
+  "Instagram": 9,
+  "Facebook": 9,
   "YouTube": 10
  },
- "missing_future": 51,
+ "missing_future": 44,
  "created": [
   {
    "channel": "Instagram",
-   "dueAt": "2026-12-19T12:35:00.000Z",
-   "video": "pack1_golu-golu-yes-papa.mp4",
-   "id": "6b2529f860466eaf3e719150"
-  },
-  {
-   "channel": "Instagram",
-   "dueAt": "2026-12-19T14:00:00.000Z",
-   "video": "pack1_a-aa-i-ee-cut.mp4",
-   "id": "6b2529f93eb12fc3b6f1560b"
-  },
-  {
-   "channel": "Instagram",
-   "dueAt": "2026-12-19T14:05:00.000Z",
-   "video": "pack1_a-aa-i-ee-cut.mp4",
-   "id": "6b2529f9897aab219c5af412"
-  },
-  {
-   "channel": "Instagram",
-   "dueAt": "2026-12-20T05:30:00.000Z",
+   "dueAt": "2026-12-20T05:35:00.000Z",
    "video": "pack1_tika-se-dar.mp4",
-   "id": "6b2529fa18f908a548d30e1a"
+   "id": "6b253e183a6a73f3108e5765"
   },
   {
    "channel": "Facebook",
-   "dueAt": "2026-12-21T05:30:00.000Z",
-   "video": "pack1_nahana-nahi.mp4",
-   "id": "6b2529fb60466eaf3e7194cd"
-  },
-  {
-   "channel": "Facebook",
-   "dueAt": "2026-12-21T12:30:00.000Z",
-   "video": "pack1_chhuk-chhuk-railgadi.mp4",
-   "id": "6b2529fb60466eaf3e7194d8"
-  },
-  {
-   "channel": "Facebook",
-   "dueAt": "2026-12-21T14:00:00.000Z",
-   "video": "pack1_rang-birange-cut.mp4",
-   "id": "6b2529fc60466eaf3e7194dc"
+   "dueAt": "2026-12-22T05:30:00.000Z",
+   "video": "kahani_cinderella.mp4",
+   "id": "6b253e1a3a6a73f3108e5767"
   }
  ],
  "refused": [],
@@ -70,13 +40,8 @@
   "Facebook": 10,
   "YouTube": 10
  },
- "still_waiting": 44,
+ "still_waiting": 42,
  "next_waiting": [
-  {
-   "channel": "Instagram",
-   "dueAt": "2026-12-20T05:35:00.000Z",
-   "video": "pack1_tika-se-dar.mp4"
-  },
   {
    "channel": "Instagram",
    "dueAt": "2026-12-20T12:30:00.000Z",
@@ -100,6 +65,11 @@
   {
    "channel": "Instagram",
    "dueAt": "2026-12-21T05:30:00.000Z",
+   "video": "pack1_nahana-nahi.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-21T05:35:00.000Z",
    "video": "pack1_nahana-nahi.mp4"
   }
  ]
