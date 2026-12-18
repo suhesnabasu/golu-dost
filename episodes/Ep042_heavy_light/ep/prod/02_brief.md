@@ -1,0 +1,11 @@
+# Brief — Ep 42 · भारी या हल्का? / Heavy or Light?
+- Chosen: research idea 1 (not in eps 1–41; physical guess game, the seesaw itself gives the answer). Backup kept for later: क्या गायब है? / What's Missing?
+- Series: गोलू की पहेली #9 / Golu's Riddles #9. Type: riddle (last evening Ep40 = story, morning Ep41 = rhyme). Friday 18 Dec 18:00 IST.
+- Setting: winter PARK at golden hour (Ep38 park re-lit, no swing) + NEW big SEESAW सी-सॉ in front; tree branch left (Mithu), stump on the hill right (Bunny).
+- Cast: Golu (centre, behind the seesaw), Chunmun (sits at the exact middle of the plank with the red PIN that locks it), Mithu, Bunny, kids' chorus off-screen.
+- Goal: भारी Heavy goes down, हल्का Light goes up, बराबर Equal; BIG is not always HEAVY (balloon vs coconut). Each taught word >= 3 times.
+- Emotional beat: Bunny guesses too fast and is surprised (nobody laughs at her); next round she asks "मेरी बारी?", waits, and is right.
+- Gags: Mithu repeats twice; Mithu's 35th hat = PINE CONE (flicked up by the hook slam); at the end it drops back on the balanced seesaw and tips it.
+- Callbacks: Ep39 coconut, Ep13/31/39 "मेरी बारी?", Chunmun.
+- Safety: only objects on the seesaw (Chunmun sits at the fixed centre, not an end); characters' weights are never compared; balloon is inflated, never pops, nobody mouths it; pumpkin has no carved face; coconut without three "eyes".
+- Length 38–45 s. Loop: frame 1 = pumpkin falling toward the left end, pine cone on the right end; last frames restore exactly that.

@@ -1,0 +1,5 @@
+# Storyboard — locked wide shot (no push-ins; Mithu's hat and the plank must stay in frame)
+0.0 pumpkin arcs in from the right · 0.24 slam RIGHT, dust, shake, धम!, pine cone flies up from LEFT · 1.19 lands on Mithu · 4.6 ⬇भारी · 7.5 ⬆हल्का (Golu points up at Mithu) · 10.6 rule card · 11.8 pumpkin rolls off right, 12.3 pin in, plank level
+12.7 coconut drops LEFT (13.1), balloon sinks slowly RIGHT (14.4) · 15.0 Bunny guesses fast · 16.9 तुम बताओ + 1 s pause (18.75–19.7) · 19.73 pin out → LEFT down, balloon up and bobbing · 21.6 ⬆गुब्बारा हल्का · 24.5 बड़ा हमेशा भारी नहीं · 27.1 balloon rolls off, 27.8 pin in
+28.4 second coconut RIGHT (29.0) · 30.8 "मेरी बारी?" + 1 s pause · 32.5 "दोनों बराबर!" → 33.2 pin out, wobble, level · 34.2 =बराबर · 36.7 Mithu bows, cone drops on the LEFT coconut (37.2), LEFT dips · 39.3 recap pills · 43.4 viewer question + 1 s · 46.1 bye, coconuts hop off (46.7), cone settles on the LEFT seat · 47.5 pumpkin flies in = frame 1.
+(Sides were mirrored against the script: pumpkin/balloon RIGHT, cone/coconut LEFT, so the cone flies straight up to Mithu and the balloon rises on Bunny's side.)

@@ -1,0 +1,12 @@
+# 02 Brief — Ep041 (Fri 18 Dec 2026, 11:00 IST, rhyme day)
+- Title: नाव चलाओ! साथ-साथ / Row, Row, Row Your Boat: Row Together
+- Series: गोलू की कविता #11 / Golu's Rhymes #11. Type: गाना (traditional rhyme; English = the 4 traditional lines, Hindi = our own words, our own melody).
+- Setting: NEW sunny winter RIVER with a scrolling bank (pond family of Ep18/35, new set) → reveal: Golu's PLAYROOM (Ep36). Last sets: park, kitchen, courtyard.
+- Cast, left to right in one wide boat: Bunny (oar), Golu (oar), Pari, Chintu; Mithu on the mast. Voices golu, bunny, kids (chorus), mithu.
+- Learning: धीरे Slow · तेज़ Fast · साथ-साथ Together. Object word: चप्पू Oar, नाव Boat.
+- Emotional beat: two friends tugging in different rhythms → frustration → in step → joy.
+- Running gags: Mithu repeats twice; hat #34 = a red toy BUCKET; Bunny too fast, then asks ("अब… थोड़ा तेज़?") and waits for the nod.
+- Callback: the Ep36 playroom and cupboard; the pond baby fish (Ep18) as stitched toys.
+- Twist: at "Life is but a dream" the river dissolves: a painted cardboard box on a blue bedsheet.
+- Safety: orange life jackets on everyone from frame 1, all seated, nobody leans out or touches the water, "असली नाव? बड़ों के साथ!".
+- Loop: "फिर से चलें? / Again!" → river pops back, Bunny and Golu are out of step again = frame 1. Length ~45 s.

@@ -1,0 +1,2 @@
+# 09 Animation
+HyperFrames 0.9.72 `check` passed, 0 errors (warnings: scrolling tiles overflow on purpose). gen_episode.py: scroll, boat bob, oars and rowing arms are Python functions of time written as attr-transform sets at 30 fps, 4 ms early. Oars are placed at the computed mitten/paw position, so hands never leave them. No outside visual references could be opened; the look was judged against our own Ep35/Ep36 sets.
