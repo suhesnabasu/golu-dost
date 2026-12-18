@@ -1,0 +1,100 @@
+{
+ "dry_run": false,
+ "ran_at": "2026-12-18T06:49:04.613771+00:00",
+ "deleted": [
+  {
+   "id": "6b20ce2f08e878e28e7542b8",
+   "resp": {
+    "data": {
+     "deletePost": {
+      "__typename": "VoidMutationError",
+      "message": "Post not found"
+     }
+    }
+   }
+  }
+ ],
+ "scheduled_before": {
+  "Facebook": 8,
+  "Instagram": 7,
+  "YouTube": 9
+ },
+ "missing_future": 57,
+ "created": [
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-19T05:30:00.000Z",
+   "video": "pack1_a-se-anaar.mp4",
+   "id": "6b24d761081fd37b14aa7aa7"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-19T05:35:00.000Z",
+   "video": "pack1_a-se-anaar.mp4",
+   "id": "6b24d762081fd37b14aa7aa8"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-19T12:30:00.000Z",
+   "video": "pack1_golu-golu-yes-papa.mp4",
+   "id": "6b24d76293eccca857ba5322"
+  },
+  {
+   "channel": "Facebook",
+   "dueAt": "2026-12-20T12:30:00.000Z",
+   "video": "pack1_aloo-kachaloo.mp4",
+   "id": "6b24d7634242b7afb6323c69"
+  },
+  {
+   "channel": "Facebook",
+   "dueAt": "2026-12-20T14:00:00.000Z",
+   "video": "pack1_golu-ki-abcd-cut.mp4",
+   "id": "6b24d76387fe2d6a44723342"
+  },
+  {
+   "channel": "YouTube",
+   "dueAt": "2027-01-01T05:30:00.000Z",
+   "video": "holiday_golu-ka-naya-saal.mp4",
+   "id": "6b24d764081fd37b14aa7aaa"
+  }
+ ],
+ "refused": [],
+ "scheduled_after": {
+  "Facebook": 10,
+  "Instagram": 10,
+  "YouTube": 10
+ },
+ "still_waiting": 51,
+ "next_waiting": [
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-19T12:35:00.000Z",
+   "video": "pack1_golu-golu-yes-papa.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-19T14:00:00.000Z",
+   "video": "pack1_a-aa-i-ee-cut.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-19T14:05:00.000Z",
+   "video": "pack1_a-aa-i-ee-cut.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-20T05:30:00.000Z",
+   "video": "pack1_tika-se-dar.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-20T05:35:00.000Z",
+   "video": "pack1_tika-se-dar.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-20T12:30:00.000Z",
+   "video": "pack1_aloo-kachaloo.mp4"
+  }
+ ]
+}
