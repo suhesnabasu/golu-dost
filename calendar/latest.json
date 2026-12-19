@@ -1,6 +1,6 @@
 {
  "dry_run": false,
- "ran_at": "2026-12-18T22:55:21.575203+00:00",
+ "ran_at": "2026-12-19T00:40:18.527861+00:00",
  "deleted": [
   {
    "id": "6b20ce2f08e878e28e7542b8",
@@ -15,19 +15,12 @@
   }
  ],
  "scheduled_before": {
-  "Instagram": 9,
+  "Instagram": 10,
   "Facebook": 10,
   "YouTube": 10
  },
- "missing_future": 42,
- "created": [
-  {
-   "channel": "Instagram",
-   "dueAt": "2026-12-20T12:30:00.000Z",
-   "video": "pack1_aloo-kachaloo.mp4",
-   "id": "6b25b9da14ea2117978af1d2"
-  }
- ],
+ "missing_future": 41,
+ "created": [],
  "refused": [],
  "scheduled_after": {
   "Instagram": 10,
