@@ -1,0 +1,20 @@
+{
+ "job": "pend_1219m_yt38",
+ "results": [
+  {
+   "channelId": "6b03d8468541f09ecb7195b7",
+   "dueAt": "2026-12-19T12:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/pend_1219m_yt38_1MMLOQvh.mp4",
+   "out": [
+    200,
+    {
+     "data": {
+      "createPost": {
+       "message": "You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day."
+      }
+     }
+    }
+   ]
+  }
+ ]
+}
