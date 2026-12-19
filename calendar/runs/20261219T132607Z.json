@@ -1,0 +1,63 @@
+{
+ "dry_run": false,
+ "ran_at": "2026-12-19T13:26:06.531678+00:00",
+ "deleted": [
+  {
+   "id": "6b20ce2f08e878e28e7542b8",
+   "resp": {
+    "data": {
+     "deletePost": {
+      "__typename": "VoidMutationError",
+      "message": "Post not found"
+     }
+    }
+   }
+  }
+ ],
+ "scheduled_before": {
+  "Instagram": 10,
+  "Facebook": 10,
+  "YouTube": 10
+ },
+ "missing_future": 38,
+ "created": [],
+ "refused": [],
+ "scheduled_after": {
+  "Instagram": 10,
+  "Facebook": 10,
+  "YouTube": 10
+ },
+ "still_waiting": 38,
+ "next_waiting": [
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-20T14:05:00.000Z",
+   "video": "pack1_golu-ki-abcd-cut.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-21T05:30:00.000Z",
+   "video": "pack1_nahana-nahi.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-21T05:35:00.000Z",
+   "video": "pack1_nahana-nahi.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-21T12:30:00.000Z",
+   "video": "pack1_chhuk-chhuk-railgadi.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-21T12:35:00.000Z",
+   "video": "pack1_chhuk-chhuk-railgadi.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-21T14:00:00.000Z",
+   "video": "pack1_rang-birange-cut.mp4"
+  }
+ ]
+}
