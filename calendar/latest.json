@@ -1,6 +1,6 @@
 {
  "dry_run": false,
- "ran_at": "2026-12-19T22:23:13.606361+00:00",
+ "ran_at": "2026-12-20T01:43:27.510033+00:00",
  "deleted": [
   {
    "id": "6b20ce2f08e878e28e7542b8",
@@ -16,18 +16,11 @@
  ],
  "scheduled_before": {
   "Facebook": 10,
-  "Instagram": 9,
+  "Instagram": 10,
   "YouTube": 10
  },
- "missing_future": 38,
- "created": [
-  {
-   "channel": "Instagram",
-   "dueAt": "2026-12-20T14:05:00.000Z",
-   "video": "pack1_golu-ki-abcd-cut.mp4",
-   "id": "6b2703d2c7a6e541bdf32124"
-  }
- ],
+ "missing_future": 37,
+ "created": [],
  "refused": [],
  "scheduled_after": {
   "Facebook": 10,
