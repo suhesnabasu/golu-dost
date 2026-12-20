@@ -1,0 +1,12 @@
+# Brief — Ep 44 · गोलू की कहानियाँ #12 / Golu's Stories #12
+- **Title:** याद आती है 💌 / I Miss My Friend — "याद आती है 💌 | Missing a Friend Story for Kids in Hindi | Golu & Dost"
+- **Type:** कहानी / भावनाएँ (feelings story: MISSING SOMEONE → name it, make something, talk). Evening Sun 20 Dec 18:00 IST, IG + FB only (Sunday evening = no YouTube). Morning Ep43 = rhyme (Pat-a-cake, kitchen); last evening Ep42 = riddle → story.
+- **Setting:** NEW — Golu's BEDROOM at night: indigo wall (#3B3F7A), round window RIGHT with moon + twinkling stars, Mithu on the window sill, warm lamp LEFT on a bedside table, wooden headboard, coral quilt (#E86A5C, #F7B267 dots), a framed drawing of Golu + Chunmun on the wall.
+- **Cast:** Golu (in bed, quilt over his legs, centre), Bunny (on a pillow, LEFT), Mithu (window sill, RIGHT), Chunmun (only on a VIDEO CALL at his Nani's house — silent, squeaks), Mummy (arm only, holds the phone — the Ep43 rule: Mummy = arm only), kids' chorus (off-screen).
+- **Learning goal:** the feeling word याद आना / "I miss you" (Hindi 3× + English 3×) and what helps: कुछ बनाओ / Make something, बात करो / Talk. Missing someone is okay — friends come back.
+- **Emotional beat:** cheerful "Hello?" → nobody answers → sad (ears droop, worry brows) → Bunny wants the fast fix (run to Nani's at night!) → waits → making a drawing together → the phone rings → Chunmun misses Golu too → warm, cosy smile.
+- **Running gags:** Mithu repeats twice ("हैलो? हैलो?", "Miss you! Miss you!"); Mithu's 36th hat = the PAPER CUP of the string phone; Bunny too fast then "मेरी बारी?".
+- **Callbacks / continuity:** Chunmun (Ep22+, Ep42 seesaw pin) has gone to Nani's house for the winter holidays (new thread: he comes back with a surprise); Mummy's arm (Ep43); Bunny's patience arc.
+- **Length:** 44–50 s (story). Hook: frame 1 = Golu with the cup at his mouth, big "हैलो? / Hello?" card; the cup gag lands inside 3 s.
+- **Loop:** last 0.5 s = the cup drops back onto the sill and Golu lifts his cup again = frame 1.
+- **Viewer question:** "तुम्हें किसकी याद आती है? / Who do you miss?" with a 1 s pause.

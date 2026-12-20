@@ -1,0 +1,6 @@
+# Music & sound — Ep44
+- Song: music_gm.make_song seed 251 prog 0, 120 bpm (own melody, FluidR3 MIT soundfont); chimes on the hat, the star, the call, 'it's okay', recap 1; finale on recap 3. Music ducks to 55% during the sad moment (g2→b2) and to 30% in the viewer pause; voices duck the bed by 70%.
+- Character colours from the series theme come from make_song's instruments (xylophone/glock lead).
+- SFX (HyperFrames bundled, Pixabay licence; peaks aligned 1 frame after the picture): whoosh/whoosh-short on cup moves, Bunny's zoom and the arm; pop on cards, paper, star, recap pills; sparkle on the hat/star/Chunmun's drawing; chime on the bye. Two tiny synthesised sounds (no samples): a soft phone trill (3 bursts) and Chunmun's squeaks.
+- Loudness: final mix −14 LUFS target (measured −14.5 LUFS integrated), true peak −1 dBTP.
+- Cue sheet (line: start s, dur s): g1 0.25 (2.24), m1 2.55 (1.12), b1 3.75 (1.26), g2 5.13 (2.06), k1 7.29 (1.84), m2 9.21 (2.08), b2 11.39 (1.62), g3 13.07 (2.88), b3 16.05 (1.06), g4 17.21 (1.83), k2 19.12 (1.68), b4 20.95 (0.71), b5 22.21 (1.02), g5 24.03 (3.32), k3 27.43 (1.32), g6 28.85 (2.96), b6 31.91 (1.95), g6b 33.96 (2.94), g7 37.02 (3.46), k4 40.58 (2.29), g8 43.02 (1.73), g9 45.75 (2.65)

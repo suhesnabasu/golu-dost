@@ -1,0 +1,13 @@
+# 02 Brief — Ep043 (posts Sun 20 Dec 2026, 11:00 IST — rhyme day)
+- Why 20 Dec: this run started 19 Dec 14:04 IST, after the 19 Dec 11:00 slot (next_post_date_11) had passed → RUNBOOK rule "if that has also passed, tomorrow" → Sunday 20 Dec = rhyme day (GROWTH RULES §4).
+- Title: थप-थप केक | Pat-a-cake: B for Bunny! — "थप-थप केक 🎂 Pat a Cake | Hindi Rhymes for Kids | Golu & Dost #shorts"
+- Series: गोलू की कविता #12 / Golu's Rhymes #12. Type: गाना (traditional rhyme, Roud 6486, first recorded 1698 — English = the 4 standard lines, Hindi = OUR OWN words, OUR OWN music_gm melody). Evening slot's latest = Ep42 riddle → different type.
+- Setting: Golu's KITCHEN on a SUNNY WINTER LATE MORNING (Ep22/Ep39 kitchen re-lit: day window with a small smiling sun, lamp off, holiday string-lights kept for Christmas week) + NEW low baking table, wooden board पटरा, dough ball, rolling pin बेलन, round cake tin, NEW glossy OVEN on a low cabinet (right).
+- Cast (L→R): Bunny on her pink kitchen stool · Golu behind the table (centre) · oven (right); Mithu on the window sill (top-left). NEW: Golu's MUMMY appears only as a big periwinkle arm with a red quilted oven mitt (first family member on screen; adult does the oven). Voices: golu, bunny, mithu, kids (chorus; lip-sync on Bunny for chorus lines).
+- Learning (each 3×, Hindi first): थपको — Pat · बेलो — Roll · लिखो — Mark (letters B, M, G). Bonus: first letters of friends' names.
+- Emotional beat: excitement → curiosity ("B किसके लिए?") → warmth: a cake for everyone.
+- Running gags: Mithu repeats twice ("Cake! Cake!", "M for Mithu! M for Mithu!"); hat #36 = a pink pleated PAPER CUPCAKE CASE; Bunny asks "मेरी बारी?" and waits (patience arc); trunk-is-my-hand gag (Golu pats with his trunk).
+- Callback: Ep39 kitchen + pink stool; Bunny's paper crown stays on; string-lights from Ep37/39.
+- Safety: only a grown-up's mitt touches the oven ("ओवन? बड़ों का काम! / Grown-ups only!"); no knives, no flame, no hot steam on anyone; flour puff is soft (no sneeze).
+- Loop: "चलो, फिर से!" → cupcakes sparkle away, dough ball back on the board, Golu's trunk raised = frame 1 (trunk comes down "थप!").
+- Length target ~42 s (rhyme). Badge "गोलू की कविता #12 · Golu's Rhymes".

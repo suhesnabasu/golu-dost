@@ -1,0 +1,2 @@
+# Voices — Fish job Ep044_miss_friend: 26/26 takes ok, no Kokoro.
+Roles: golu/mithu = Fish 'Girl kid' voice, bunny = 'indian girl', kids = 2-take chorus (same voices as every episode). fish_prep.py (clean + level), tight.py (inner pauses > 0.16 s → 0.13 s; tempo g1 1.16, g5 1.1, g3/g6 1.08, g7/g6b 1.06, m2 1.1, g9 1.05), kids.py (two takes aligned word by word: k1/k2/k3 2 groups, k4 3 groups, tempo ≤ 1.35×). Total 49.0 s. Measured only, not listened to (no audio playback in this workspace).

@@ -1,0 +1,3 @@
+# 08 Voices — Ep043
+All Fish Audio S2.1 Pro via the Drive drop-box (job Ep043_pat_a_cake): 31/31 takes "ok" on the first try, 23 lines, NO Kokoro. Same voices per role as always (voices_fish.py ROLE: golu/mithu = "Girl kid" voice with role tags, bunny = "indian girl", kids = 2-take chorus).
+voices.py (Ep41 tool): trims pauses, tempo-fits verse lines (v1 1.9, v2 1.85, v3 2.3, v4 1.85, e1 1.95, e2 1.92, e3 2.15, e4 2.4 s; v3 ×1.18 and e4 ×1.19 are the fastest), kids chorus = both takes when close in length, else the best take + a pitched copy. Durations in timing.json "D"; cue sheet re-timed from them (timing.py). Checked by numbers only (lengths 0.70–3.17 s, no silent file), not by ear.
