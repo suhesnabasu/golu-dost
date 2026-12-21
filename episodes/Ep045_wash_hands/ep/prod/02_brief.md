@@ -1,0 +1,12 @@
+# 02 Brief — Ep045 (posts Mon 21 Dec 2026, 11:00 IST — rhyme day)
+- Title: ऐसे हम हाथ धोते हैं | This Is the Way We Wash Our Hands — YouTube: "ऐसे हम हाथ धोते हैं 🧼 This Is the Way We Wash Our Hands | Golu & Dost #shorts"
+- Series: गोलू की कविता #13 / Golu's Rhymes #13. Type: गाना (traditional rhyme "Here We Go Round the Mulberry Bush", Roud 7882, Halliwell 1849 — English = traditional verse form "This is the way we …, on a cold and frosty morning"; Hindi = OUR OWN words; OUR OWN music_gm melody, never the Nancy Dawson tune). Evening slot's latest = Ep44 feelings story → different type. Last morning = Ep43 Pat-a-cake (kitchen).
+- Setting (NEW): Golu's FRONT YARD आँगन beside his hut on a FOGGY WINTER MORNING — pale sky, drifting white mist bands that thin out as the song goes on, small smiling sun breaking through (right, below the watermark box), Ep37 hut (left, Mithu on the roof peak), NEW glossy HAND PUMP हैंडपंप (right) with a steel bucket, NEW clothesline with Golu's Ep20 green sweater + pink cap pegged on it, Bunny's wooden crate (left).
+- Cast L→R: Mithu (hut roof, top-left) · Bunny on the crate (left) · Golu (centre) · hand pump (right). Kids' chorus off-screen (lip-sync on Bunny for chorus lines, as Ep43). Voices: golu, bunny, mithu, kids.
+- Learning (each ≥3×, Hindi first): हाथ — Hands · दाँत — Teeth · स्वेटर — Sweater. Habit message: morning routine — wash hands with soap slowly and properly (not in a rush), brush teeth, wear warm clothes in the cold.
+- Emotional beat: brrr cold-surprise → fun routine song → Bunny rushes → slows down, does it properly → proud.
+- Running gags: Mithu repeats twice ("Cold! Cold!", "Bubble hat! Bubble hat!"); Mithu's hat #38 = a big rainbow SOAP BUBBLE that lands on his crown (pops for the loop); Bunny asks "मेरी बारी?" and waits for Golu's nod (patience arc); Golu's trunk gag (he presses the pump handle with his trunk).
+- Callbacks: Golu's Ep20 winter clothes (green sweater, pink cap, yellow mittens) — now he puts them on himself; Ep37/Ep28 hut; Bunny's crate; Chunmun is still at his Nani's (not in this episode — continuity).
+- Safety/health: soap + water, rub slowly ("साबुन से, धीरे-धीरे / With soap, slowly!"); water only from the pump into hands/bucket, nobody slips; no hot water/fire.
+- Loop: last 0.5 s = sweater/cap sparkle back onto the clothesline, mist rolls back, Golu's trunk raised at the pump handle = frame 1 (trunk presses "ठक!").
+- Length target ~45–50 s (rhyme with a twist). Badge "गोलू की कविता #13 · Golu's Rhymes".
