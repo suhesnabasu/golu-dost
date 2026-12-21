@@ -1,6 +1,6 @@
 {
  "dry_run": false,
- "ran_at": "2026-12-20T22:36:33.192009+00:00",
+ "ran_at": "2026-12-21T03:51:04.098134+00:00",
  "deleted": [
   {
    "id": "6b20ce2f08e878e28e7542b8",
@@ -15,31 +15,12 @@
   }
  ],
  "scheduled_before": {
-  "Facebook": 9,
-  "Instagram": 8,
+  "Facebook": 10,
+  "Instagram": 10,
   "YouTube": 9
  },
- "missing_future": 31,
- "created": [
-  {
-   "channel": "Instagram",
-   "dueAt": "2026-12-21T14:00:00.000Z",
-   "video": "pack1_rang-birange-cut.mp4",
-   "id": "6b285873544619e160424977"
-  },
-  {
-   "channel": "Instagram",
-   "dueAt": "2026-12-21T14:05:00.000Z",
-   "video": "pack1_rang-birange-cut.mp4",
-   "id": "6b28587469ca630ae2566aa1"
-  },
-  {
-   "channel": "Facebook",
-   "dueAt": "2026-12-23T12:30:00.000Z",
-   "video": "kahani_beanstalk.mp4",
-   "id": "6b2858741ade8fa540caf931"
-  }
- ],
+ "missing_future": 28,
+ "created": [],
  "refused": [],
  "scheduled_after": {
   "Facebook": 10,
