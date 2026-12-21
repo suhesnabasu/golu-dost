@@ -1,0 +1,100 @@
+{
+ "dry_run": false,
+ "ran_at": "2026-12-21T07:28:04.069655+00:00",
+ "deleted": [
+  {
+   "id": "6b20ce2f08e878e28e7542b8",
+   "resp": {
+    "data": {
+     "deletePost": {
+      "__typename": "VoidMutationError",
+      "message": "Post not found"
+     }
+    }
+   }
+  }
+ ],
+ "scheduled_before": {
+  "Instagram": 6,
+  "Facebook": 8,
+  "YouTube": 8
+ },
+ "missing_future": 28,
+ "created": [
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-22T05:30:00.000Z",
+   "video": "kahani_cinderella.mp4",
+   "id": "6b28d505544619e1606bb9f6"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-22T12:30:00.000Z",
+   "video": "kahani_snow-white.mp4",
+   "id": "6b28d5061ade8fa540f3b69c"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-22T14:00:00.000Z",
+   "video": "kahani_jungle-book.mp4",
+   "id": "6b28d507e5e3a1422b59a1b5"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-23T05:30:00.000Z",
+   "video": "kahani_aladdin.mp4",
+   "id": "6b28d507f2c012c1b7b21d88"
+  },
+  {
+   "channel": "Facebook",
+   "dueAt": "2026-12-23T14:00:00.000Z",
+   "video": "kahani_teen-suar.mp4",
+   "id": "6b28d508e5e3a1422b59a50f"
+  },
+  {
+   "channel": "Facebook",
+   "dueAt": "2026-12-24T05:30:00.000Z",
+   "video": "pack1_ginti-laddoo.mp4",
+   "id": "6b28d50969ca630ae28021e9"
+  }
+ ],
+ "refused": [],
+ "scheduled_after": {
+  "Instagram": 10,
+  "Facebook": 10,
+  "YouTube": 8
+ },
+ "still_waiting": 22,
+ "next_waiting": [
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-23T12:30:00.000Z",
+   "video": "kahani_beanstalk.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-23T14:00:00.000Z",
+   "video": "kahani_teen-suar.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-24T05:30:00.000Z",
+   "video": "pack1_ginti-laddoo.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-24T05:35:00.000Z",
+   "video": "pack1_ginti-laddoo.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-24T12:30:00.000Z",
+   "video": "pack1_akkad-bakkad.mp4"
+  },
+  {
+   "channel": "Facebook",
+   "dueAt": "2026-12-24T12:30:00.000Z",
+   "video": "pack1_akkad-bakkad.mp4"
+  }
+ ]
+}
