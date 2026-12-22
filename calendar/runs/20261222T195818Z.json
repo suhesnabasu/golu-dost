@@ -1,0 +1,76 @@
+{
+ "dry_run": false,
+ "ran_at": "2026-12-22T19:58:15.904236+00:00",
+ "deleted": [
+  {
+   "id": "6b20ce2f08e878e28e7542b8",
+   "resp": {
+    "data": {
+     "deletePost": {
+      "__typename": "VoidMutationError",
+      "message": "Post not found"
+     }
+    }
+   }
+  }
+ ],
+ "scheduled_before": {
+  "Facebook": 9,
+  "Instagram": 9,
+  "YouTube": 9
+ },
+ "missing_future": 15,
+ "created": [
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-24T12:30:00.000Z",
+   "video": "pack1_akkad-bakkad.mp4",
+   "id": "6b2ad65932ae528f001cc58b"
+  },
+  {
+   "channel": "Facebook",
+   "dueAt": "2026-12-25T12:30:00.000Z",
+   "video": "holiday_golu-xmas-2-chhotu-kho-gaya.mp4",
+   "id": "6b2ad659686d599fa874bf0a"
+  }
+ ],
+ "refused": [],
+ "scheduled_after": {
+  "Facebook": 10,
+  "Instagram": 10,
+  "YouTube": 9
+ },
+ "still_waiting": 13,
+ "next_waiting": [
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-24T12:35:00.000Z",
+   "video": "pack1_akkad-bakkad.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-24T14:00:00.000Z",
+   "video": "pack1_gyarah-se-bees-cut.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-24T14:05:00.000Z",
+   "video": "pack1_gyarah-se-bees-cut.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-25T05:30:00.000Z",
+   "video": "holiday_golu-xmas-1-santa-aaye.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-25T05:35:00.000Z",
+   "video": "holiday_golu-xmas-1-santa-aaye.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-25T12:30:00.000Z",
+   "video": "holiday_golu-xmas-2-chhotu-kho-gaya.mp4"
+  }
+ ]
+}

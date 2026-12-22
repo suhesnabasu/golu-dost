@@ -1,6 +1,6 @@
 {
  "dry_run": false,
- "ran_at": "2026-12-22T13:25:14.925742+00:00",
+ "ran_at": "2026-12-22T19:58:15.904236+00:00",
  "deleted": [
   {
    "id": "6b20ce2f08e878e28e7542b8",
@@ -15,32 +15,33 @@
   }
  ],
  "scheduled_before": {
-  "Instagram": 10,
   "Facebook": 9,
+  "Instagram": 9,
   "YouTube": 9
  },
- "missing_future": 16,
+ "missing_future": 15,
  "created": [
   {
+   "channel": "Instagram",
+   "dueAt": "2026-12-24T12:30:00.000Z",
+   "video": "pack1_akkad-bakkad.mp4",
+   "id": "6b2ad65932ae528f001cc58b"
+  },
+  {
    "channel": "Facebook",
-   "dueAt": "2026-12-25T05:30:00.000Z",
-   "video": "holiday_golu-xmas-1-santa-aaye.mp4",
-   "id": "6b2a7a3c2e721ce1592c5071"
+   "dueAt": "2026-12-25T12:30:00.000Z",
+   "video": "holiday_golu-xmas-2-chhotu-kho-gaya.mp4",
+   "id": "6b2ad659686d599fa874bf0a"
   }
  ],
  "refused": [],
  "scheduled_after": {
-  "Instagram": 10,
   "Facebook": 10,
+  "Instagram": 10,
   "YouTube": 9
  },
- "still_waiting": 15,
+ "still_waiting": 13,
  "next_waiting": [
-  {
-   "channel": "Instagram",
-   "dueAt": "2026-12-24T12:30:00.000Z",
-   "video": "pack1_akkad-bakkad.mp4"
-  },
   {
    "channel": "Instagram",
    "dueAt": "2026-12-24T12:35:00.000Z",
@@ -65,6 +66,11 @@
    "channel": "Instagram",
    "dueAt": "2026-12-25T05:35:00.000Z",
    "video": "holiday_golu-xmas-1-santa-aaye.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-25T12:30:00.000Z",
+   "video": "holiday_golu-xmas-2-chhotu-kho-gaya.mp4"
   }
  ]
 }
