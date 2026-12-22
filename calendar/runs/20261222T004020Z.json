@@ -1,0 +1,63 @@
+{
+ "dry_run": false,
+ "ran_at": "2026-12-22T00:40:19.644556+00:00",
+ "deleted": [
+  {
+   "id": "6b20ce2f08e878e28e7542b8",
+   "resp": {
+    "data": {
+     "deletePost": {
+      "__typename": "VoidMutationError",
+      "message": "Post not found"
+     }
+    }
+   }
+  }
+ ],
+ "scheduled_before": {
+  "Facebook": 10,
+  "Instagram": 10,
+  "YouTube": 10
+ },
+ "missing_future": 19,
+ "created": [],
+ "refused": [],
+ "scheduled_after": {
+  "Facebook": 10,
+  "Instagram": 10,
+  "YouTube": 10
+ },
+ "still_waiting": 19,
+ "next_waiting": [
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-24T05:30:00.000Z",
+   "video": "pack1_ginti-laddoo.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-24T05:35:00.000Z",
+   "video": "pack1_ginti-laddoo.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-24T12:30:00.000Z",
+   "video": "pack1_akkad-bakkad.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-24T12:35:00.000Z",
+   "video": "pack1_akkad-bakkad.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-24T14:00:00.000Z",
+   "video": "pack1_gyarah-se-bees-cut.mp4"
+  },
+  {
+   "channel": "Facebook",
+   "dueAt": "2026-12-24T14:00:00.000Z",
+   "video": "pack1_gyarah-se-bees-cut.mp4"
+  }
+ ]
+}
