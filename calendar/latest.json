@@ -1,6 +1,6 @@
 {
  "dry_run": false,
- "ran_at": "2026-12-22T00:40:19.644556+00:00",
+ "ran_at": "2026-12-22T07:39:45.458289+00:00",
  "deleted": [
   {
    "id": "6b20ce2f08e878e28e7542b8",
@@ -15,30 +15,39 @@
   }
  ],
  "scheduled_before": {
-  "Facebook": 10,
-  "Instagram": 10,
-  "YouTube": 10
+  "Instagram": 8,
+  "Facebook": 9,
+  "YouTube": 9
  },
  "missing_future": 19,
- "created": [],
- "refused": [],
- "scheduled_after": {
-  "Facebook": 10,
-  "Instagram": 10,
-  "YouTube": 10
- },
- "still_waiting": 19,
- "next_waiting": [
+ "created": [
   {
    "channel": "Instagram",
    "dueAt": "2026-12-24T05:30:00.000Z",
-   "video": "pack1_ginti-laddoo.mp4"
+   "video": "pack1_ginti-laddoo.mp4",
+   "id": "6b2a29428ce2727aa12ef123"
   },
   {
    "channel": "Instagram",
    "dueAt": "2026-12-24T05:35:00.000Z",
-   "video": "pack1_ginti-laddoo.mp4"
+   "video": "pack1_ginti-laddoo.mp4",
+   "id": "6b2a2942b73269c5662ff6eb"
   },
+  {
+   "channel": "Facebook",
+   "dueAt": "2026-12-24T14:00:00.000Z",
+   "video": "pack1_gyarah-se-bees-cut.mp4",
+   "id": "6b2a2943b3fbd43a63c34d2c"
+  }
+ ],
+ "refused": [],
+ "scheduled_after": {
+  "Instagram": 10,
+  "Facebook": 10,
+  "YouTube": 9
+ },
+ "still_waiting": 16,
+ "next_waiting": [
   {
    "channel": "Instagram",
    "dueAt": "2026-12-24T12:30:00.000Z",
@@ -55,9 +64,19 @@
    "video": "pack1_gyarah-se-bees-cut.mp4"
   },
   {
-   "channel": "Facebook",
-   "dueAt": "2026-12-24T14:00:00.000Z",
+   "channel": "Instagram",
+   "dueAt": "2026-12-24T14:05:00.000Z",
    "video": "pack1_gyarah-se-bees-cut.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-25T05:30:00.000Z",
+   "video": "holiday_golu-xmas-1-santa-aaye.mp4"
+  },
+  {
+   "channel": "Facebook",
+   "dueAt": "2026-12-25T05:30:00.000Z",
+   "video": "holiday_golu-xmas-1-santa-aaye.mp4"
   }
  ]
 }
