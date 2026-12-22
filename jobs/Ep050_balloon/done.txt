@@ -1,0 +1,15 @@
+ok g1
+ok g2
+ok b1
+ok m1
+ok b2
+ok g3
+ok m2
+ok g7
+ok g4
+ok k1_a
+ok k1_b
+ok b3
+ok m3
+ok g5
+ok g6
