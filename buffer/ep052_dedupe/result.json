@@ -1,0 +1,26 @@
+{
+ "job": "ep052_dedupe",
+ "results": [],
+ "raw": [
+  [
+   200,
+   {
+    "data": {
+     "deletePost": {
+      "__typename": "DeletePostSuccess"
+     }
+    }
+   }
+  ],
+  [
+   200,
+   {
+    "data": {
+     "deletePost": {
+      "__typename": "DeletePostSuccess"
+     }
+    }
+   }
+  ]
+ ]
+}
