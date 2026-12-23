@@ -1,6 +1,6 @@
 {
  "dry_run": false,
- "ran_at": "2026-12-23T07:26:22.025086+00:00",
+ "ran_at": "2026-12-23T12:42:40.142026+00:00",
  "deleted": [
   {
    "id": "6b20ce2f08e878e28e7542b8",
@@ -15,47 +15,16 @@
   }
  ],
  "scheduled_before": {
-  "Facebook": 8,
-  "Instagram": 7,
+  "Instagram": 10,
+  "Facebook": 10,
   "YouTube": 8
  },
- "missing_future": 13,
- "created": [
-  {
-   "channel": "Instagram",
-   "dueAt": "2026-12-24T12:35:00.000Z",
-   "video": "pack1_akkad-bakkad.mp4",
-   "id": "6b2b779ffe6c0470f1068766"
-  },
-  {
-   "channel": "Instagram",
-   "dueAt": "2026-12-24T14:00:00.000Z",
-   "video": "pack1_gyarah-se-bees-cut.mp4",
-   "id": "6b2b77a029ec2a29f8364bba"
-  },
-  {
-   "channel": "Instagram",
-   "dueAt": "2026-12-24T14:05:00.000Z",
-   "video": "pack1_gyarah-se-bees-cut.mp4",
-   "id": "6b2b77a0b381c8984ad191a9"
-  },
-  {
-   "channel": "Facebook",
-   "dueAt": "2026-12-25T14:00:00.000Z",
-   "video": "holiday_golu-xmas-3-tohfe.mp4",
-   "id": "6b2b77a1fe6c0470f1068767"
-  },
-  {
-   "channel": "Facebook",
-   "dueAt": "2027-01-01T05:30:00.000Z",
-   "video": "holiday_golu-ka-naya-saal.mp4",
-   "id": "6b2b77a1c6a47845f39fcd23"
-  }
- ],
+ "missing_future": 8,
+ "created": [],
  "refused": [],
  "scheduled_after": {
-  "Facebook": 10,
   "Instagram": 10,
+  "Facebook": 10,
   "YouTube": 8
  },
  "still_waiting": 8,
