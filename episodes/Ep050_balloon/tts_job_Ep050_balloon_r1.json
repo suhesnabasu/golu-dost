@@ -1,0 +1,16 @@
+{
+ "engine": "fish",
+ "model": "s2.1-pro-free",
+ "lines": [
+  {
+   "id": "b1",
+   "text": "[sweet, soft, giggly little girl] [curious, asking softly] हम्म्म्म?",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "g8",
+   "text": "[cheerful, excited little child] [starts to giggle] ही-ही-ही!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  }
+ ]
+}

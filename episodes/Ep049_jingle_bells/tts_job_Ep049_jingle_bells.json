@@ -1,0 +1,181 @@
+{
+ "engine": "fish",
+ "model": "s2.1-pro-free",
+ "lines": [
+  {
+   "id": "h1",
+   "text": "[cheerful, excited little child] अरे! बर्फ़!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "m1",
+   "text": "[squeaky, playful, fast little voice] Snow hat! Snow hat!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "g1",
+   "text": "[cheerful, excited little child] बैठो, पकड़ो! चलो… फिसलो!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k1_a",
+   "text": "[happy children cheering together] Hold on! Slide!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k1_b",
+   "text": "[happy children cheering together] Hold on! Slide!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "v1",
+   "text": "[cheerful, excited little child] टन-टन घंटी, टन-टन घंटी!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "v2_a",
+   "text": "[happy children cheering together] बजती जाए, आहा!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "v2_b",
+   "text": "[happy children cheering together] बजती जाए, आहा!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "v3",
+   "text": "[cheerful, excited little child] बर्फ़ पे फिसलें, हँसते जाएँ!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "v4_a",
+   "text": "[happy children cheering together] बर्फ़ की गाड़ी, वाह!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "v4_b",
+   "text": "[happy children cheering together] बर्फ़ की गाड़ी, वाह!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "b1",
+   "text": "[sweet, soft, giggly little girl] मेरी बारी? मैं बजाऊँ?",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "g2",
+   "text": "[cheerful, excited little child] शाबाश, बनी! बजाओ!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "e1_a",
+   "text": "[happy children cheering together] Jingle bells, jingle bells,",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "e1_b",
+   "text": "[happy children cheering together] Jingle bells, jingle bells,",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "e2_a",
+   "text": "[happy children cheering together] jingle all the way!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "e2_b",
+   "text": "[happy children cheering together] jingle all the way!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "e3_a",
+   "text": "[happy children cheering together] Oh, what fun it is to ride",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "e3_b",
+   "text": "[happy children cheering together] Oh, what fun it is to ride",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "e4_a",
+   "text": "[happy children cheering together] in a one-horse open sleigh!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "e4_b",
+   "text": "[happy children cheering together] in a one-horse open sleigh!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "m2",
+   "text": "[squeaky, playful, fast little voice] One-elephant open sleigh! One-elephant open sleigh!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "g3",
+   "text": "[cheerful, excited little child] घोड़ा नहीं, हाथी!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "r1",
+   "text": "[cheerful, excited little child] घंटी!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "r2",
+   "text": "[squeaky, playful, fast little voice] Bell! Bell!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "r3",
+   "text": "[cheerful, excited little child] बर्फ़!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "r4",
+   "text": "[squeaky, playful, fast little voice] Snow! Snow!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "r5",
+   "text": "[cheerful, excited little child] फिसलो!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "r6",
+   "text": "[squeaky, playful, fast little voice] Slide! Slide!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "r7_a",
+   "text": "[happy children cheering together] Bell, snow, slide!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "r7_b",
+   "text": "[happy children cheering together] Bell, snow, slide!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "x1",
+   "text": "[cheerful, excited little child] तुमने बर्फ़ देखी है?",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "x2",
+   "text": "[cheerful, excited little child] चलो, फिर से!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "x3_a",
+   "text": "[happy children cheering together] Again!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "x3_b",
+   "text": "[happy children cheering together] Again!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  }
+ ]
+}

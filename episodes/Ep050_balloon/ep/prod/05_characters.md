@@ -1,0 +1,10 @@
+# Ep50 — Characters & world (Stage 5)
+- **Golu** v2 soft-3D (template GOLU + Ep20 rig): Ep20 GREEN SWEATER + sleeves only (no cap/mittens/socks — his curly tuft must show), orange scarf + scarf tail + yellow bow-knot (signature) on top. World 470/1760, scale .8.
+  Expressions: happy-closed (boings, laughs), surprised (look up), worry brows #g-worry ("उह-ओह!", "हैं?"), proud trumpet. Trunk range −46°…−30° only.
+  NEW rig: #g-tuft (the two curls wrapped) ↔ #g-zap (4 straight standing hairs + 3 gold twinkles #g-zapt) for the static gag. Body offsets #rgolu x/y written per frame (head shake, laugh hops) so the stuck balloon rides along.
+- **Bunny** v2 (bunny_v2 + Ep33 paper crown + #b-rest), on her पीढ़ा stool right (840/1636, .52). NEW wrapper #bsq (landing squash). Acting: two foot taps → paw up + "?" bubble → waits for two nods → zoom-leap (rbunny −154/−560 local) + left-paw swat → back; "ऊप्स!" paws to mouth; giggles + hops.
+- **Mithu** v2 glossy on the clothes-pole top, moved to 180/1120 (.7) so he isn't cut by the left edge. Ducks (mbody squash) as the balloon passes right of/below him; laughs twice.
+- **Hat #43 = paper PARTY HAT** (NEW prop party_hat(): sky-blue cone, pink stripes, gold dots, gold rim + gold pom-pom). Hangs on the garland nail at x 300 (scale .8), flips onto Mithu with the gust (Mithu-local translate(16,−226) rotate(−8) scale 1.25), bowed back for the loop.
+- **NEW prop: red BALLOON** (balloon(): glossy gradient gBal #ffb3b8→#ff5a68→#e3263c→#a81428, knot, highlight, f3d; rx 66 ry 78 world; NO string; never pops). Moved only by per-frame attr transforms (Python keyframes).
+- **NEW set dressing**: Ep46 courtyard re-lit at golden hour (sky #9ec3ea→#f6d6c2→#ffe9c7, sun 905/905, warm wall light); shawl/towel/clothes-line and charpai removed; NEW New-Year paper BUNTING garland under the eave (6 nails, 5 swags, 25 flags pink/yellow/teal/lilac/orange/blue) with an empty RED CLIP at x 480 (the balloon's spot) + dashed ghost balloon.
+- Gust: soft white puff column from the trunk tip up the RIGHT side of his head (never over his eyes).
