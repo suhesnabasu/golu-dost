@@ -1,0 +1,150 @@
+{
+ "g1": {
+  "role": "golu",
+  "dur": 1.79
+ },
+ "m1": {
+  "role": "mithu",
+  "dur": 1.88
+ },
+ "g2": {
+  "role": "golu",
+  "dur": 1.32
+ },
+ "g3": {
+  "role": "golu",
+  "dur": 1.98
+ },
+ "k1": {
+  "role": "kids",
+  "dur": 1.39
+ },
+ "h1": {
+  "role": "golu",
+  "dur": 0.56
+ },
+ "h2": {
+  "role": "golu",
+  "dur": 0.65
+ },
+ "h3": {
+  "role": "golu",
+  "dur": 0.62
+ },
+ "h4": {
+  "role": "golu",
+  "dur": 0.54
+ },
+ "h5": {
+  "role": "golu",
+  "dur": 0.48
+ },
+ "h6": {
+  "role": "golu",
+  "dur": 0.5
+ },
+ "h7": {
+  "role": "golu",
+  "dur": 0.59
+ },
+ "h8": {
+  "role": "golu",
+  "dur": 0.75
+ },
+ "h9": {
+  "role": "golu",
+  "dur": 0.65
+ },
+ "h10": {
+  "role": "golu",
+  "dur": 0.55
+ },
+ "bh7": {
+  "role": "bunny",
+  "dur": 0.47
+ },
+ "bh8": {
+  "role": "bunny",
+  "dur": 0.6
+ },
+ "bh9": {
+  "role": "bunny",
+  "dur": 0.59
+ },
+ "e1": {
+  "role": "kids",
+  "dur": 0.64
+ },
+ "e2": {
+  "role": "kids",
+  "dur": 0.5
+ },
+ "e3": {
+  "role": "kids",
+  "dur": 0.74
+ },
+ "e4": {
+  "role": "kids",
+  "dur": 0.78
+ },
+ "e5": {
+  "role": "kids",
+  "dur": 0.68
+ },
+ "e6": {
+  "role": "kids",
+  "dur": 0.65
+ },
+ "e7": {
+  "role": "kids",
+  "dur": 0.75
+ },
+ "e8": {
+  "role": "kids",
+  "dur": 0.52
+ },
+ "e9": {
+  "role": "kids",
+  "dur": 0.89
+ },
+ "e10": {
+  "role": "kids",
+  "dur": 0.55
+ },
+ "b1": {
+  "role": "bunny",
+  "dur": 1.29
+ },
+ "g6": {
+  "role": "golu",
+  "dur": 2.01
+ },
+ "g7": {
+  "role": "golu",
+  "dur": 1.97
+ },
+ "m2": {
+  "role": "mithu",
+  "dur": 1.47
+ },
+ "g8": {
+  "role": "golu",
+  "dur": 3.35
+ },
+ "k6": {
+  "role": "kids",
+  "dur": 1.11
+ },
+ "r0": {
+  "role": "golu",
+  "dur": 0.9
+ },
+ "g9": {
+  "role": "golu",
+  "dur": 1.42
+ },
+ "k7": {
+  "role": "kids",
+  "dur": 1.04
+ }
+}

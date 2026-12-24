@@ -1,0 +1,3 @@
+# Ep51 — Animation & build (Stage 9)
+gen_episode.py (from the Ep47 build: same rig files golu_rig_ep20.py / helpers_part.py / mithu_src.txt / bunny_v2.svg.txt, clamped look()/blook()/mlook(), lip-sync by opacity swap + svgOrigin). One paused GSAP timeline, 714 tweens, absolute values only. Every ornament is moved only by attr-transform tweens (tfr) — box → arc → branch with squash; Bunny's zip = x/y on #dbunny + streak; star = fly() from the trunk tip (tipw(RUP)). Frame-1 state of the title card is also gsap.set outside the timeline (a set at t=0 did not show on the first seek).
+hyperframes check: 0 errors (contrast errors on white numerals fixed with white badges + darker row colours). Snapshots: qa_full sheet every 2 s + zoom crops of Golu/Mithu.

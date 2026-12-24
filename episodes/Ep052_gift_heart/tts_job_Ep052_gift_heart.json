@@ -1,0 +1,151 @@
+{
+ "engine": "fish",
+ "model": "s2.1-pro-free",
+ "lines": [
+  {
+   "id": "g1",
+   "text": "[cheerful, excited little child] श्श्श! बनी सो रही है।",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "m1",
+   "text": "[squeaky, playful, fast little voice] श्श्श! श्श्श!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "m2",
+   "text": "[squeaky, playful, fast little voice] मेरी टोपी! मेरी टोपी!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "g2",
+   "text": "[cheerful, excited little child] कल क्रिसमस है!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "g3",
+   "text": "[cheerful, excited little child] मैं बनी के लिए तोहफ़ा बनाऊँगा!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k1_a",
+   "text": "[happy children cheering together] तोहफ़ा! A gift!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k1_b",
+   "text": "[happy children cheering together] तोहफ़ा! A gift!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "g4",
+   "text": "[cheerful, excited little child] पर… यह तो बहुत छोटा है।",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "m3",
+   "text": "[squeaky, playful, fast little voice] प्यारा! प्यारा!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "gs",
+   "text": "[cheerful, excited little child] श्श्श, मिठू!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "b1",
+   "text": "[sweet, soft, giggly little girl] गोलू? क्या बना रहे हो?",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "g5",
+   "text": "[cheerful, excited little child] बनी, यह तुम्हारे लिए!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "b2",
+   "text": "[sweet, soft, giggly little girl] मेरे लिए? छोटा नहीं… प्यारा है!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "b3",
+   "text": "[sweet, soft, giggly little girl] मेरी बारी? मैं भी दूँ?",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "g6",
+   "text": "[cheerful, excited little child] हाँ, बनी!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "b4",
+   "text": "[sweet, soft, giggly little girl] मैंने बनाया… तुम्हारे लिए, एक तारा!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "g7",
+   "text": "[cheerful, excited little child] मेरे लिए? धन्यवाद, बनी!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "g8",
+   "text": "[cheerful, excited little child] तोहफ़ा दिल से!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "b5",
+   "text": "[sweet, soft, giggly little girl] तोहफ़ा दिल से!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "k2_a",
+   "text": "[happy children cheering together] A gift from the heart!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k2_b",
+   "text": "[happy children cheering together] A gift from the heart!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "g9",
+   "text": "[cheerful, excited little child] देने में ख़ुशी है!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k3_a",
+   "text": "[happy children cheering together] Giving makes us happy!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k3_b",
+   "text": "[happy children cheering together] Giving makes us happy!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "m4",
+   "text": "[squeaky, playful, fast little voice] Happy! Happy!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "g10",
+   "text": "[cheerful, excited little child] तुम किसे तोहफ़ा दोगे?",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "g11",
+   "text": "[cheerful, excited little child] क्रिसमस मुबारक! कल फिर मिलेंगे!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k4_a",
+   "text": "[happy children cheering together] Merry Christmas! See you tomorrow!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k4_b",
+   "text": "[happy children cheering together] Merry Christmas! See you tomorrow!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  }
+ ]
+}

@@ -1,0 +1,3 @@
+# Ep51 — Voices (Stage 8)
+Fish Audio S2.1 Pro via the Drive drop-box (tts_job_Ep051_counting_xmas.json, public folder id 1LAVOZuxGXTwBTi4s6n-CigyMKbn8f_U_): 37 lines / 50 takes (kids = 2 takes each, merged by fish_prep.py) — ALL 50 OK on the first job, no Kokoro. Same voice per role as every episode (voices_fish.ROLE).
+Tightened with tight.py (inner pauses → 0.13 s; tempo g8 1.1, g6 1.08, g1/m1/g7/m2 1.05): g1 2.54→1.79, g6 2.66→2.01, g8 4.01→3.35, bh8 0.94→0.60 … total speech 37.2 s. Numbers are one-word takes (0.47–0.89 s) placed on a steady 0.5–0.8 s grid (timing.py grid()), never overlapping (gap ≥ 0.03 s). k1 "One to ten!" generated but CUT for length (review item 1). Episode length 52.5 s.

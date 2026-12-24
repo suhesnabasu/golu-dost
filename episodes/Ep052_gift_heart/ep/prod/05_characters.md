@@ -1,0 +1,7 @@
+# Ep52 — Characters & world (Stage 5)
+- **Golu** v2 soft-3D (golu_rig_ep20 + gen_episode_template), indoors at night: NO cap/sweater (Ep44 rule), orange scarf + yellow bow-knot, sits in bed 560/1850 .80, quilt top 1748. Expressions: whisper/shh (trunk up −30°), happy (closed ^^ eyes), worried (g-worry brows + frown, ears droop, head tilt), proud hop, nod ×2, wave. Drawing with the Ep44 crayon-in-trunk rig.
+- **Bunny** v2 on her pillow 210/1712 .5. NEW rig: #b-sleep (closed-lid arcs, downward) + breathing + "Z z" overlay; wake = head lifts, both arms stretch (offset 0.08 s), blinks start only after waking. Happy, two foot taps, paw up, hop right (+110) to offer the star.
+- **Mithu** on the sill 868/1150 .66. Hat #45 = crumpled RED WRAPPING-PAPER CONE with gold dots (cone_svg, Mithu-local translate(14,−224) rotate(14)); flat sheet version lies on the sill at 1000/1144.
+- Off-screen kids' chorus (English repeats).
+- NEW props: wrapping-paper sheet/cone; Golu's card (Bunny face + big heart, stroke-drawn); Bunny's crooked yellow crayon STAR with a smiley (bstar_svg); thought bubble with a big gift box (gBoxR) that shrinks to card size; FAIRY LIGHTS (11 bulbs arc over the round window + 13 along the headboard, 6 colours, off → on with halos + warm screen); small red/gold paper star hanging in the window.
+- Checked on-model in snapshots (s1–s3): faces clear, nobody overlaps, the star stays below faces (first version passed behind Bunny's face → moved lower and in front).

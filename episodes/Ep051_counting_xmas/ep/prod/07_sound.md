@@ -1,0 +1,5 @@
+# Ep51 — Music & sound plan (Stage 7)
+- Song: music_gm.make_song(seed 367, prog_id 2 (Am–F–C–G colour → bright C major resolution), 120 bpm, beat 0.5 s) — original melody, real instrument samples (FluidR3, MIT). Golu-theme chimes at the star landing, k6 and the bye (chimes=[star+.9, k6, g9]), finale on g9. Seed is new (Ep49 337, Ep50 353, Ep48 283 → 367).
+- Ducking: music × (1 − 0.7·voice envelope); hush to .45 while Bunny waits for the nod; to .55 while the star rises (then the chime + lights).
+- Cue sheet: see timing.json CUES (51 cues, 37 unique takes; recap REUSES h1–h10 and e1–e10) and sfx_cues.json (44 hits): synthesised tinsel boing (0.30), whoosh-short on every trunk toss, pop on every landing (.22–.24), Bunny whoosh+pop+ping, click-soft foot taps, riser → sparkle + chime on the star, soft pings (.035) in the recap, whoosh + sparkle on the loop. No bell sample → pings stand in for little bells (Ep49 rule).
+- Levels: SFX .03–.26 (under voices), kids takes ×1.5, mix loudnorm −14 LUFS / −1 dBTP.
