@@ -1,6 +1,6 @@
 {
  "dry_run": false,
- "ran_at": "2026-12-24T00:41:23.697129+00:00",
+ "ran_at": "2026-12-24T07:32:57.243347+00:00",
  "deleted": [
   {
    "id": "6b20ce2f08e878e28e7542b8",
@@ -15,30 +15,33 @@
   }
  ],
  "scheduled_before": {
+  "Instagram": 8,
   "Facebook": 9,
-  "Instagram": 10,
-  "YouTube": 8
+  "YouTube": 7
  },
  "missing_future": 8,
- "created": [],
- "refused": [],
- "scheduled_after": {
-  "Facebook": 9,
-  "Instagram": 10,
-  "YouTube": 8
- },
- "still_waiting": 8,
- "next_waiting": [
+ "created": [
   {
    "channel": "Instagram",
    "dueAt": "2026-12-25T05:30:00.000Z",
-   "video": "holiday_golu-xmas-1-santa-aaye.mp4"
+   "video": "holiday_golu-xmas-1-santa-aaye.mp4",
+   "id": "6b2ccaaa19ced2050a9d383d"
   },
   {
    "channel": "Instagram",
    "dueAt": "2026-12-25T05:35:00.000Z",
-   "video": "holiday_golu-xmas-1-santa-aaye.mp4"
-  },
+   "video": "holiday_golu-xmas-1-santa-aaye.mp4",
+   "id": "6b2ccaaafbf01ead73f9a3f3"
+  }
+ ],
+ "refused": [],
+ "scheduled_after": {
+  "Instagram": 10,
+  "Facebook": 9,
+  "YouTube": 7
+ },
+ "still_waiting": 6,
+ "next_waiting": [
   {
    "channel": "Instagram",
    "dueAt": "2026-12-25T12:30:00.000Z",
@@ -58,6 +61,16 @@
    "channel": "Instagram",
    "dueAt": "2026-12-25T14:05:00.000Z",
    "video": "holiday_golu-xmas-3-tohfe.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2027-01-01T05:30:00.000Z",
+   "video": "holiday_golu-ka-naya-saal.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2027-01-01T05:35:00.000Z",
+   "video": "holiday_golu-ka-naya-saal.mp4"
   }
  ]
 }
