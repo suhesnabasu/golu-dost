@@ -1,0 +1,51 @@
+{
+ "dry_run": false,
+ "ran_at": "2026-12-25T07:47:40.898969+00:00",
+ "deleted": [
+  {
+   "id": "6b20ce2f08e878e28e7542b8",
+   "resp": {
+    "data": {
+     "deletePost": {
+      "__typename": "VoidMutationError",
+      "message": "Post not found"
+     }
+    }
+   }
+  }
+ ],
+ "scheduled_before": {
+  "Facebook": 6,
+  "Instagram": 6,
+  "YouTube": 6
+ },
+ "missing_future": 3,
+ "created": [
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-25T14:05:00.000Z",
+   "video": "holiday_golu-xmas-3-tohfe.mp4",
+   "id": "6b2e1f9d2b0a871074b98450"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2027-01-01T05:30:00.000Z",
+   "video": "holiday_golu-ka-naya-saal.mp4",
+   "id": "6b2e1f9e2b0a871074b98451"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2027-01-01T05:35:00.000Z",
+   "video": "holiday_golu-ka-naya-saal.mp4",
+   "id": "6b2e1f9e6a8dfd2bf7ae5e83"
+  }
+ ],
+ "refused": [],
+ "scheduled_after": {
+  "Facebook": 6,
+  "Instagram": 9,
+  "YouTube": 6
+ },
+ "still_waiting": 0,
+ "next_waiting": []
+}
