@@ -1,6 +1,6 @@
 {
  "dry_run": false,
- "ran_at": "2026-12-25T12:40:55.264571+00:00",
+ "ran_at": "2026-12-25T19:23:52.014741+00:00",
  "deleted": [
   {
    "id": "6b20ce2f08e878e28e7542b8",
@@ -15,16 +15,16 @@
   }
  ],
  "scheduled_before": {
+  "Facebook": 5,
   "Instagram": 8,
-  "Facebook": 6,
   "YouTube": 6
  },
  "missing_future": 0,
  "created": [],
  "refused": [],
  "scheduled_after": {
+  "Facebook": 5,
   "Instagram": 8,
-  "Facebook": 6,
   "YouTube": 6
  },
  "still_waiting": 0,
