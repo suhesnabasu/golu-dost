@@ -1,14 +1,21 @@
 {
- "dry_run": true,
- "ran_at": "2026-12-26T07:45:22.458453+00:00",
+ "dry_run": false,
+ "ran_at": "2026-12-26T12:48:53.724225+00:00",
  "deleted": [
   {
    "id": "6b20ce2f08e878e28e7542b8",
-   "dry_run": true
+   "resp": {
+    "data": {
+     "deletePost": {
+      "__typename": "VoidMutationError",
+      "message": "Post not found"
+     }
+    }
+   }
   }
  ],
  "scheduled_before": {
-  "Instagram": 8,
+  "Instagram": 9,
   "Facebook": 8,
   "YouTube": 10
  },
@@ -17,7 +24,7 @@
  "created": [],
  "refused": [],
  "scheduled_after": {
-  "Instagram": 8,
+  "Instagram": 9,
   "Facebook": 8,
   "YouTube": 10
  },
