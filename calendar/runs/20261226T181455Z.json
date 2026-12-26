@@ -1,0 +1,71 @@
+{
+ "dry_run": false,
+ "ran_at": "2026-12-26T18:14:52.985186+00:00",
+ "deleted": [
+  {
+   "id": "6b20ce2f08e878e28e7542b8",
+   "resp": {
+    "data": {
+     "deletePost": {
+      "__typename": "VoidMutationError",
+      "message": "Post not found"
+     }
+    }
+   }
+  }
+ ],
+ "scheduled_before": {
+  "Facebook": 7,
+  "Instagram": 8,
+  "YouTube": 10
+ },
+ "duplicates_skipped": [],
+ "missing_future": 124,
+ "created": [
+  {
+   "channel": "Facebook",
+   "dueAt": "2026-12-29T09:30:00.000Z",
+   "video": "dec24_golu-aur-mochi-ke-baune.mp4",
+   "id": "6b30041e2b0a871074608126"
+  }
+ ],
+ "refused": [],
+ "scheduled_after": {
+  "Facebook": 8,
+  "Instagram": 8,
+  "YouTube": 10
+ },
+ "still_waiting": 123,
+ "next_waiting": [
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-28T09:30:00.000Z",
+   "video": "dec24_snowman-ko-thand.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-28T14:00:00.000Z",
+   "video": "story_kahani-pinocchio.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-29T09:30:00.000Z",
+   "video": "dec24_golu-aur-mochi-ke-baune.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-29T14:00:00.000Z",
+   "video": "story_kahani-goldilocks.mp4"
+  },
+  {
+   "channel": "Facebook",
+   "dueAt": "2026-12-29T14:00:00.000Z",
+   "video": "story_kahani-goldilocks.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-30T09:30:00.000Z",
+   "video": "story_paani-bachao.mp4"
+  }
+ ]
+}
