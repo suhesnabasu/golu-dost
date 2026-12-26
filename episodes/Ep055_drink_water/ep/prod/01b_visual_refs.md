@@ -1,0 +1,7 @@
+# Ep055 — visual references (Stage 1b)
+House style is fixed by the owner (soft-3D plush v2, GOLU LOOK 22 Nov 2026) and the set is the existing Ep46/Ep50 courtyard आँगन, so the reference set this run = the series' own approved frames (src_Ep046 courtyard layout, Ep45 steel bucket + water stream, Ep51 brass lota).
+Traits kept: no outlines on characters, radial-gradient gloss + f3d rim light, big glossy eyes with two shines, blush; pastel-warm palette (wall #fff3de→#f4d7ae, eave #e2735a, floor #f6dcb4→#e0b483, door #5aa6e8); Baloo 2 800 bilingual cards (Hindi 112 px over English 72 px, white stroke, cream pill); soft lilac contact shadows; medium background detail; locked camera (world zoom 1.2, no punch — Mithu sits top-left).
+New props drawn in the same language: glossy terracotta MATKA घड़ा (radial #e79a6a→#b8643a→#7d3b1f, cream painted band with white dots, round clay LID with a knob = always covered) on a low wooden STAND, small brass TAP (टोंटी) at the front, two STEEL GLASSES (cool grey-blue gradient #f4f8ff→#b9c6d8→#7d8ca3 with a white vertical shine and a water surface ellipse #8fd3f5) — steel must read as metal, not grey plastic: strong highlight strip + darker rim.
+Water = soft light-blue (#bfe9ff→#5cc1ee) stream with white glints; drops round. Hiccup = little white "हिक!" pop bubble (HTML card, not SVG text).
+Avoid: thick black outlines, plastic bottles, brands/logos, realistic water textures, anyone drinking from a tap/pump/pond.
+Style frame: checked against src_Ep046 frame (courtyard) in snapshot w55/s1.jpg before building shots.

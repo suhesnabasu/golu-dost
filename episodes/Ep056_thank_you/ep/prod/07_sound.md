@@ -1,0 +1,5 @@
+# Ep056 — Music & sound plan (Stage 7)
+- Song: music_gm make_song, NEW seed 467, prog 1, 120 bpm (beat 0.5 s), key from the generator (major); Golu-theme motif on intro + finale per template; chimes at the warm-socks moment, the lesson line and "कल फिर मिलेंगे".
+- Ducking: music .6 under the hook voices; .35 under the disappointed beat (g2→b0, soft "sad" dip); .45 while Bunny asks and waits; .3 in the viewer pause; voices always on top (mix ducks music 70 % under voice), SFX 0.12–0.3, loudnorm −14 LUFS / −1 dBTP.
+- Character colours: Golu = xylophone/round bass (generator default), Bunny = pizzicato-like plucks (ping at low vol on her hops), Mithu = whistle (sparkle on hat).
+- Cue sheet: exact seconds come from timing.json (written after Stage 8); SFX list is in audio.py and logged in sfx_cues.json: pop + whoosh-short (tug/tissue), sparkle (hat land), click-soft ×2 (Bunny taps), whoosh (zip-hop), sparkle (elephant reveal), soft clicks (knitting), chime (love), sparkle (heart), whoosh soft (breeze), sparkle+pop (socks on), pop (Bunny hop), chime (lesson), click-soft ×2 (pause), whoosh+sparkle (loop wipe).
