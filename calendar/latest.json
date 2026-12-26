@@ -1,10 +1,17 @@
 {
- "dry_run": true,
- "ran_at": "2026-12-26T07:35:34.894791+00:00",
+ "dry_run": false,
+ "ran_at": "2026-12-26T07:43:31.827135+00:00",
  "deleted": [
   {
    "id": "6b20ce2f08e878e28e7542b8",
-   "dry_run": true
+   "resp": {
+    "data": {
+     "deletePost": {
+      "__typename": "VoidMutationError",
+      "message": "Post not found"
+     }
+    }
+   }
   }
  ],
  "scheduled_before": {
@@ -19,269 +26,84 @@
    "channel": "Instagram",
    "dueAt": "2026-12-27T09:30:00.000Z",
    "video": "dec24_sardi-aayi.mp4",
-   "dry_run": true
+   "id": "6b2f70253b7750b7eae391b1"
   },
   {
    "channel": "Facebook",
    "dueAt": "2026-12-27T09:30:00.000Z",
    "video": "dec24_sardi-aayi.mp4",
-   "dry_run": true
+   "id": "6b2f702673b72b98a403abb7"
   },
-  {
-   "channel": "Instagram",
-   "dueAt": "2026-12-28T09:30:00.000Z",
-   "video": "dec24_snowman-ko-thand.mp4",
-   "dry_run": true
-  },
-  {
-   "channel": "Facebook",
-   "dueAt": "2026-12-28T09:30:00.000Z",
-   "video": "dec24_snowman-ko-thand.mp4",
-   "dry_run": true
-  },
-  {
-   "channel": "Facebook",
-   "dueAt": "2026-12-29T09:30:00.000Z",
-   "video": "dec24_golu-aur-mochi-ke-baune.mp4",
-   "dry_run": true
-  },
-  {
-   "channel": "Facebook",
-   "dueAt": "2027-01-07T09:30:00.000Z",
-   "video": "story_sharmeeli-dost.mp4",
-   "dry_run": true
-  }
- ],
- "refused": [
   {
    "channel": "Instagram",
    "dueAt": "2026-12-27T14:00:00.000Z",
    "video": "story_kahani-badsoorat-battakh.mp4",
-   "resp": "video not reachable yet: 404"
+   "id": "6b2f702773b72b98a403abb9"
   },
   {
    "channel": "Facebook",
    "dueAt": "2026-12-27T14:00:00.000Z",
    "video": "story_kahani-badsoorat-battakh.mp4",
-   "resp": "video not reachable yet: 404"
+   "id": "6b2f702773b72b98a403abbb"
+  },
+  {
+   "channel": "Facebook",
+   "dueAt": "2026-12-28T09:30:00.000Z",
+   "video": "dec24_snowman-ko-thand.mp4",
+   "id": "6b2f70296a8dfd2bf71e0852"
   },
   {
    "channel": "Facebook",
    "dueAt": "2026-12-28T14:00:00.000Z",
    "video": "story_kahani-pinocchio.mp4",
-   "resp": "video not reachable yet: 404"
-  },
-  {
-   "channel": "Facebook",
-   "dueAt": "2026-12-29T14:00:00.000Z",
-   "video": "story_kahani-goldilocks.mp4",
-   "resp": "video not reachable yet: 404"
-  },
-  {
-   "channel": "Facebook",
-   "dueAt": "2026-12-30T09:30:00.000Z",
-   "video": "story_paani-bachao.mp4",
-   "resp": "video not reachable yet: 404"
-  },
-  {
-   "channel": "Facebook",
-   "dueAt": "2026-12-30T14:00:00.000Z",
-   "video": "story_kahani-sinbad.mp4",
-   "resp": "video not reachable yet: 404"
-  },
-  {
-   "channel": "Facebook",
-   "dueAt": "2026-12-31T07:30:00.000Z",
-   "video": "dec24_ulti-ginti.mp4",
-   "resp": "video not reachable yet: 404"
+   "id": "6b2f702a73b72b98a403abbf"
   },
   {
    "channel": "YouTube",
    "dueAt": "2026-12-31T07:30:00.000Z",
    "video": "short_ulti-ginti.mp4",
-   "resp": "video not reachable yet: 404"
-  },
-  {
-   "channel": "Facebook",
-   "dueAt": "2026-12-31T09:30:00.000Z",
-   "video": "dec24_naye-saal-ka-vaada.mp4",
-   "resp": "video not reachable yet: 404"
-  },
-  {
-   "channel": "Facebook",
-   "dueAt": "2026-12-31T14:00:00.000Z",
-   "video": "story_chinti-aur-tidda.mp4",
-   "resp": "video not reachable yet: 404"
-  },
-  {
-   "channel": "Facebook",
-   "dueAt": "2027-01-01T09:30:00.000Z",
-   "video": "dec24_naya-saal-aaya.mp4",
-   "resp": "video not reachable yet: 404"
-  },
-  {
-   "channel": "Facebook",
-   "dueAt": "2027-01-01T14:00:00.000Z",
-   "video": "dec24_baarah-mahine.mp4",
-   "resp": "video not reachable yet: 404"
-  },
-  {
-   "channel": "Facebook",
-   "dueAt": "2027-01-02T07:30:00.000Z",
-   "video": "short_golu-ke-phal.mp4",
-   "resp": "video not reachable yet: 404"
+   "id": "6b2f702b1190b2fe84ed6c94"
   },
   {
    "channel": "YouTube",
    "dueAt": "2027-01-02T07:30:00.000Z",
    "video": "short_golu-ke-phal.mp4",
-   "resp": "video not reachable yet: 404"
-  },
-  {
-   "channel": "Facebook",
-   "dueAt": "2027-01-02T09:30:00.000Z",
-   "video": "story_khilone-wapas.mp4",
-   "resp": "video not reachable yet: 404"
-  },
-  {
-   "channel": "Facebook",
-   "dueAt": "2027-01-02T14:00:00.000Z",
-   "video": "story_kahani-panchatantra-hans-kachhua.mp4",
-   "resp": "video not reachable yet: 404"
-  },
-  {
-   "channel": "Facebook",
-   "dueAt": "2027-01-03T07:30:00.000Z",
-   "video": "short_golu-ki-gaadiyan.mp4",
-   "resp": "video not reachable yet: 404"
+   "id": "6b2f702c2b0a871074280e83"
   },
   {
    "channel": "YouTube",
    "dueAt": "2027-01-03T07:30:00.000Z",
    "video": "short_golu-ki-gaadiyan.mp4",
-   "resp": "video not reachable yet: 404"
-  },
-  {
-   "channel": "Facebook",
-   "dueAt": "2027-01-03T09:30:00.000Z",
-   "video": "story_mele-mein-kiska-oont.mp4",
-   "resp": "video not reachable yet: 404"
-  },
-  {
-   "channel": "Facebook",
-   "dueAt": "2027-01-03T14:00:00.000Z",
-   "video": "story_kahani-alice.mp4",
-   "resp": "video not reachable yet: 404"
-  },
-  {
-   "channel": "Facebook",
-   "dueAt": "2027-01-04T07:30:00.000Z",
-   "video": "short_aankh-naak-kaan.mp4",
-   "resp": "video not reachable yet: 404"
+   "id": "6b2f702d73b72b98a403abc3"
   },
   {
    "channel": "YouTube",
    "dueAt": "2027-01-04T07:30:00.000Z",
    "video": "short_aankh-naak-kaan.mp4",
-   "resp": "video not reachable yet: 404"
-  },
-  {
-   "channel": "Facebook",
-   "dueAt": "2027-01-04T09:30:00.000Z",
-   "video": "story_nanha-mehmaan.mp4",
-   "resp": "video not reachable yet: 404"
-  },
-  {
-   "channel": "Facebook",
-   "dueAt": "2027-01-04T14:00:00.000Z",
-   "video": "story_kahani-rapunzel.mp4",
-   "resp": "video not reachable yet: 404"
-  },
-  {
-   "channel": "Facebook",
-   "dueAt": "2027-01-05T07:30:00.000Z",
-   "video": "short_golu-ke-aakaar.mp4",
-   "resp": "video not reachable yet: 404"
+   "id": "6b2f702e2b0a871074280e87"
   },
   {
    "channel": "YouTube",
    "dueAt": "2027-01-05T07:30:00.000Z",
    "video": "short_golu-ke-aakaar.mp4",
-   "resp": "video not reachable yet: 404"
-  },
-  {
-   "channel": "Facebook",
-   "dueAt": "2027-01-05T09:30:00.000Z",
-   "video": "story_potty-ka-time.mp4",
-   "resp": "video not reachable yet: 404"
-  },
-  {
-   "channel": "Facebook",
-   "dueAt": "2027-01-05T14:00:00.000Z",
-   "video": "story_kahani-akbar-birbal.mp4",
-   "resp": "video not reachable yet: 404"
-  },
-  {
-   "channel": "Facebook",
-   "dueAt": "2027-01-06T07:30:00.000Z",
-   "video": "short_saat-din.mp4",
-   "resp": "video not reachable yet: 404"
-  },
-  {
-   "channel": "YouTube",
-   "dueAt": "2027-01-06T07:30:00.000Z",
-   "video": "short_saat-din.mp4",
-   "resp": "video not reachable yet: 404"
-  },
-  {
-   "channel": "Facebook",
-   "dueAt": "2027-01-06T09:30:00.000Z",
-   "video": "story_kachhua-khargosh.mp4",
-   "resp": "video not reachable yet: 404"
-  },
-  {
-   "channel": "Facebook",
-   "dueAt": "2027-01-06T14:00:00.000Z",
-   "video": "story_laal-ruko-hara-chalo.mp4",
-   "resp": "video not reachable yet: 404"
-  },
-  {
-   "channel": "Facebook",
-   "dueAt": "2027-01-07T07:30:00.000Z",
-   "video": "short_sabziyan.mp4",
-   "resp": "video not reachable yet: 404"
-  },
-  {
-   "channel": "YouTube",
-   "dueAt": "2027-01-07T07:30:00.000Z",
-   "video": "short_sabziyan.mp4",
-   "resp": "video not reachable yet: 404"
+   "id": "6b2f702f9150bd720a953546"
   }
  ],
+ "refused": [],
  "scheduled_after": {
   "Instagram": 8,
   "Facebook": 8,
-  "YouTube": 5
+  "YouTube": 10
  },
- "still_waiting": 129,
+ "still_waiting": 124,
  "next_waiting": [
   {
    "channel": "Instagram",
-   "dueAt": "2026-12-27T14:00:00.000Z",
-   "video": "story_kahani-badsoorat-battakh.mp4"
-  },
-  {
-   "channel": "Facebook",
-   "dueAt": "2026-12-27T14:00:00.000Z",
-   "video": "story_kahani-badsoorat-battakh.mp4"
+   "dueAt": "2026-12-28T09:30:00.000Z",
+   "video": "dec24_snowman-ko-thand.mp4"
   },
   {
    "channel": "Instagram",
-   "dueAt": "2026-12-28T14:00:00.000Z",
-   "video": "story_kahani-pinocchio.mp4"
-  },
-  {
-   "channel": "Facebook",
    "dueAt": "2026-12-28T14:00:00.000Z",
    "video": "story_kahani-pinocchio.mp4"
   },
@@ -291,7 +113,17 @@
    "video": "dec24_golu-aur-mochi-ke-baune.mp4"
   },
   {
+   "channel": "Facebook",
+   "dueAt": "2026-12-29T09:30:00.000Z",
+   "video": "dec24_golu-aur-mochi-ke-baune.mp4"
+  },
+  {
    "channel": "Instagram",
+   "dueAt": "2026-12-29T14:00:00.000Z",
+   "video": "story_kahani-goldilocks.mp4"
+  },
+  {
+   "channel": "Facebook",
    "dueAt": "2026-12-29T14:00:00.000Z",
    "video": "story_kahani-goldilocks.mp4"
   }
