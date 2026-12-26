@@ -46,6 +46,11 @@ def sig(channel, due, text):
     return (channel, when(due), (text or "")[:25])
 
 
+def media(p):
+    """The post's hosted file: a picture (image_url) or a video (video_url)."""
+    return p.get("image_url") or p.get("video_url") or ""
+
+
 def main():
     out = {"dry_run": DRY, "ran_at": dt.datetime.now(dt.timezone.utc).isoformat()}
     if not KEY:
@@ -98,7 +103,7 @@ def main():
         if sig(p["channelId"], p["dueAt"], p.get("text")) in have:
             continue
         if any(w in (n.get("text") or "") for w in p.get("unless", []) for n in recent if n["channelId"] == p["channelId"]):
-            out["duplicates_skipped"].append({"channel": NAMES.get(p["channelId"]), "dueAt": p["dueAt"], "video": p["video_url"].rsplit("/", 1)[-1]})
+            out["duplicates_skipped"].append({"channel": NAMES.get(p["channelId"]), "dueAt": p["dueAt"], "video": media(p).rsplit("/", 1)[-1]})
             continue
         todo.append(p)
     out["missing_future"] = len(todo)
@@ -110,9 +115,9 @@ def main():
             continue
         if c == YT and p["dueAt"][:10] in ytdays:
             continue
-        label = {"channel": NAMES.get(c, c), "dueAt": p["dueAt"], "video": p.get("video_url", "").rsplit("/", 1)[-1]}
+        label = {"channel": NAMES.get(c, c), "dueAt": p["dueAt"], "video": media(p).rsplit("/", 1)[-1]}
         try:
-            hosted = requests.head(p["video_url"], timeout=30, allow_redirects=True).status_code
+            hosted = requests.head(media(p), timeout=30, allow_redirects=True).status_code
         except requests.RequestException as e:
             hosted = repr(e)[:200]
         if hosted != 200:
@@ -125,7 +130,7 @@ def main():
                 ytdays.add(p["dueAt"][:10])
             continue
         inp = {"channelId": c, "text": p.get("text", ""), "schedulingType": "automatic", "needsApproval": False,
-               "mode": "customScheduled", "dueAt": p["dueAt"], "assets": [{"video": {"url": p["video_url"]}}]}
+               "mode": "customScheduled", "dueAt": p["dueAt"], "assets": [{"image": {"url": p["image_url"]}} if p.get("image_url") else {"video": {"url": p["video_url"]}}]}
         inp.update(p.get("extra", {}))
         res = gql("mutation($i: CreatePostInput!){ createPost(input:$i){ ... on PostActionSuccess { post { id dueAt status } } "
                   "... on MutationError { message } } }", {"i": inp})
@@ -145,7 +150,7 @@ def main():
     left = [p for p in todo if not any(x["dueAt"] == p["dueAt"] and x["channel"] == NAMES.get(p["channelId"]) for x in created)]
     out["still_waiting"] = len(left)
     out["next_waiting"] = [{"channel": NAMES.get(p["channelId"]), "dueAt": p["dueAt"],
-                            "video": p["video_url"].rsplit("/", 1)[-1]} for p in left[:6]]
+                            "video": media(p).rsplit("/", 1)[-1]} for p in left[:6]]
     return out
 
 
