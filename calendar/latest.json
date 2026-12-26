@@ -1,41 +1,27 @@
 {
- "dry_run": false,
- "ran_at": "2026-12-26T18:14:52.985186+00:00",
+ "dry_run": true,
+ "ran_at": "2026-12-26T20:28:16.005495+00:00",
  "deleted": [
   {
    "id": "6b20ce2f08e878e28e7542b8",
-   "resp": {
-    "data": {
-     "deletePost": {
-      "__typename": "VoidMutationError",
-      "message": "Post not found"
-     }
-    }
-   }
+   "dry_run": true
   }
  ],
  "scheduled_before": {
-  "Facebook": 7,
+  "Facebook": 8,
   "Instagram": 8,
   "YouTube": 10
  },
  "duplicates_skipped": [],
- "missing_future": 124,
- "created": [
-  {
-   "channel": "Facebook",
-   "dueAt": "2026-12-29T09:30:00.000Z",
-   "video": "dec24_golu-aur-mochi-ke-baune.mp4",
-   "id": "6b30041e2b0a871074608126"
-  }
- ],
+ "missing_future": 185,
+ "created": [],
  "refused": [],
  "scheduled_after": {
   "Facebook": 8,
   "Instagram": 8,
   "YouTube": 10
  },
- "still_waiting": 123,
+ "still_waiting": 185,
  "next_waiting": [
   {
    "channel": "Instagram",
