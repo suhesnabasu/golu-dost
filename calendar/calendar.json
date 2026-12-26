@@ -1,5 +1,5 @@
 {
- "note": "Golu & Dost calendar 16 Dec 2026 - 1 Jan 2027. Topped up into Buffer by calendar/topup.py.",
+ "note": "Golu & Dost calendar 16 Dec 2026 - 1 Jan 2027. Topped up into Buffer by calendar/topup.py. From 27 Dec 2026: the owner's 64 new videos, 3 a day in total (fewer where a day already had a post), festival stories on their festival dates to 29 Oct 2027.",
  "posts": [
   {
    "channelId": "6b03d7e48541f09ecb7188b5",
@@ -1461,6 +1461,1981 @@
       "type": "story",
       "shouldShareToFeed": false,
       "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "🧣 सर्दी आई! स्वेटर, टोपी, मोज़े पहनो!\nWinter is here! Sweater, cap and socks on!\nस्वेटर, टोपी, मोज़े — Warm clothes song.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#WinterSong #HindiRhymes #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2026-12-27T09:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/dec24_sardi-aayi.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   },
+   "unless": [
+    "सर्दी आई",
+    "Winter Is Here"
+   ]
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "🧣 सर्दी आई! स्वेटर, टोपी, मोज़े पहनो!\nWinter is here! Sweater, cap and socks on!\nस्वेटर, टोपी, मोज़े — Warm clothes song.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#WinterSong #HindiRhymes #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2026-12-27T09:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/dec24_sardi-aayi.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   },
+   "unless": [
+    "सर्दी आई",
+    "Winter Is Here"
+   ]
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "🦢 सबसे अलग? तो क्या हुआ! आओ, दोस्त बनें!\nDifferent from everyone? So what! Let's be friends!\nदया और माफ़ी — Kindness and saying sorry.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#Kindness #DucklingStory #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2026-12-27T14:00:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_kahani-badsoorat-battakh.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "🦢 सबसे अलग? तो क्या हुआ! आओ, दोस्त बनें!\nDifferent from everyone? So what! Let's be friends!\nदया और माफ़ी — Kindness and saying sorry.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#Kindness #DucklingStory #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2026-12-27T14:00:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_kahani-badsoorat-battakh.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "⛄ अरे! स्नोमैन को ठंड लगी!\nOh no! The snowman feels cold!\nबड़ा, मझोला, छोटा — Big, medium, small and sharing.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\nSound: \"Jingle_2.wav\" by deleted_user_877451 (BY 3.0) https://freesound.org/people/deleted_user_877451/sounds/74882\nSound: \"Slide Whistle, Descending, B (H4n).wav\" by InspectorJ (CC BY 4.0, trimmed) https://freesound.org/people/InspectorJ/sounds/410803\n\n#Snowman #Sharing #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2026-12-28T09:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/dec24_snowman-ko-thand.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   },
+   "unless": [
+    "स्नोमैन को ठंड",
+    "Snowman Feels Cold"
+   ]
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "⛄ अरे! स्नोमैन को ठंड लगी!\nOh no! The snowman feels cold!\nबड़ा, मझोला, छोटा — Big, medium, small and sharing.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\nSound: \"Jingle_2.wav\" by deleted_user_877451 (BY 3.0) https://freesound.org/people/deleted_user_877451/sounds/74882\nSound: \"Slide Whistle, Descending, B (H4n).wav\" by InspectorJ (CC BY 4.0, trimmed) https://freesound.org/people/InspectorJ/sounds/410803\n\n#Snowman #Sharing #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2026-12-28T09:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/dec24_snowman-ko-thand.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   },
+   "unless": [
+    "स्नोमैन को ठंड",
+    "Snowman Feels Cold"
+   ]
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "🪵 अरे! पिनोकियो की नाक लंबी हो रही है!\nOh! Pinocchio's nose is getting longer!\nलंबा और छोटा — Long and short; tell the truth.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#Pinocchio #TellTheTruth #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2026-12-28T14:00:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_kahani-pinocchio.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "🪵 अरे! पिनोकियो की नाक लंबी हो रही है!\nOh! Pinocchio's nose is getting longer!\nलंबा और छोटा — Long and short; tell the truth.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#Pinocchio #TellTheTruth #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2026-12-28T14:00:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_kahani-pinocchio.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "👞 रात में जूते किसने बनाए?\nWho made the shoes at night?\nदायाँ और बायाँ, धन्यवाद — Left, right and saying thank you.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\nSound: \"Jingle_2.wav\" by deleted_user_877451 (BY 3.0) https://freesound.org/people/deleted_user_877451/sounds/74882\n\n#ElvesAndTheShoemaker #FairyTale #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2026-12-29T09:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/dec24_golu-aur-mochi-ke-baune.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   },
+   "unless": [
+    "मोची",
+    "Shoemaker"
+   ]
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "👞 रात में जूते किसने बनाए?\nWho made the shoes at night?\nदायाँ और बायाँ, धन्यवाद — Left, right and saying thank you.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\nSound: \"Jingle_2.wav\" by deleted_user_877451 (BY 3.0) https://freesound.org/people/deleted_user_877451/sounds/74882\n\n#ElvesAndTheShoemaker #FairyTale #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2026-12-29T09:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/dec24_golu-aur-mochi-ke-baune.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   },
+   "unless": [
+    "मोची",
+    "Shoemaker"
+   ]
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "🐻 अरे! नन्हे भालू की कुर्सी किसने तोड़ी?\nOh! Who broke Baby Bear's chair?\nगरम, ठंडा, एकदम सही — Hot, cold, just right; ask before you go in.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#ThreeBears #FairyTale #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2026-12-29T14:00:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_kahani-goldilocks.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "🐻 अरे! नन्हे भालू की कुर्सी किसने तोड़ी?\nOh! Who broke Baby Bear's chair?\nगरम, ठंडा, एकदम सही — Hot, cold, just right; ask before you go in.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#ThreeBears #FairyTale #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2026-12-29T14:00:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_kahani-goldilocks.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "💧 टप-टप! पानी किसने पिया?\nDrip-drop! Who drank the water?\nभरा और खाली — Full and empty; close the tap.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#SaveWater #GoodHabits #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2026-12-30T09:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_paani-bachao.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "💧 टप-टप! पानी किसने पिया?\nDrip-drop! Who drank the water?\nभरा और खाली — Full and empty; close the tap.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#SaveWater #GoodHabits #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2026-12-30T09:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_paani-bachao.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "🐋 ये टापू तो साँस ले रहा है!\nThis island is breathing!\nज़ोर से और धीरे — Loud and soft.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#Sinbad #WhaleStory #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2026-12-30T14:00:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_kahani-sinbad.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "🐋 ये टापू तो साँस ले रहा है!\nThis island is breathing!\nज़ोर से और धीरे — Loud and soft.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#Sinbad #WhaleStory #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2026-12-30T14:00:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_kahani-sinbad.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "🔟 दस, नौ, आठ... उलटी गिनती शुरू!\nTen, nine, eight... the countdown begins!\nउलटी गिनती 10 से 1 — Count down from 10 to 1.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#Countdown #HappyNewYear #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2026-12-31T07:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/dec24_ulti-ginti.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   },
+   "unless": [
+    "उलटी गिनती",
+    "उल्टी गिनती 10",
+    "Countdown Song"
+   ]
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "🔟 दस, नौ, आठ... उलटी गिनती शुरू!\nTen, nine, eight... the countdown begins!\nउलटी गिनती 10 से 1 — Count down from 10 to 1.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#Countdown #HappyNewYear #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2026-12-31T07:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/dec24_ulti-ginti.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   },
+   "unless": [
+    "उलटी गिनती",
+    "उल्टी गिनती 10",
+    "Countdown Song"
+   ]
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "🤝 नए साल का एक छोटा-सा वादा!\nOne little New Year promise!\nगिनती 1 से 3 — Small promises, kept every day.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#NewYearPromise #GoodHabits #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2026-12-31T09:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/dec24_naye-saal-ka-vaada.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   },
+   "unless": [
+    "नए साल का",
+    "New Year Promise"
+   ]
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "🤝 नए साल का एक छोटा-सा वादा!\nOne little New Year promise!\nगिनती 1 से 3 — Small promises, kept every day.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#NewYearPromise #GoodHabits #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2026-12-31T09:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/dec24_naye-saal-ka-vaada.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   },
+   "unless": [
+    "नए साल का",
+    "New Year Promise"
+   ]
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "🐜 एक-दो! एक-दो! गोलू चींटियों की लाइन में!\nOne-two! One-two! Golu joins the line of ants!\nपहले तैयारी, फिर मस्ती — Get ready first, then have fun.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#AntAndGrasshopper #AesopFables #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2026-12-31T14:00:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_chinti-aur-tidda.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "🐜 एक-दो! एक-दो! गोलू चींटियों की लाइन में!\nOne-two! One-two! Golu joins the line of ants!\nपहले तैयारी, फिर मस्ती — Get ready first, then have fun.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#AntAndGrasshopper #AesopFables #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2026-12-31T14:00:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_chinti-aur-tidda.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "🌅 नया साल आया! सबको नमस्ते!\nThe New Year is here! Hello, everyone!\nनया साल मुबारक — A New Year morning song.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#HappyNewYear #HindiRhymes #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-01T09:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/dec24_naya-saal-aaya.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   },
+   "unless": [
+    "नया साल आया",
+    "New Year Is Here"
+   ]
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "🌅 नया साल आया! सबको नमस्ते!\nThe New Year is here! Hello, everyone!\nनया साल मुबारक — A New Year morning song.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#HappyNewYear #HindiRhymes #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-01T09:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/dec24_naya-saal-aaya.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   },
+   "unless": [
+    "नया साल आया",
+    "New Year Is Here"
+   ]
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "🗓️ जनवरी, फ़रवरी, मार्च... बारह महीने गाओ!\nJanuary, February, March... sing the twelve months!\nसाल के बारह महीने — The twelve months of the year.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\nSound: \"Jingle_2.wav\" by deleted_user_877451 (BY 3.0) https://freesound.org/people/deleted_user_877451/sounds/74882\n\n#MonthsOfTheYear #HindiRhymes #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-01T14:00:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/dec24_baarah-mahine.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   },
+   "unless": [
+    "बारह महीने",
+    "Twelve Months"
+   ]
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "🗓️ जनवरी, फ़रवरी, मार्च... बारह महीने गाओ!\nJanuary, February, March... sing the twelve months!\nसाल के बारह महीने — The twelve months of the year.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\nSound: \"Jingle_2.wav\" by deleted_user_877451 (BY 3.0) https://freesound.org/people/deleted_user_877451/sounds/74882\n\n#MonthsOfTheYear #HindiRhymes #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-01T14:00:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/dec24_baarah-mahine.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   },
+   "unless": [
+    "बारह महीने",
+    "Twelve Months"
+   ]
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "🥭 फलों वाली गाड़ी आई! कौन-सा फल लोगे?\nThe fruit cart is here! Which fruit do you want?\nफलों के नाम — Fruit names.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#FruitsSong #HindiRhymes #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-02T07:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/short_golu-ke-phal.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "reel",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "🥭 फलों वाली गाड़ी आई! कौन-सा फल लोगे?\nThe fruit cart is here! Which fruit do you want?\nफलों के नाम — Fruit names.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#FruitsSong #HindiRhymes #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-02T07:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/short_golu-ke-phal.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "reel"
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8468541f09ecb7195b7",
+   "text": "🥭 फलों वाली गाड़ी आई! कौन-सा फल लोगे?\nThe fruit cart is here! Which fruit do you want?\nफलों के नाम — Fruit names.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#FruitsSong #HindiRhymes #HindiForKids #KidsLearning #GoluAndDost #Shorts",
+   "dueAt": "2027-01-02T07:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/short_golu-ke-phal.mp4",
+   "extra": {
+    "metadata": {
+     "youtube": {
+      "title": "फलों वाली गाड़ी 🥭 Fruits Song | Golu #shorts",
+      "madeForKids": true,
+      "privacy": "public",
+      "categoryId": "27",
+      "notifySubscribers": false
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "🧸 ठुमकी कहाँ है? खिलौनों के ढेर में!\nWhere is Thumki? Somewhere in the pile of toys!\nलाल, नीला, पीला — Tidy up and sort; counting 1 to 5.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#TidyUp #GoodHabits #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-02T09:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_khilone-wapas.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "🧸 ठुमकी कहाँ है? खिलौनों के ढेर में!\nWhere is Thumki? Somewhere in the pile of toys!\nलाल, नीला, पीला — Tidy up and sort; counting 1 to 5.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#TidyUp #GoodHabits #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-02T09:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_khilone-wapas.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "🪿 कछुआ उड़ रहा है! श्श्श... बोलना मत!\nThe turtle is flying! Shhh... don't talk!\nबोलने का समय, चुप रहने का समय — A time to talk and a time to be quiet.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#TalkativeTurtle #Panchatantra #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-02T14:00:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_kahani-panchatantra-hans-kachhua.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "🪿 कछुआ उड़ रहा है! श्श्श... बोलना मत!\nThe turtle is flying! Shhh... don't talk!\nबोलने का समय, चुप रहने का समय — A time to talk and a time to be quiet.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#TalkativeTurtle #Panchatantra #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-02T14:00:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_kahani-panchatantra-hans-kachhua.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "🚌 पों-पों! गोलू की गाड़ियाँ आ गईं!\nBeep-beep! Here come Golu's vehicles!\nगाड़ियों के नाम — Vehicle names.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#VehiclesSong #HindiRhymes #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-03T07:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/short_golu-ki-gaadiyan.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "reel",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "🚌 पों-पों! गोलू की गाड़ियाँ आ गईं!\nBeep-beep! Here come Golu's vehicles!\nगाड़ियों के नाम — Vehicle names.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#VehiclesSong #HindiRhymes #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-03T07:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/short_golu-ki-gaadiyan.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "reel"
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8468541f09ecb7195b7",
+   "text": "🚌 पों-पों! गोलू की गाड़ियाँ आ गईं!\nBeep-beep! Here come Golu's vehicles!\nगाड़ियों के नाम — Vehicle names.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#VehiclesSong #HindiRhymes #HindiForKids #KidsLearning #GoluAndDost #Shorts",
+   "dueAt": "2027-01-03T07:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/short_golu-ki-gaadiyan.mp4",
+   "extra": {
+    "metadata": {
+     "youtube": {
+      "title": "गोलू की गाड़ियाँ 🚌 Vehicles Song | Golu #shorts",
+      "madeForKids": true,
+      "privacy": "public",
+      "categoryId": "27",
+      "notifySubscribers": false
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "🎡 मेले में किसका ऊँट खो गया?\nWhose camel got lost at the fair?\nजो अपना नहीं, वो लौटाओ — Give back what is not yours.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n👪 If you are lost: stay where you are and ask the police or a shopkeeper for help.\n\n#Mela #Honesty #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-03T09:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_mele-mein-kiska-oont.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "🎡 मेले में किसका ऊँट खो गया?\nWhose camel got lost at the fair?\nजो अपना नहीं, वो लौटाओ — Give back what is not yours.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n👪 If you are lost: stay where you are and ask the police or a shopkeeper for help.\n\n#Mela #Honesty #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-03T09:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_mele-mein-kiska-oont.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "🫖 छोटा... बड़ा... अरे, गोलू को क्या हुआ?\nSmall... big... oh, what happened to Golu?\nबड़ा और छोटा — Big and small; ask before you eat.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#AliceInWonderland #BigAndSmall #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-03T14:00:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_kahani-alice.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "🫖 छोटा... बड़ा... अरे, गोलू को क्या हुआ?\nSmall... big... oh, what happened to Golu?\nबड़ा और छोटा — Big and small; ask before you eat.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#AliceInWonderland #BigAndSmall #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-03T14:00:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_kahani-alice.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "👀 आँख कहाँ है? नाक कहाँ है? छूकर दिखाओ!\nWhere are your eyes? Where is your nose? Touch and show!\nआँख, नाक, कान — Body parts.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#BodyParts #HindiRhymes #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-04T07:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/short_aankh-naak-kaan.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "reel",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "👀 आँख कहाँ है? नाक कहाँ है? छूकर दिखाओ!\nWhere are your eyes? Where is your nose? Touch and show!\nआँख, नाक, कान — Body parts.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#BodyParts #HindiRhymes #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-04T07:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/short_aankh-naak-kaan.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "reel"
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8468541f09ecb7195b7",
+   "text": "👀 आँख कहाँ है? नाक कहाँ है? छूकर दिखाओ!\nWhere are your eyes? Where is your nose? Touch and show!\nआँख, नाक, कान — Body parts.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#BodyParts #HindiRhymes #HindiForKids #KidsLearning #GoluAndDost #Shorts",
+   "dueAt": "2027-01-04T07:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/short_aankh-naak-kaan.mp4",
+   "extra": {
+    "metadata": {
+     "youtube": {
+      "title": "आँख, नाक, कान 👀 Body Parts Song | Golu #shorts",
+      "madeForKids": true,
+      "privacy": "public",
+      "categoryId": "27",
+      "notifySubscribers": false
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "👶 श्श्श! घर में नन्हा मेहमान आया है!\nShhh! There is a little guest at home!\nज़ोर से और धीरे — Loud and soft; a new baby in the family.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#NewBaby #BigBrotherBigSister #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-04T09:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_nanha-mehmaan.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "👶 श्श्श! घर में नन्हा मेहमान आया है!\nShhh! There is a little guest at home!\nज़ोर से और धीरे — Loud and soft; a new baby in the family.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#NewBaby #BigBrotherBigSister #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-04T09:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_nanha-mehmaan.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "🏰 दरवाज़ा अटक गया! रपुंज़ेल नीचे कैसे आएगी?\nThe door is stuck! How will Rapunzel come down?\nभारी और हल्का, गिनती 1 से 5 — Heavy, light and counting 1 to 5.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#Rapunzel #FairyTale #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-04T14:00:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_kahani-rapunzel.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "🏰 दरवाज़ा अटक गया! रपुंज़ेल नीचे कैसे आएगी?\nThe door is stuck! How will Rapunzel come down?\nभारी और हल्का, गिनती 1 से 5 — Heavy, light and counting 1 to 5.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#Rapunzel #FairyTale #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-04T14:00:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_kahani-rapunzel.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "🔺 गोल-गोल, चौकोर! ये कौन-सा आकार है?\nRound, square! Which shape is this?\nआकारों के नाम — Shapes.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#ShapesSong #HindiRhymes #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-05T07:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/short_golu-ke-aakaar.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "reel",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "🔺 गोल-गोल, चौकोर! ये कौन-सा आकार है?\nRound, square! Which shape is this?\nआकारों के नाम — Shapes.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#ShapesSong #HindiRhymes #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-05T07:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/short_golu-ke-aakaar.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "reel"
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8468541f09ecb7195b7",
+   "text": "🔺 गोल-गोल, चौकोर! ये कौन-सा आकार है?\nRound, square! Which shape is this?\nआकारों के नाम — Shapes.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#ShapesSong #HindiRhymes #HindiForKids #KidsLearning #GoluAndDost #Shorts",
+   "dueAt": "2027-01-05T07:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/short_golu-ke-aakaar.mp4",
+   "extra": {
+    "metadata": {
+     "youtube": {
+      "title": "गोल-गोल, चौकोर 🔺 Shapes Song | Golu #shorts",
+      "madeForKids": true,
+      "privacy": "public",
+      "categoryId": "27",
+      "notifySubscribers": false
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "🚽 खेल रुकेगा! पहले पॉटी!\nThe game will wait! Potty first!\nपेट, साबुन, हाथ धोना — Listen to your body, flush and wash hands.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#PottyTraining #GoodHabits #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-05T09:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_potty-ka-time.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "🚽 खेल रुकेगा! पहले पॉटी!\nThe game will wait! Potty first!\nपेट, साबुन, हाथ धोना — Listen to your body, flush and wash hands.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#PottyTraining #GoodHabits #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-05T09:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_potty-ka-time.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "👑 कितने कौवे हैं? बीरबल और गोलू बताएँगे!\nHow many crows are there? Birbal and Golu will find out!\nगिनती 1 से 10 — Counting 1 to 10, more and fewer.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#AkbarBirbal #HindiCounting #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-05T14:00:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_kahani-akbar-birbal.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "👑 कितने कौवे हैं? बीरबल और गोलू बताएँगे!\nHow many crows are there? Birbal and Golu will find out!\nगिनती 1 से 10 — Counting 1 to 10, more and fewer.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#AkbarBirbal #HindiCounting #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-05T14:00:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_kahani-akbar-birbal.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "📅 सोमवार, मंगलवार... सात दिन गाओ!\nMonday, Tuesday... sing the seven days!\nहफ़्ते के सात दिन — Days of the week.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#DaysOfTheWeek #HindiRhymes #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-06T07:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/short_saat-din.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "reel",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "📅 सोमवार, मंगलवार... सात दिन गाओ!\nMonday, Tuesday... sing the seven days!\nहफ़्ते के सात दिन — Days of the week.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#DaysOfTheWeek #HindiRhymes #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-06T07:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/short_saat-din.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "reel"
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8468541f09ecb7195b7",
+   "text": "📅 सोमवार, मंगलवार... सात दिन गाओ!\nMonday, Tuesday... sing the seven days!\nहफ़्ते के सात दिन — Days of the week.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#DaysOfTheWeek #HindiRhymes #HindiForKids #KidsLearning #GoluAndDost #Shorts",
+   "dueAt": "2027-01-06T07:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/short_saat-din.mp4",
+   "extra": {
+    "metadata": {
+     "youtube": {
+      "title": "सात दिन 📅 Days of the Week Song | Golu #shorts",
+      "madeForKids": true,
+      "privacy": "public",
+      "categoryId": "27",
+      "notifySubscribers": false
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "🐢 तैयार? एक, दो, तीन... दौड़ो! कौन जीतेगा?\nReady? One, two, three... run! Who will win?\nतेज़ और धीरे — Fast and slow.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#TortoiseAndHare #AesopFables #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-06T09:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_kachhua-khargosh.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "🐢 तैयार? एक, दो, तीन... दौड़ो! कौन जीतेगा?\nReady? One, two, three... run! Who will win?\nतेज़ और धीरे — Fast and slow.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#TortoiseAndHare #AesopFables #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-06T09:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_kachhua-khargosh.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "🚦 लाल रुको, हरा चलो! हाथ पकड़ो!\nRed stop, green go! Hold hands!\nलाल, पीला, हरा — Look right, left, then right again.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#RoadSafety #SafetyForKids #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-06T14:00:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_laal-ruko-hara-chalo.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "🚦 लाल रुको, हरा चलो! हाथ पकड़ो!\nRed stop, green go! Hold hands!\nलाल, पीला, हरा — Look right, left, then right again.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#RoadSafety #SafetyForKids #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-06T14:00:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_laal-ruko-hara-chalo.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "🥕 आओ, सब्ज़ियाँ पहचानो!\nCome, let's name the vegetables!\nसब्ज़ियों के नाम — Vegetable names.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#VegetablesSong #HindiRhymes #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-07T07:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/short_sabziyan.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "reel",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "🥕 आओ, सब्ज़ियाँ पहचानो!\nCome, let's name the vegetables!\nसब्ज़ियों के नाम — Vegetable names.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#VegetablesSong #HindiRhymes #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-07T07:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/short_sabziyan.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "reel"
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8468541f09ecb7195b7",
+   "text": "🥕 आओ, सब्ज़ियाँ पहचानो!\nCome, let's name the vegetables!\nसब्ज़ियों के नाम — Vegetable names.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#VegetablesSong #HindiRhymes #HindiForKids #KidsLearning #GoluAndDost #Shorts",
+   "dueAt": "2027-01-07T07:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/short_sabziyan.mp4",
+   "extra": {
+    "metadata": {
+     "youtube": {
+      "title": "सब्ज़ियाँ 🥕 Vegetables Song | Golu #shorts",
+      "madeForKids": true,
+      "privacy": "public",
+      "categoryId": "27",
+      "notifySubscribers": false
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "🌿 छुई-मुई दोस्त! धीरे से... इंतज़ार करो!\nA shy new friend! Gently... let's wait!\nखुला और बंद — Waiting kindly, never forcing.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#ShyFriend #Kindness #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-07T09:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_sharmeeli-dost.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "🌿 छुई-मुई दोस्त! धीरे से... इंतज़ार करो!\nA shy new friend! Gently... let's wait!\nखुला और बंद — Waiting kindly, never forcing.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#ShyFriend #Kindness #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-07T09:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_sharmeeli-dost.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "🧺 नानी के कान इतने बड़े? कुछ गड़बड़ है!\nWhy are Nani's ears so big? Something is not right!\nकान, आँखें, दाँत — Notice, stop and call a grown-up.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#RedRidingHood #FairyTale #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-07T14:00:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_kahani-laal-topi.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "🧺 नानी के कान इतने बड़े? कुछ गड़बड़ है!\nWhy are Nani's ears so big? Something is not right!\nकान, आँखें, दाँत — Notice, stop and call a grown-up.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#RedRidingHood #FairyTale #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-07T14:00:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_kahani-laal-topi.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "❄️ ब्र्र्र! बर्फ़ की रानी अकेली क्यों है?\nBrrr! Why is the Snow Queen all alone?\nगरम और ठंडा — Warm and cold.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#SnowQueen #FairyTale #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-08T07:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_kahani-barf-ki-rani.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "❄️ ब्र्र्र! बर्फ़ की रानी अकेली क्यों है?\nBrrr! Why is the Snow Queen all alone?\nगरम और ठंडा — Warm and cold.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#SnowQueen #FairyTale #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-08T07:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_kahani-barf-ki-rani.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "🏅 हार गया तो क्या? चलो, फिर खेलें!\nSo what if I lost? Let's play again!\nजीतने वाले को बधाई — Congratulate the winner.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#GoodSport #Feelings #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-08T09:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_haar-gaya-toh-kya.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "🏅 हार गया तो क्या? चलो, फिर खेलें!\nSo what if I lost? Let's play again!\nजीतने वाले को बधाई — Congratulate the winner.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#GoodSport #Feelings #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-08T09:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_haar-gaya-toh-kya.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "🔦 इतनी बड़ी परछाई किसकी है?\nWhose big shadow is that?\nरोशनी और परछाई — Light and shadow, near and far.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#Shadows #ScienceForKids #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-08T14:00:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_parchhai-ka-raaz.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "🔦 इतनी बड़ी परछाई किसकी है?\nWhose big shadow is that?\nरोशनी और परछाई — Light and shadow, near and far.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#Shadows #ScienceForKids #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-08T14:00:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_parchhai-ka-raaz.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "🐔 रोटी कौन बनाएगा? चलो, सब मिलकर!\nWho will make the roti? Let's do it together!\nगेहूँ से रोटी — From wheat to roti; helping with work.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#LittleRedHen #HelpingHands #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-09T07:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_kahani-lal-murgi.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "🐔 रोटी कौन बनाएगा? चलो, सब मिलकर!\nWho will make the roti? Let's do it together!\nगेहूँ से रोटी — From wheat to roti; helping with work.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#LittleRedHen #HelpingHands #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-09T07:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_kahani-lal-murgi.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "🐺 सियार नीला कैसे हो गया?\nHow did the jackal turn blue?\nजैसे हो, वैसे ही अच्छे हो — Be yourself and tell the truth.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#BlueJackal #Panchatantra #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-09T09:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_kahani-neela-siyar.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "🐺 सियार नीला कैसे हो गया?\nHow did the jackal turn blue?\nजैसे हो, वैसे ही अच्छे हो — Be yourself and tell the truth.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#BlueJackal #Panchatantra #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-09T09:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_kahani-neela-siyar.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "🧲 चाबी नमक में गुम! अब कैसे निकलेगी?\nThe key is lost in the salt! How will we get it out?\nचुंबक, लोहा, लकड़ी — What a magnet pulls and what it does not.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n⚠️ Parents: keep small magnets away from little children. They are very dangerous if swallowed.\n\n#Magnet #ScienceForKids #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-09T14:00:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_chumbak-ka-kamaal.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "🧲 चाबी नमक में गुम! अब कैसे निकलेगी?\nThe key is lost in the salt! How will we get it out?\nचुंबक, लोहा, लकड़ी — What a magnet pulls and what it does not.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n⚠️ Parents: keep small magnets away from little children. They are very dangerous if swallowed.\n\n#Magnet #ScienceForKids #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-09T14:00:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_chumbak-ka-kamaal.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "🧢 बंदरों ने टोपियाँ पहन लीं! अब क्या करें?\nThe monkeys are wearing the caps! What now?\nपाँच रंग, पाँच टोपियाँ — Colours and counting 1 to 5.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#CapSellerAndMonkeys #HindiKahani #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-10T07:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_topiwala-aur-bandar.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "🧢 बंदरों ने टोपियाँ पहन लीं! अब क्या करें?\nThe monkeys are wearing the caps! What now?\nपाँच रंग, पाँच टोपियाँ — Colours and counting 1 to 5.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#CapSellerAndMonkeys #HindiKahani #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-10T07:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_topiwala-aur-bandar.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "🛶 डूबेगा या तैरेगा? पहले सोचो, फिर देखो!\nWill it sink or float? Guess first, then test!\nडूबना और तैरना — Sink and float.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n⚠️ Parents: always stay beside children near water.\n\n#SinkOrFloat #ScienceForKids #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-10T09:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_doobe-ya-taire.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "🛶 डूबेगा या तैरेगा? पहले सोचो, फिर देखो!\nWill it sink or float? Guess first, then test!\nडूबना और तैरना — Sink and float.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n⚠️ Parents: always stay beside children near water.\n\n#SinkOrFloat #ScienceForKids #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-10T09:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_doobe-ya-taire.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "🎶 कोहरे में नाव खो गई! अब कौन रास्ता दिखाएगा?\nA boat is lost in the fog! Who will show the way?\nगधा, कुत्ता, बिल्ली, मुर्गा — Animal sounds and taking turns.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#BremenMusicians #AnimalSounds #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-10T14:00:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_bremen-ke-sangeetkaar.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "🎶 कोहरे में नाव खो गई! अब कौन रास्ता दिखाएगा?\nA boat is lost in the fog! Who will show the way?\nगधा, कुत्ता, बिल्ली, मुर्गा — Animal sounds and taking turns.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#BremenMusicians #AnimalSounds #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-10T14:00:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_bremen-ke-sangeetkaar.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "🦁 शेर जाल में! नन्ही चुहिया क्या कर सकती है?\nThe lion is in a net! What can a tiny mouse do?\nछोटा और बड़ा — Nobody is too small to help.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#LionAndMouse #AesopFables #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-11T07:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_sher-aur-chuha.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "🦁 शेर जाल में! नन्ही चुहिया क्या कर सकती है?\nThe lion is in a net! What can a tiny mouse do?\nछोटा और बड़ा — Nobody is too small to help.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#LionAndMouse #AesopFables #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-11T07:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_sher-aur-chuha.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "🚂 पहिए घूम रहे हैं... पर रेल वहीं की वहीं!\nThe wheels are turning, but the train is not moving!\nफिसलन और पकड़ — Slippery and grip.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n👪 Always stay behind the line at a station.\n\n#ToyTrain #Darjeeling #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-11T09:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_chhuk-chhuk-darjeeling.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "🚂 पहिए घूम रहे हैं... पर रेल वहीं की वहीं!\nThe wheels are turning, but the train is not moving!\nफिसलन और पकड़ — Slippery and grip.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n👪 Always stay behind the line at a station.\n\n#ToyTrain #Darjeeling #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-11T09:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_chhuk-chhuk-darjeeling.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "🦋 इल्ली कहाँ गई? रुको... ज़रा इंतज़ार करो!\nWhere did the caterpillar go? Wait and see!\nइल्ली, खोल, तितली — Caterpillar, case and butterfly.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#Butterfly #NatureForKids #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-11T14:00:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_illi-se-titli.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "🦋 इल्ली कहाँ गई? रुको... ज़रा इंतज़ार करो!\nWhere did the caterpillar go? Wait and see!\nइल्ली, खोल, तितली — Caterpillar, case and butterfly.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#Butterfly #NatureForKids #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-11T14:00:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_illi-se-titli.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "🛢️ टन-टन! ये टीन का आदमी हिलता क्यों नहीं?\nTap-tap! Why won't the tin man move?\nगर्दन, कोहनी, घुटना — Neck, elbow and knee.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#WizardOfOz #FairyTale #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-12T07:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_kahani-oz.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "🛢️ टन-टन! ये टीन का आदमी हिलता क्यों नहीं?\nTap-tap! Why won't the tin man move?\nगर्दन, कोहनी, घुटना — Neck, elbow and knee.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#WizardOfOz #FairyTale #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-12T07:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_kahani-oz.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "🦷 दाँतों की डॉक्टर से डर? चलो, गोलू के साथ!\nScared of the tooth doctor? Come along with Golu!\nदेखो, गिनो, साफ़ करो — Look, count and clean.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n⚠️ Never shine sunlight or a mirror into anyone's eyes.\n\n#DentistVisit #HealthyTeeth #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-12T09:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_daant-doctor.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "🦷 दाँतों की डॉक्टर से डर? चलो, गोलू के साथ!\nScared of the tooth doctor? Come along with Golu!\nदेखो, गिनो, साफ़ करो — Look, count and clean.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n⚠️ Never shine sunlight or a mirror into anyone's eyes.\n\n#DentistVisit #HealthyTeeth #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-12T09:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_daant-doctor.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "👏 ताली! ताली! ताली! परी, सुनाई दिया?\nClap! Clap! Clap! Pari, did you hear that?\nसुनो और गिनो — How sound travels; counting 1 to 3.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#GolcondaFort #ScienceForKids #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-12T14:00:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_taali-ki-goonj.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "👏 ताली! ताली! ताली! परी, सुनाई दिया?\nClap! Clap! Clap! Pari, did you hear that?\nसुनो और गिनो — How sound travels; counting 1 to 3.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#GolcondaFort #ScienceForKids #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-12T14:00:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_taali-ki-goonj.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "✈️ गोलू की पहली हवाई यात्रा! कान बंद हो गए?\nGolu's first flight! Did your ears pop?\nऊपर और नीचे — Seat belts, waiting and popping ears.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n👪 If your child has a bad cold or ear pain, ask a doctor before flying.\nSound: \"Slide Whistle, Descending, B (H4n).wav\" by InspectorJ (CC BY 4.0, trimmed) https://freesound.org/people/InspectorJ/sounds/410803\n\n#FirstFlight #AeroplaneTrip #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-13T07:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_pehli-hawai-yatra.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "✈️ गोलू की पहली हवाई यात्रा! कान बंद हो गए?\nGolu's first flight! Did your ears pop?\nऊपर और नीचे — Seat belts, waiting and popping ears.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n👪 If your child has a bad cold or ear pain, ask a doctor before flying.\nSound: \"Slide Whistle, Descending, B (H4n).wav\" by InspectorJ (CC BY 4.0, trimmed) https://freesound.org/people/InspectorJ/sounds/410803\n\n#FirstFlight #AeroplaneTrip #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-13T07:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_pehli-hawai-yatra.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "💌 चिट्ठी भीग गई! अब ये किसके घर जाएगी?\nThe letter got wet! Whose home does it go to now?\nडाकिया, चिट्ठी, पता — Postman, letter and address.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#Postman #DalLake #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-13T09:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_daakiya-golu.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "💌 चिट्ठी भीग गई! अब ये किसके घर जाएगी?\nThe letter got wet! Whose home does it go to now?\nडाकिया, चिट्ठी, पता — Postman, letter and address.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#Postman #DalLake #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-13T09:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_daakiya-golu.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "🍲 टन-टन-टन! पत्थर का सूप?\nClang-clang-clang! Stone soup?\nआलू, गाजर, टमाटर, मटर — Small shares add up.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n👪 The stone is only for the story, never for eating. Hot pots are for grown-ups.\n\n#StoneSoup #Sharing #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-13T14:00:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_patthar-ka-soup.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "🍲 टन-टन-टन! पत्थर का सूप?\nClang-clang-clang! Stone soup?\nआलू, गाजर, टमाटर, मटर — Small shares add up.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n👪 The stone is only for the story, never for eating. Hot pots are for grown-ups.\n\n#StoneSoup #Sharing #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-13T14:00:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_patthar-ka-soup.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "🔥 लोहड़ी की रात! सब मिलकर गाओ!\nIt's Lohri night! Let's sing together!\nगीला और सूखा, थोड़ा और बहुत — Wet and dry, little and lots.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n⚠️ Parents: stay beside children near a fire. Whole peanuts can choke little ones, and some children are allergic.\n\n#Lohri #HappyLohri #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-14T07:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_lohri-ki-raat.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "🔥 लोहड़ी की रात! सब मिलकर गाओ!\nIt's Lohri night! Let's sing together!\nगीला और सूखा, थोड़ा और बहुत — Wet and dry, little and lots.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n⚠️ Parents: stay beside children near a fire. Whole peanuts can choke little ones, and some children are allergic.\n\n#Lohri #HappyLohri #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-14T07:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_lohri-ki-raat.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "🐵 बंदर मुश्किल में है! गहरी साँस लो... फिर सोचो!\nMonkey is in trouble! Take a breath... then think!\nदिल करे धक-धक — Breathe first, then think.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#MonkeyAndCrocodile #Panchatantra #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-14T09:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_kahani-bandar-magarmachh.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "🐵 बंदर मुश्किल में है! गहरी साँस लो... फिर सोचो!\nMonkey is in trouble! Take a breath... then think!\nदिल करे धक-धक — Breathe first, then think.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#MonkeyAndCrocodile #Panchatantra #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-14T09:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_kahani-bandar-magarmachh.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "🍞 रोटी के टुकड़े कहाँ गए? अब घर कैसे जाएँ?\nWhere did the crumbs go? How will we get home?\nटुकड़े और कंकड़ — Crumbs vanish, pebbles stay.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n👪 Parents: remind your child that if they are ever lost, they should stop, stay there and ask a trusted grown-up for help.\n\n#HanselAndGretel #FairyTale #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-14T14:00:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_kahani-hansel-gretel.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "🍞 रोटी के टुकड़े कहाँ गए? अब घर कैसे जाएँ?\nWhere did the crumbs go? How will we get home?\nटुकड़े और कंकड़ — Crumbs vanish, pebbles stay.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n👪 Parents: remind your child that if they are ever lost, they should stop, stay there and ask a trusted grown-up for help.\n\n#HanselAndGretel #FairyTale #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-14T14:00:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_kahani-hansel-gretel.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "🪁 गोलू की पतंग उड़ी! चलो, मिलकर उड़ाएँ!\nGolu's kite is up! Let's fly it together!\nरंग और गिनती 1 से 3 — Colours, counting and sweet words.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n⚠️ Fly kites on open ground with a grown-up, using plain cotton string.\nSound: \"Jingle_2.wav\" by deleted_user_877451 (BY 3.0) https://freesound.org/people/deleted_user_877451/sounds/74882\n\n#MakarSankranti #KiteFestival #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-15T07:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/dec24_golu-ki-patang.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   },
+   "unless": [
+    "पतंग"
+   ]
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "🪁 गोलू की पतंग उड़ी! चलो, मिलकर उड़ाएँ!\nGolu's kite is up! Let's fly it together!\nरंग और गिनती 1 से 3 — Colours, counting and sweet words.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n⚠️ Fly kites on open ground with a grown-up, using plain cotton string.\nSound: \"Jingle_2.wav\" by deleted_user_877451 (BY 3.0) https://freesound.org/people/deleted_user_877451/sounds/74882\n\n#MakarSankranti #KiteFestival #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-15T07:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/dec24_golu-ki-patang.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   },
+   "unless": [
+    "पतंग"
+   ]
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "🪣 इतना सारा पानी कौन निकालेगा? तेनालीराम का कमाल!\nWho will draw all that water? Clever Tenali Raman!\nऊपर और नीचे — Up and down; use your brain.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#TenaliRaman #HindiKahani #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-15T09:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_kahani-tenali-raman.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "🪣 इतना सारा पानी कौन निकालेगा? तेनालीराम का कमाल!\nWho will draw all that water? Clever Tenali Raman!\nऊपर और नीचे — Up and down; use your brain.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#TenaliRaman #HindiKahani #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-15T09:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_kahani-tenali-raman.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "📱 बस एक मिनट और... एक मिनट और...\nJust one more minute... one more minute...\nतीन, दो, एक, बाय-बाय! — A kind way to switch the screen off.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#ScreenTime #GoodHabits #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-15T14:00:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_ek-minute-aur.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "📱 बस एक मिनट और... एक मिनट और...\nJust one more minute... one more minute...\nतीन, दो, एक, बाय-बाय! — A kind way to switch the screen off.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#ScreenTime #GoodHabits #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-15T14:00:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_ek-minute-aur.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "🔐 पहले पासवर्ड बताइए! अजनबी के साथ नहीं जाना!\nFirst, tell me the password! We never go with a stranger.\nरुको, \"नहीं\" कहो, बड़ों को बताओ — Stop, say no and tell a trusted grown-up.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n👪 Parents: choose a family password together and practise it as a game.\n\n#StaySafe #SafetyForKids #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-16T07:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_ajnabi-ke-saath-nahi.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "🔐 पहले पासवर्ड बताइए! अजनबी के साथ नहीं जाना!\nFirst, tell me the password! We never go with a stranger.\nरुको, \"नहीं\" कहो, बड़ों को बताओ — Stop, say no and tell a trusted grown-up.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n👪 Parents: choose a family password together and practise it as a game.\n\n#StaySafe #SafetyForKids #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-16T07:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_ajnabi-ke-saath-nahi.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "🔎 इतने छोटे लोग! धीरे से, गोलू!\nSuch tiny people! Gently, Golu!\nबड़ा और छोटा, गिनती 1 से 5 — Big, small and gentle hands.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#Gulliver #BigAndSmall #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-16T09:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_kahani-gulliver.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "🔎 इतने छोटे लोग! धीरे से, गोलू!\nSuch tiny people! Gently, Golu!\nबड़ा और छोटा, गिनती 1 से 5 — Big, small and gentle hands.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#Gulliver #BigAndSmall #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-16T09:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_kahani-gulliver.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "🐦‍⬛ पानी तो बहुत नीचे है! कौवा क्या करेगा?\nThe water is so low! What will the crow do?\nऊपर, नीचे, गिनती 1 से 3 — Stop, think and try.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n⚠️ Parents: keep small pebbles away from children under three.\n\n#ThirstyCrow #AesopFables #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-16T14:00:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_pyaasa-kauwa.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "🐦‍⬛ पानी तो बहुत नीचे है! कौवा क्या करेगा?\nThe water is so low! What will the crow do?\nऊपर, नीचे, गिनती 1 से 3 — Stop, think and try.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n⚠️ Parents: keep small pebbles away from children under three.\n\n#ThirstyCrow #AesopFables #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-16T14:00:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_pyaasa-kauwa.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "🐱 दो बिल्लियाँ, एक रोटी... और एक चालाक बंदर!\nTwo cats, one roti... and one clever monkey!\nभारी, हल्का, बराबर — Heavy, light, equal and fair sharing.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#TwoCatsAndAMonkey #Sharing #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-17T09:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_do-billiyan-ek-roti.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "🐱 दो बिल्लियाँ, एक रोटी... और एक चालाक बंदर!\nTwo cats, one roti... and one clever monkey!\nभारी, हल्का, बराबर — Heavy, light, equal and fair sharing.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#TwoCatsAndAMonkey #Sharing #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-17T09:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_do-billiyan-ek-roti.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "🇮🇳 तिरंगे में कौन-से रंग हैं? चलो, बताओ!\nWhich colours are in the Tiranga? Tell me!\nकेसरिया, सफ़ेद, हरा — Saffron, white, green and the blue wheel.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#RepublicDay #Tiranga #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-26T05:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_tirange-ke-rang.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "🇮🇳 तिरंगे में कौन-से रंग हैं? चलो, बताओ!\nWhich colours are in the Tiranga? Tell me!\nकेसरिया, सफ़ेद, हरा — Saffron, white, green and the blue wheel.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#RepublicDay #Tiranga #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-01-26T05:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_tirange-ke-rang.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "🌙 चाँद कहाँ है? वो रहा! ईद मुबारक!\nWhere is the moon? There it is! Eid Mubarak!\nचाँद और सेवइयाँ — Moon, sevai and sharing.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#EidMubarak #EidForKids #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-03-10T05:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_eid-ka-chaand.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "🌙 चाँद कहाँ है? वो रहा! ईद मुबारक!\nWhere is the moon? There it is! Eid Mubarak!\nचाँद और सेवइयाँ — Moon, sevai and sharing.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#EidMubarak #EidForKids #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-03-10T05:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_eid-ka-chaand.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "🎨 रंग लगाऊँ? पहले पूछो! होली है!\nMay I put colour on you? Ask first! It's Holi!\nलाल + पीला = नारंगी — Mixing colours and asking first.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n⚠️ Parents: test even home-made colour on a little skin first, and keep it off babies' faces.\n\n#HappyHoli #ColoursForKids #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-03-22T05:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_holi-ke-rang.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "🎨 रंग लगाऊँ? पहले पूछो! होली है!\nMay I put colour on you? Ask first! It's Holi!\nलाल + पीला = नारंगी — Mixing colours and asking first.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n⚠️ Parents: test even home-made colour on a little skin first, and keep it off babies' faces.\n\n#HappyHoli #ColoursForKids #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-03-22T05:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_holi-ke-rang.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "🧵 एक धागा टूटा... तीन मिलकर मज़बूत!\nOne thread broke... three together are strong!\nमोटा और पतला, लंबा और छोटा — Thick, thin, long and short.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#RakshaBandhan #Rakhi #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-08-17T05:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_rakhi-ka-dhaaga.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "🧵 एक धागा टूटा... तीन मिलकर मज़बूत!\nOne thread broke... three together are strong!\nमोटा और पतला, लंबा और छोटा — Thick, thin, long and short.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#RakshaBandhan #Rakhi #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-08-17T05:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_rakhi-ka-dhaaga.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "text": "🪔 दीया बार-बार क्यों बुझ जाता है?\nWhy does the diya keep going out?\nहवा, दीया, रोशनी — Wind, lamp and light.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n⚠️ Only a grown-up lights the diya.\n\n#HappyDiwali #DiwaliForKids #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-10-29T05:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_diwali-ka-diya.mp4",
+   "extra": {
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true,
+      "isAiGenerated": true
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8178541f09ecb718f64",
+   "text": "🪔 दीया बार-बार क्यों बुझ जाता है?\nWhy does the diya keep going out?\nहवा, दीया, रोशनी — Wind, lamp and light.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n⚠️ Only a grown-up lights the diya.\n\n#HappyDiwali #DiwaliForKids #HindiForKids #KidsLearning #GoluAndDost",
+   "dueAt": "2027-10-29T05:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_diwali-ka-diya.mp4",
+   "extra": {
+    "metadata": {
+     "facebook": {
+      "type": "post"
+     }
+    }
+   }
+  },
+  {
+   "channelId": "6b03d8468541f09ecb7195b7",
+   "text": "🔟 दस, नौ, आठ... उलटी गिनती शुरू!\nTen, nine, eight... the countdown begins!\nउलटी गिनती 10 से 1 — Count down from 10 to 1.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#Countdown #HappyNewYear #HindiForKids #KidsLearning #GoluAndDost #Shorts",
+   "dueAt": "2026-12-31T07:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/short_ulti-ginti.mp4",
+   "extra": {
+    "metadata": {
+     "youtube": {
+      "title": "उलटी गिनती 🔟 Countdown Song | Golu #shorts",
+      "madeForKids": true,
+      "privacy": "public",
+      "categoryId": "27",
+      "notifySubscribers": false
      }
     }
    }
