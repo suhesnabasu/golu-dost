@@ -1,0 +1,32 @@
+{
+ "dry_run": false,
+ "ran_at": "2026-12-26T00:40:53.564438+00:00",
+ "deleted": [
+  {
+   "id": "6b20ce2f08e878e28e7542b8",
+   "resp": {
+    "data": {
+     "deletePost": {
+      "__typename": "VoidMutationError",
+      "message": "Post not found"
+     }
+    }
+   }
+  }
+ ],
+ "scheduled_before": {
+  "Facebook": 5,
+  "Instagram": 8,
+  "YouTube": 6
+ },
+ "missing_future": 0,
+ "created": [],
+ "refused": [],
+ "scheduled_after": {
+  "Facebook": 5,
+  "Instagram": 8,
+  "YouTube": 6
+ },
+ "still_waiting": 0,
+ "next_waiting": []
+}
