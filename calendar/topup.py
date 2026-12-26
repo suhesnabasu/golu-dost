@@ -22,7 +22,7 @@ import requests
 ORG = "6b03d77b07e3daab80249d82"
 YT = "6b03d8468541f09ecb7195b7"
 CAP = 10
-RESERVE = 2  # Instagram/Facebook slots left free for the owner's daily episode job, which shares this account
+RESERVE = 2  # slots per channel left free for the owner's daily episode job, which shares this account
 LEAD = dt.timedelta(minutes=20)
 KEY = os.environ.get("BUFFER_API_KEY", "")
 DRY = os.environ.get("DRY_RUN") == "1"
@@ -106,7 +106,7 @@ def main():
     created, refused = [], []
     for p in todo:
         c = p["channelId"]
-        if count.get(c, 0) >= (CAP if c == YT else CAP - RESERVE):
+        if count.get(c, 0) >= CAP - RESERVE:
             continue
         if c == YT and p["dueAt"][:10] in ytdays:
             continue
