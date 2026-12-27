@@ -1,6 +1,6 @@
 {
  "dry_run": false,
- "ran_at": "2026-12-27T00:41:17.235351+00:00",
+ "ran_at": "2026-12-27T07:26:37.878674+00:00",
  "deleted": [
   {
    "id": "6b20ce2f08e878e28e7542b8",
@@ -15,31 +15,40 @@
   }
  ],
  "scheduled_before": {
-  "Facebook": 8,
-  "Instagram": 8,
-  "YouTube": 10
+  "Facebook": 7,
+  "Instagram": 6,
+  "YouTube": 9
  },
  "duplicates_skipped": [],
- "missing_future": 236,
- "created": [],
- "refused": [],
- "scheduled_after": {
-  "Facebook": 8,
-  "Instagram": 8,
-  "YouTube": 10
- },
- "still_waiting": 236,
- "next_waiting": [
+ "missing_future": 323,
+ "created": [
   {
    "channel": "Instagram",
    "dueAt": "2026-12-28T09:30:00.000Z",
-   "video": "dec24_snowman-ko-thand.mp4"
+   "video": "dec24_snowman-ko-thand.mp4",
+   "id": "6b30bdaf08ffecf39ed20c61"
   },
   {
    "channel": "Instagram",
    "dueAt": "2026-12-28T14:00:00.000Z",
-   "video": "story_kahani-pinocchio.mp4"
+   "video": "story_kahani-pinocchio.mp4",
+   "id": "6b30bdb0b240e18b874cfc43"
   },
+  {
+   "channel": "Facebook",
+   "dueAt": "2026-12-29T14:00:00.000Z",
+   "video": "story_kahani-goldilocks.mp4",
+   "id": "6b30bdb1b240e18b874cfc45"
+  }
+ ],
+ "refused": [],
+ "scheduled_after": {
+  "Facebook": 8,
+  "Instagram": 8,
+  "YouTube": 9
+ },
+ "still_waiting": 320,
+ "next_waiting": [
   {
    "channel": "Instagram",
    "dueAt": "2026-12-29T09:30:00.000Z",
@@ -51,14 +60,24 @@
    "video": "story_kahani-goldilocks.mp4"
   },
   {
-   "channel": "Facebook",
-   "dueAt": "2026-12-29T14:00:00.000Z",
-   "video": "story_kahani-goldilocks.mp4"
-  },
-  {
    "channel": "Instagram",
    "dueAt": "2026-12-30T09:30:00.000Z",
    "video": "story_paani-bachao.mp4"
+  },
+  {
+   "channel": "Facebook",
+   "dueAt": "2026-12-30T09:30:00.000Z",
+   "video": "story_paani-bachao.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-30T14:00:00.000Z",
+   "video": "story_kahani-sinbad.mp4"
+  },
+  {
+   "channel": "Facebook",
+   "dueAt": "2026-12-30T14:00:00.000Z",
+   "video": "story_kahani-sinbad.mp4"
   }
  ]
 }
