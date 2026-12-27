@@ -1,6 +1,6 @@
 {
  "dry_run": false,
- "ran_at": "2026-12-27T18:32:12.586615+00:00",
+ "ran_at": "2026-12-27T23:03:27.318301+00:00",
  "deleted": [
   {
    "id": "6b20ce2f08e878e28e7542b8",
@@ -16,27 +16,13 @@
  ],
  "scheduled_before": {
   "Instagram": 8,
-  "Facebook": 7,
+  "Facebook": 8,
   "YouTube": 9
  },
  "duplicates_skipped": [],
- "missing_future": 320,
- "created": [
-  {
-   "channel": "Facebook",
-   "dueAt": "2026-12-30T14:00:00.000Z",
-   "video": "story_kahani-sinbad.mp4",
-   "id": "6b3159b44276e63d63a5ee52"
-  }
- ],
- "refused": [
-  {
-   "channel": "Facebook",
-   "dueAt": "2026-12-30T09:30:00.000Z",
-   "video": "story_paani-bachao.mp4",
-   "resp": "video not reachable yet: 503"
-  }
- ],
+ "missing_future": 319,
+ "created": [],
+ "refused": [],
  "scheduled_after": {
   "Instagram": 8,
   "Facebook": 8,
