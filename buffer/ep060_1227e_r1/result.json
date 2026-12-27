@@ -1,0 +1,54 @@
+{
+ "job": "ep060_1227e_r1",
+ "results": [
+  {
+   "channelId": "6b03d7e48541f09ecb7188b5",
+   "dueAt": "2026-12-28T12:35:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/ep060_1227e_r1_1s4ZlisV.mp4",
+   "out": [
+    200,
+    {
+     "data": {
+      "createPost": {
+       "post": {
+        "id": "6b3109cce1a66c0620c06941",
+        "dueAt": "2026-12-28T12:35:00.000Z",
+        "status": "scheduled"
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "channelId": "6b03d8468541f09ecb7195b7",
+   "dueAt": "2027-01-03T12:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/ep060_1227e_r1_1Hgmtw5k.mp4",
+   "out": [
+    200,
+    {
+     "data": {
+      "createPost": {
+       "message": "You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day."
+      }
+     }
+    }
+   ]
+  },
+  {
+   "channelId": "6b03d8468541f09ecb7195b7",
+   "dueAt": "2027-01-04T12:30:00.000Z",
+   "video_url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/ep060_1227e_r1_1dCLgv8m.mp4",
+   "out": [
+    200,
+    {
+     "data": {
+      "createPost": {
+       "message": "You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day."
+      }
+     }
+    }
+   ]
+  }
+ ]
+}
