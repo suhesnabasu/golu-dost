@@ -1,0 +1,11 @@
+{
+ "engine": "fish",
+ "model": "s2.1-pro-free",
+ "lines": [
+  {
+   "id": "g2",
+   "text": "[cheerful, excited little child] गोल पहिये… और घंटी!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  }
+ ]
+}
