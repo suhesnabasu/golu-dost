@@ -1,0 +1,171 @@
+{
+ "engine": "fish",
+ "model": "s2.1-pro-free",
+ "lines": [
+  {
+   "id": "h1",
+   "text": "[squeaky, playful, fast little voice] आज सोमवार! Monday! Monday!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "g1",
+   "text": "[cheerful, excited little child] अरे वाह! दो चिड़ियाँ!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k0_a",
+   "text": "[happy children cheering together] Two little birds!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k0_b",
+   "text": "[happy children cheering together] Two little birds!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "g2",
+   "text": "[cheerful, excited little child] चलो, गाएँ!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "v1",
+   "text": "[cheerful, excited little child] दो नन्ही चिड़ियाँ, दीवार पर बैठीं!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "v2",
+   "text": "[cheerful, excited little child] उड़ जाओ, चिड़िया! उड़ जाओ!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "m2",
+   "text": "[squeaky, playful, fast little voice] Fly away! Fly away!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "v3",
+   "text": "[cheerful, excited little child] वापस आओ, चिड़िया! वापस आओ!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "e1_a",
+   "text": "[happy children cheering together] Two little dicky birds sitting on a wall,",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "e1_b",
+   "text": "[happy children cheering together] Two little dicky birds sitting on a wall,",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "e2_a",
+   "text": "[happy children cheering together] One named Peter, one named Paul.",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "e2_b",
+   "text": "[happy children cheering together] One named Peter, one named Paul.",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "e3_a",
+   "text": "[happy children cheering together] Fly away, Peter! Fly away, Paul!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "e3_b",
+   "text": "[happy children cheering together] Fly away, Peter! Fly away, Paul!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "e4_a",
+   "text": "[happy children cheering together] Come back, Peter! Come back, Paul!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "e4_b",
+   "text": "[happy children cheering together] Come back, Peter! Come back, Paul!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "g3",
+   "text": "[cheerful, excited little child] अरे! पीली चिड़िया कहाँ गई?",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "m3",
+   "text": "[squeaky, playful, fast little voice] Paul! Paul!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "g4",
+   "text": "[cheerful, excited little child] वापस आओ!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "b1",
+   "text": "[sweet, soft, giggly little girl] मेरी बारी? मैं बुलाऊँ?",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "g5",
+   "text": "[cheerful, excited little child] हाँ, बनी! धीरे से!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "b2",
+   "text": "[sweet, soft, giggly little girl] वापस आओ, नन्ही चिड़िया!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "m5",
+   "text": "[squeaky, playful, fast little voice] Flower hat! Flower hat!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "g6",
+   "text": "[cheerful, excited little child] धीरे बोलो, चिड़िया नहीं डरेगी!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "m6",
+   "text": "[squeaky, playful, fast little voice] Speak softly! Speak softly!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "g7",
+   "text": "[cheerful, excited little child] चिड़िया… उड़ जाओ… वापस आओ!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k3_a",
+   "text": "[happy children cheering together] Bird… fly away… come back!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k3_b",
+   "text": "[happy children cheering together] Bird… fly away… come back!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "x1",
+   "text": "[cheerful, excited little child] अब तुम करो! उड़ जाओ… वापस आओ!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "x2",
+   "text": "[cheerful, excited little child] कल फिर मिलेंगे!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "x3_a",
+   "text": "[happy children cheering together] See you tomorrow!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "x3_b",
+   "text": "[happy children cheering together] See you tomorrow!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  }
+ ]
+}
