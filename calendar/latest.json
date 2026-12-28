@@ -1,6 +1,6 @@
 {
  "dry_run": false,
- "ran_at": "2026-12-28T08:23:24.591977+00:00",
+ "ran_at": "2026-12-28T12:40:59.290540+00:00",
  "deleted": [
   {
    "id": "6b20ce2f08e878e28e7542b8",
@@ -15,35 +15,16 @@
   }
  ],
  "scheduled_before": {
-  "Instagram": 6,
-  "Facebook": 7,
+  "Instagram": 9,
+  "Facebook": 8,
   "YouTube": 9
  },
  "duplicates_skipped": [],
- "missing_future": 319,
- "created": [
-  {
-   "channel": "Instagram",
-   "dueAt": "2026-12-29T09:30:00.000Z",
-   "video": "dec24_golu-aur-mochi-ke-baune.mp4",
-   "id": "6b321c801ba997d51634ca3f"
-  },
-  {
-   "channel": "Instagram",
-   "dueAt": "2026-12-29T14:00:00.000Z",
-   "video": "story_kahani-goldilocks.mp4",
-   "id": "6b321c81f9cc51f51ec22e2f"
-  },
-  {
-   "channel": "Facebook",
-   "dueAt": "2026-12-30T09:30:00.000Z",
-   "video": "story_paani-bachao.mp4",
-   "id": "6b321c82c62895d0de594204"
-  }
- ],
+ "missing_future": 316,
+ "created": [],
  "refused": [],
  "scheduled_after": {
-  "Instagram": 8,
+  "Instagram": 9,
   "Facebook": 8,
   "YouTube": 9
  },
