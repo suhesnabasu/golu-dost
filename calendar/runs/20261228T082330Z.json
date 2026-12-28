@@ -1,0 +1,83 @@
+{
+ "dry_run": false,
+ "ran_at": "2026-12-28T08:23:24.591977+00:00",
+ "deleted": [
+  {
+   "id": "6b20ce2f08e878e28e7542b8",
+   "resp": {
+    "data": {
+     "deletePost": {
+      "__typename": "VoidMutationError",
+      "message": "Post not found"
+     }
+    }
+   }
+  }
+ ],
+ "scheduled_before": {
+  "Instagram": 6,
+  "Facebook": 7,
+  "YouTube": 9
+ },
+ "duplicates_skipped": [],
+ "missing_future": 319,
+ "created": [
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-29T09:30:00.000Z",
+   "video": "dec24_golu-aur-mochi-ke-baune.mp4",
+   "id": "6b321c801ba997d51634ca3f"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-29T14:00:00.000Z",
+   "video": "story_kahani-goldilocks.mp4",
+   "id": "6b321c81f9cc51f51ec22e2f"
+  },
+  {
+   "channel": "Facebook",
+   "dueAt": "2026-12-30T09:30:00.000Z",
+   "video": "story_paani-bachao.mp4",
+   "id": "6b321c82c62895d0de594204"
+  }
+ ],
+ "refused": [],
+ "scheduled_after": {
+  "Instagram": 8,
+  "Facebook": 8,
+  "YouTube": 9
+ },
+ "still_waiting": 316,
+ "next_waiting": [
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-30T09:30:00.000Z",
+   "video": "story_paani-bachao.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-30T14:00:00.000Z",
+   "video": "story_kahani-sinbad.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-31T07:30:00.000Z",
+   "video": "dec24_ulti-ginti.mp4"
+  },
+  {
+   "channel": "Facebook",
+   "dueAt": "2026-12-31T07:30:00.000Z",
+   "video": "dec24_ulti-ginti.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-31T09:30:00.000Z",
+   "video": "dec24_naye-saal-ka-vaada.mp4"
+  },
+  {
+   "channel": "Facebook",
+   "dueAt": "2026-12-31T09:30:00.000Z",
+   "video": "dec24_naye-saal-ka-vaada.mp4"
+  }
+ ]
+}
