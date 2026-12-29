@@ -1,6 +1,6 @@
 {
  "dry_run": false,
- "ran_at": "2026-12-28T23:29:26.294943+00:00",
+ "ran_at": "2026-12-29T00:42:32.277995+00:00",
  "deleted": [
   {
    "id": "6b20ce2f08e878e28e7542b8",
@@ -15,20 +15,13 @@
   }
  ],
  "scheduled_before": {
-  "Facebook": 7,
+  "Facebook": 8,
   "Instagram": 8,
   "YouTube": 9
  },
  "duplicates_skipped": [],
- "missing_future": 316,
- "created": [
-  {
-   "channel": "Facebook",
-   "dueAt": "2026-12-31T07:30:00.000Z",
-   "video": "dec24_ulti-ginti.mp4",
-   "id": "6b32f0dab998d6803b08e442"
-  }
- ],
+ "missing_future": 315,
+ "created": [],
  "refused": [],
  "scheduled_after": {
   "Facebook": 8,
