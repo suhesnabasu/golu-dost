@@ -1,0 +1,12 @@
+# Ep61 — Brief (Stage 2) · हफ़्ते के दिन 🚂 / Days of the Week · गोलू सीखो #4
+- **Title (YT):** हफ़्ते के दिन 🚂 | Days of the Week for Kids in Hindi | Golu & Dost #shorts
+- **Type:** सीखो (learning — days of the week). Posts Tue 29 Dec 2026 11:00 IST (normal day, not a rhyme day). Evening's latest Ep60 = feelings story, morning's Ep59 = rhyme → different type.
+- **Setting:** Golu's LIVING ROOM बैठक (Ep51/53/56 set) re-lit for a SUNNY WINTER MORNING: day window (blue sky, smiling sun, clouds) instead of the night, no Christmas tree, marigold toran kept, red rug. NEW: a high wall-mounted wooden TRAIN SHELF with a toy track across the top of the room, a toy ENGINE at its left end; 7 coloured CARRIAGES (one per day) roll in from the right and couple on. Last used Ep56 (26 Dec evening) — not the previous set (Ep60 playroom).
+- **Cast:** Golu (v2, Ep20 green sweater + pink cap — winter), Bunny (v2 on the rug, patience arc), Mithu (on the left shelf; hat #54 = gold paper New-Year CROWN), kids chorus (voices).
+- **Learning goal:** the 7 days in order, Hindi first then English: सोमवार Monday · मंगलवार Tuesday · बुधवार Wednesday · गुरुवार Thursday · शुक्रवार Friday · शनिवार Saturday · रविवार Sunday; "हफ़्ते में सात दिन / 7 days in a week". Chanted Monday→Sunday; we never call any day "the first day". Carriages carry the short calendar names सोम/मंगल/बुध/गुरु/शुक्र/शनि/रवि (as on Indian wall calendars).
+- **Emotional beat:** Bunny is impatient for New Year ("नया साल कब आएगा?"); counting the days shows it's on शुक्रवार (1 Jan 2027 is a Friday — true on posting day) → she decides to wait ("मैं इंतज़ार करूँगी!") — patience arc.
+- **Running gag:** Mithu repeats twice ("नया ताज! नया ताज!", "Friday! Friday!"); Mithu's hat #54 = the engine's gold paper crown that pops off the chimney with a steam puff.
+- **Callbacks:** Bunny's "मेरी बारी?" + two nods; vehicles family (Ep5/9 train "छुक-छुक"); Ep51 living room; Golu's Ep20 sweater; New-Year card thread from Ep60 (New Year on Friday).
+- **Length:** ~45 s (7 items like Ep51 counting).
+- **Loop:** last 0.6 s carriages roll off right, crown hops back onto the chimney, title card → frame 1 (engine with crown on an empty track, title "हफ़्ते के दिन / Days of the Week").
+- **Series badge:** गोलू सीखो #4 · Learn with Golu.

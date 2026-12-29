@@ -1,0 +1,4 @@
+# Ep61 — Voices (Stage 8)
+Fish Audio S2.1 Pro via the Drive drop-box (job tts_job_Ep061_days_week.json, public folder id 1F8uP3czAB8yI7snFoIslqUIVF395J7mV): 43/43 takes ok on the first try (33 lines; kids = 2 takes merged by fish_prep.py). No Kokoro.
+Roles as always (voices_fish.py ROLE): golu/mithu = KID voice, bunny = KID2, kids chorus = KID + KID2.
+tight.py: inner pauses > 0.16 s → 0.13 s, slight tempo on long takes (days 1.08/1.05, g6 1.1, m2/m3 1.12). Durations after tight (s): g1 1.67 · m1 1.75 · b0 1.68 · g2 2.51 · k1 1.8 · h1–h7 1.05/1.14/0.84/1.25/0.86/0.89/1.10 · e1–e7 0.86/0.92/1.0/1.1/1.04/1.01/0.83 · bh5–7 0.61/0.75/0.75 · b1 1.29 · g6 1.49 · m2 1.7 · g7 1.85 · k6 1.18 · b2a 1.15 · b2b 1.07 · m3 1.83 · r0 0.9 · g9 1.17 · k7 1.47. All within 0.3–6 s, none silent. Re-timed cue sheet → DUR 57.75 s.

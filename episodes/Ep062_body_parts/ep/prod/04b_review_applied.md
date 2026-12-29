@@ -1,0 +1,13 @@
+# 04b Review applied (Ep062)
+- MUST 1: added Mithu English doubles after each clue: m1b "Smell! Smell!", m3b "Hear! Hear!", m4b "See! See!".
+- MUST 2: recap and lesson are Hindi→English PAIRS (r1/e1 नाक→Nose, r2/e2 कान→Ears, r3/e3 आँखें→Eyes; l1/f1 सूँघो→Smell, l2/f2 सुनो→Hear, l3/f3 देखो→See), one pill per pair.
+- MUST 3: eye close-up = Golu's glossy cartoon eyes with shine dots + lashes, brows and cap brim and cheeks in frame; soft blinks, no sting SFX.
+- SHOULD 4/5: g11 "आँखें! मेरी आँखें!", g10 "तुम बताओ… ये क्या हैं?".
+- SHOULD 7: 'boing' wiggle-sniff of the curl at ~1.8 s + Golu double-take (ears + hop).
+- SHOULD 8: dropped the "Mitten hat" card; g5 card = "सूँड = नाक / Trunk = Nose".
+- SHOULD 9: lesson "देखो" = big look left/right + blink, no pointing at the eyes.
+- SHOULD 10: last 0.6 s = click → trunk photo + "यह क्या है?" card, Golu leaning, mitten back on the rail, Mithu bare-headed.
+- SHOULD 11: 3 dots pop one by one with soft ticks in both pauses.
+- NIT 12: spelling सूँड everywhere. NIT 14: g6 card "लंबे-लंबे! सुनो! / Long, long! Hear!".
+- Not applied: SHOULD 6 (Bunny nose wiggle — Bunny rig has no nose part; her ears/eyes act instead).
+- Length cut after real voice durations (56.9 s): Mithu's "What is it? What is it?" (m1) dropped — the hook card carries the English; final 55.5 s.

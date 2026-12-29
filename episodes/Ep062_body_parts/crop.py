@@ -1,0 +1,11 @@
+import sys; from playwright.sync_api import sync_playwright; from PIL import Image; import io
+out=sys.argv[1]; ts=[float(x) for x in sys.argv[2:]]
+with sync_playwright() as p:
+    b=p.chromium.launch(args=["--allow-file-access-from-files"]); pg=b.new_page(viewport={"width":1080,"height":1920})
+    pg.goto("file:///home/claude/ep_proj/index.html"); pg.wait_for_timeout(800); ims=[]
+    for t in ts:
+        pg.evaluate(f"void window.__timelines.main.seek({t},false)"); ims.append(Image.open(io.BytesIO(pg.screenshot())).convert("RGB").crop((0,950,700,1650)).resize((420,420)))
+    b.close()
+S=Image.new("RGB",(420*len(ims),420))
+for i,im in enumerate(ims): S.paste(im,(i*420,0))
+S.save(out,quality=88)
