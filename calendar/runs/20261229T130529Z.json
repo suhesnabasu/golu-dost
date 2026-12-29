@@ -1,0 +1,57 @@
+{
+ "dry_run": true,
+ "ran_at": "2026-12-29T13:05:27.603526+00:00",
+ "deleted": [
+  {
+   "id": "6b20ce2f08e878e28e7542b8",
+   "dry_run": true
+  }
+ ],
+ "scheduled_before": {
+  "Instagram": 8,
+  "Facebook": 8,
+  "YouTube": 8
+ },
+ "duplicates_skipped": [],
+ "missing_future": 347,
+ "created": [],
+ "refused": [],
+ "scheduled_after": {
+  "Instagram": 8,
+  "Facebook": 8,
+  "YouTube": 8
+ },
+ "still_waiting": 347,
+ "next_waiting": [
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-30T14:00:00.000Z",
+   "video": "story_kahani-sinbad.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-31T07:30:00.000Z",
+   "video": "dec24_ulti-ginti.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-31T09:30:00.000Z",
+   "video": "dec24_naye-saal-ka-vaada.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-31T14:00:00.000Z",
+   "video": "story_chinti-aur-tidda.mp4"
+  },
+  {
+   "channel": "Facebook",
+   "dueAt": "2026-12-31T14:00:00.000Z",
+   "video": "story_chinti-aur-tidda.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2027-01-01T07:30:00.000Z",
+   "video": "story_baya-ka-ghonsla.mp4"
+  }
+ ]
+}
