@@ -1,6 +1,6 @@
 {
  "dry_run": false,
- "ran_at": "2026-12-29T00:42:32.277995+00:00",
+ "ran_at": "2026-12-29T08:30:23.706930+00:00",
  "deleted": [
   {
    "id": "6b20ce2f08e878e28e7542b8",
@@ -15,26 +15,28 @@
   }
  ],
  "scheduled_before": {
+  "Instagram": 7,
   "Facebook": 8,
-  "Instagram": 8,
   "YouTube": 9
  },
  "duplicates_skipped": [],
- "missing_future": 315,
- "created": [],
- "refused": [],
- "scheduled_after": {
-  "Facebook": 8,
-  "Instagram": 8,
-  "YouTube": 9
- },
- "still_waiting": 315,
- "next_waiting": [
+ "missing_future": 335,
+ "created": [
   {
    "channel": "Instagram",
    "dueAt": "2026-12-30T09:30:00.000Z",
-   "video": "story_paani-bachao.mp4"
-  },
+   "video": "story_paani-bachao.mp4",
+   "id": "6b336fa4540cfa94439264f8"
+  }
+ ],
+ "refused": [],
+ "scheduled_after": {
+  "Instagram": 8,
+  "Facebook": 8,
+  "YouTube": 9
+ },
+ "still_waiting": 334,
+ "next_waiting": [
   {
    "channel": "Instagram",
    "dueAt": "2026-12-30T14:00:00.000Z",
@@ -57,6 +59,11 @@
   },
   {
    "channel": "Instagram",
+   "dueAt": "2026-12-31T14:00:00.000Z",
+   "video": "story_chinti-aur-tidda.mp4"
+  },
+  {
+   "channel": "Facebook",
    "dueAt": "2026-12-31T14:00:00.000Z",
    "video": "story_chinti-aur-tidda.mp4"
   }
