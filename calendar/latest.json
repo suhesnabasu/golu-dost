@@ -1,6 +1,6 @@
 {
  "dry_run": false,
- "ran_at": "2026-12-29T08:30:23.706930+00:00",
+ "ran_at": "2026-12-29T12:40:29.156875+00:00",
  "deleted": [
   {
    "id": "6b20ce2f08e878e28e7542b8",
@@ -15,27 +15,27 @@
   }
  ],
  "scheduled_before": {
-  "Instagram": 7,
-  "Facebook": 8,
-  "YouTube": 9
+  "Instagram": 8,
+  "Facebook": 7,
+  "YouTube": 8
  },
  "duplicates_skipped": [],
- "missing_future": 335,
+ "missing_future": 344,
  "created": [
   {
-   "channel": "Instagram",
-   "dueAt": "2026-12-30T09:30:00.000Z",
-   "video": "story_paani-bachao.mp4",
-   "id": "6b336fa4540cfa94439264f8"
+   "channel": "Facebook",
+   "dueAt": "2026-12-31T09:30:00.000Z",
+   "video": "dec24_naye-saal-ka-vaada.mp4",
+   "id": "6b33aa4120d34eac6486bb0d"
   }
  ],
  "refused": [],
  "scheduled_after": {
   "Instagram": 8,
   "Facebook": 8,
-  "YouTube": 9
+  "YouTube": 8
  },
- "still_waiting": 334,
+ "still_waiting": 343,
  "next_waiting": [
   {
    "channel": "Instagram",
@@ -53,11 +53,6 @@
    "video": "dec24_naye-saal-ka-vaada.mp4"
   },
   {
-   "channel": "Facebook",
-   "dueAt": "2026-12-31T09:30:00.000Z",
-   "video": "dec24_naye-saal-ka-vaada.mp4"
-  },
-  {
    "channel": "Instagram",
    "dueAt": "2026-12-31T14:00:00.000Z",
    "video": "story_chinti-aur-tidda.mp4"
@@ -66,6 +61,11 @@
    "channel": "Facebook",
    "dueAt": "2026-12-31T14:00:00.000Z",
    "video": "story_chinti-aur-tidda.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2027-01-01T07:30:00.000Z",
+   "video": "story_baya-ka-ghonsla.mp4"
   }
  ]
 }
