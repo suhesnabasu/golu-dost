@@ -31,7 +31,7 @@ jobs:
           pip install -q requests
           git config --global user.name poller-bot; git config --global user.email poller-bot@users.noreply.github.com
           python - <<'PY'
-          import html, json, os, re, subprocess, time, urllib.request, requests, shutil
+          import calendar, html, json, os, re, subprocess, time, urllib.request, requests, shutil
           FOLDER = os.environ['FOLDER_ID']; KEY = os.environ.get('BUFFER_API_KEY', '')
           def sh(*a, check=True): return subprocess.run(a, capture_output=True, text=True, check=check).stdout
           def get(url):
@@ -90,8 +90,21 @@ jobs:
               json.dump(out, open('/tmp/res.json', 'w'), ensure_ascii=False, indent=1)
               push_files('buffer', [(f'buffer/{jid}/result.json', '/tmp/res.json')], f'buffer result {jid}')
               print('buffer job done', jid, json.dumps(out, ensure_ascii=False)[:600], flush=True)
-          t0 = time.time(); last_tts = set()
+          # Starts calendar-topup.yml when no top-up has run for 3 hours (GitHub skips most timer runs). Not more often:
+          # Buffer's Free plan allows about 3,000 API requests per 30 days, shared with every other job on the account.
+          TOPUP_GAP = 3 * 3600
+          def topup_if_due():
+              runs = json.loads(sh('gh', 'run', 'list', '--repo', os.environ['REPO'], '--workflow', 'calendar-topup.yml', '-L', '1', '--json', 'createdAt'))
+              age = time.time() - calendar.timegm(time.strptime(runs[0]['createdAt'], '%Y-%m-%dT%H:%M:%SZ')) if runs else TOPUP_GAP
+              if age >= TOPUP_GAP:
+                  print('dispatch calendar top-up', flush=True)
+                  sh('gh', 'workflow', 'run', 'calendar-topup.yml', '--repo', os.environ['REPO'], '--ref', 'main')
+          t0 = time.time(); last_tts = set(); topup_check = 0
           while time.time() - t0 < 5.6 * 3600:
+              if time.time() - topup_check >= 600:
+                  topup_check = time.time()
+                  try: topup_if_due()
+                  except Exception as e: print('top-up check failed', repr(e), flush=True)
               try:
                   files = drive_files()
                   tts_done, buf_done = branch_files('tts'), branch_files('buffer')

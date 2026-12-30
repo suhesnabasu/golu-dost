@@ -142,7 +142,9 @@ def main():
                 ytdays.add(p["dueAt"][:10])
         else:
             refused.append(dict(label, resp=res))
-            if "limit" in json.dumps(res).lower():
+            # A limit, or a plan that blocks this channel: every other post on it would be refused too,
+            # and each try spends one of the account's API requests, so leave the channel until the next run.
+            if any(w in json.dumps(res).lower() for w in ("limit", "not available on the")):
                 count[c] = CAP
     out["created"] = created
     out["refused"] = refused
