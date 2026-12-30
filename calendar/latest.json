@@ -1,6 +1,6 @@
 {
  "dry_run": false,
- "ran_at": "2026-12-30T16:26:53.523765+00:00",
+ "ran_at": "2026-12-30T18:36:21.629103+00:00",
  "deleted": [
   {
    "id": "6b20ce2f08e878e28e7542b8",
@@ -15,8 +15,8 @@
   }
  ],
  "scheduled_before": {
-  "Facebook": 7,
-  "Instagram": 7,
+  "Facebook": 8,
+  "Instagram": 8,
   "YouTube": 7
  },
  "duplicates_skipped": [
@@ -26,21 +26,8 @@
    "video": "dec24_ulti-ginti.mp4"
   }
  ],
- "missing_future": 342,
- "created": [
-  {
-   "channel": "Instagram",
-   "dueAt": "2026-12-31T14:00:00.000Z",
-   "video": "story_chinti-aur-tidda.mp4",
-   "id": "6b3530d1efeef029ca236b07"
-  },
-  {
-   "channel": "Facebook",
-   "dueAt": "2027-01-01T09:30:00.000Z",
-   "video": "dec24_naya-saal-aaya.mp4",
-   "id": "6b3530d32d966fc1e3b3a6cf"
-  }
- ],
+ "missing_future": 340,
+ "created": [],
  "refused": [
   {
    "channel": "YouTube",
