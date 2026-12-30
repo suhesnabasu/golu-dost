@@ -1,6 +1,6 @@
 {
  "dry_run": false,
- "ran_at": "2026-12-30T10:59:19.099082+00:00",
+ "ran_at": "2026-12-30T12:40:51.858461+00:00",
  "deleted": [
   {
    "id": "6b20ce2f08e878e28e7542b8",
@@ -15,9 +15,9 @@
   }
  ],
  "scheduled_before": {
-  "Facebook": 7,
-  "Instagram": 7,
-  "YouTube": 8
+  "Instagram": 8,
+  "Facebook": 8,
+  "YouTube": 7
  },
  "duplicates_skipped": [
   {
@@ -26,26 +26,314 @@
    "video": "dec24_ulti-ginti.mp4"
   }
  ],
- "missing_future": 344,
- "created": [
+ "missing_future": 342,
+ "created": [],
+ "refused": [
   {
-   "channel": "Instagram",
-   "dueAt": "2026-12-31T09:30:00.000Z",
-   "video": "dec24_naye-saal-ka-vaada.mp4",
-   "id": "6b34e4092d966fc1e38e3561"
+   "channel": "YouTube",
+   "dueAt": "2027-01-07T07:30:00.000Z",
+   "video": "short_sabziyan.mp4",
+   "resp": {
+    "data": {
+     "createPost": {
+      "message": "Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
+     }
+    }
+   }
   },
   {
-   "channel": "Facebook",
-   "dueAt": "2027-01-01T07:30:00.000Z",
-   "video": "story_baya-ka-ghonsla.mp4",
-   "id": "6b34e40a897ea2906672045c"
+   "channel": "YouTube",
+   "dueAt": "2027-01-08T04:30:00.000Z",
+   "video": "short_darwaze-mein-atka.mp4",
+   "resp": {
+    "data": {
+     "createPost": {
+      "message": "Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
+     }
+    }
+   }
+  },
+  {
+   "channel": "YouTube",
+   "dueAt": "2027-01-09T04:30:00.000Z",
+   "video": "short_samandar-kinare-cut.mp4",
+   "resp": {
+    "data": {
+     "createPost": {
+      "message": "Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
+     }
+    }
+   }
+  },
+  {
+   "channel": "YouTube",
+   "dueAt": "2027-01-10T04:30:00.000Z",
+   "video": "short_mausam-aaya-cut.mp4",
+   "resp": {
+    "data": {
+     "createPost": {
+      "message": "Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
+     }
+    }
+   }
+  },
+  {
+   "channel": "YouTube",
+   "dueAt": "2027-01-11T04:30:00.000Z",
+   "video": "short_potty-song.mp4",
+   "resp": {
+    "data": {
+     "createPost": {
+      "message": "Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
+     }
+    }
+   }
+  },
+  {
+   "channel": "YouTube",
+   "dueAt": "2027-01-12T04:30:00.000Z",
+   "video": "short_myaun-bhaun-cut.mp4",
+   "resp": {
+    "data": {
+     "createPost": {
+      "message": "Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
+     }
+    }
+   }
+  },
+  {
+   "channel": "YouTube",
+   "dueAt": "2027-01-13T04:30:00.000Z",
+   "video": "short_ka-kha-ga-cut.mp4",
+   "resp": {
+    "data": {
+     "createPost": {
+      "message": "Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
+     }
+    }
+   }
+  },
+  {
+   "channel": "YouTube",
+   "dueAt": "2027-01-14T04:30:00.000Z",
+   "video": "short_peek-a-boo.mp4",
+   "resp": {
+    "data": {
+     "createPost": {
+      "message": "Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
+     }
+    }
+   }
+  },
+  {
+   "channel": "YouTube",
+   "dueAt": "2027-01-15T04:30:00.000Z",
+   "video": "short_grahon-ki-sair-cut.mp4",
+   "resp": {
+    "data": {
+     "createPost": {
+      "message": "Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
+     }
+    }
+   }
+  },
+  {
+   "channel": "YouTube",
+   "dueAt": "2027-01-16T04:30:00.000Z",
+   "video": "short_machhar.mp4",
+   "resp": {
+    "data": {
+     "createPost": {
+      "message": "Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
+     }
+    }
+   }
+  },
+  {
+   "channel": "YouTube",
+   "dueAt": "2027-01-17T07:30:00.000Z",
+   "video": "short_jungle-safari-cut.mp4",
+   "resp": {
+    "data": {
+     "createPost": {
+      "message": "Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
+     }
+    }
+   }
+  },
+  {
+   "channel": "YouTube",
+   "dueAt": "2027-01-18T07:30:00.000Z",
+   "video": "short_chhupa-hua-golu.mp4",
+   "resp": {
+    "data": {
+     "createPost": {
+      "message": "Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
+     }
+    }
+   }
+  },
+  {
+   "channel": "YouTube",
+   "dueAt": "2027-01-19T07:30:00.000Z",
+   "video": "short_mera-parivaar-cut.mp4",
+   "resp": {
+    "data": {
+     "createPost": {
+      "message": "Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
+     }
+    }
+   }
+  },
+  {
+   "channel": "YouTube",
+   "dueAt": "2027-01-20T07:30:00.000Z",
+   "video": "short_soond-mein-gaanth.mp4",
+   "resp": {
+    "data": {
+     "createPost": {
+      "message": "Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
+     }
+    }
+   }
+  },
+  {
+   "channel": "YouTube",
+   "dueAt": "2027-01-21T07:30:00.000Z",
+   "video": "short_badi-chheenk-2.mp4",
+   "resp": {
+    "data": {
+     "createPost": {
+      "message": "Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
+     }
+    }
+   }
+  },
+  {
+   "channel": "YouTube",
+   "dueAt": "2027-01-22T07:30:00.000Z",
+   "video": "short_daayan-baayan.mp4",
+   "resp": {
+    "data": {
+     "createPost": {
+      "message": "Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
+     }
+    }
+   }
+  },
+  {
+   "channel": "YouTube",
+   "dueAt": "2027-01-23T14:00:00.000Z",
+   "video": "short_chanda-so-gaya.mp4",
+   "resp": {
+    "data": {
+     "createPost": {
+      "message": "Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
+     }
+    }
+   }
+  },
+  {
+   "channel": "YouTube",
+   "dueAt": "2027-01-24T07:30:00.000Z",
+   "video": "short_hichki.mp4",
+   "resp": {
+    "data": {
+     "createPost": {
+      "message": "Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
+     }
+    }
+   }
+  },
+  {
+   "channel": "YouTube",
+   "dueAt": "2027-01-25T07:30:00.000Z",
+   "video": "short_yoga-karo-cut.mp4",
+   "resp": {
+    "data": {
+     "createPost": {
+      "message": "Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
+     }
+    }
+   }
+  },
+  {
+   "channel": "YouTube",
+   "dueAt": "2027-01-26T07:30:00.000Z",
+   "video": "short_tiranga.mp4",
+   "resp": {
+    "data": {
+     "createPost": {
+      "message": "Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
+     }
+    }
+   }
+  },
+  {
+   "channel": "YouTube",
+   "dueAt": "2027-01-27T07:30:00.000Z",
+   "video": "short_aage-kya-aayega.mp4",
+   "resp": {
+    "data": {
+     "createPost": {
+      "message": "Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
+     }
+    }
+   }
+  },
+  {
+   "channel": "YouTube",
+   "dueAt": "2027-01-28T07:30:00.000Z",
+   "video": "short_rang-phal.mp4",
+   "resp": {
+    "data": {
+     "createPost": {
+      "message": "Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
+     }
+    }
+   }
+  },
+  {
+   "channel": "YouTube",
+   "dueAt": "2027-01-29T07:30:00.000Z",
+   "video": "short_jaadui-shabd-cut.mp4",
+   "resp": {
+    "data": {
+     "createPost": {
+      "message": "Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
+     }
+    }
+   }
+  },
+  {
+   "channel": "YouTube",
+   "dueAt": "2027-01-30T07:30:00.000Z",
+   "video": "short_jodi-milao.mp4",
+   "resp": {
+    "data": {
+     "createPost": {
+      "message": "Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
+     }
+    }
+   }
+  },
+  {
+   "channel": "YouTube",
+   "dueAt": "2027-01-31T07:30:00.000Z",
+   "video": "short_kiski-awaaz-pakshi.mp4",
+   "resp": {
+    "data": {
+     "createPost": {
+      "message": "Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
+     }
+    }
+   }
   }
  ],
- "refused": [],
  "scheduled_after": {
-  "Facebook": 8,
   "Instagram": 8,
-  "YouTube": 8
+  "Facebook": 8,
+  "YouTube": 7
  },
  "still_waiting": 342,
  "next_waiting": [
