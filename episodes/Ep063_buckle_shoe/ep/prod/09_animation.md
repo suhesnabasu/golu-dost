@@ -1,0 +1,2 @@
+# 09 Animation & build — Ep063
+gen_episode.py (from the Ep59 rig: template GOLU + golu_rig_ep20, Bunny v2 + crown + b-rest, Mithu v2) + timing.json + lips.json → ep/index.html (GSAP timeline, 680 tween lines). Attr-transform tweens for every moving prop (shoes, sticks, Hen copies, streamer, gate open matrix, numerals); no negative scale under f3d (Hen drawn facing left); frame-1 states via gsap.set. hyperframes check: 0 errors (remaining warnings: the established #g-head nod-over-bob overlap, file size, loop card under 2 s by design). Snapshot sheets in prod/qa/.
