@@ -1,25 +1,13 @@
 {
- "job": "fix_ig_name_0101",
+ "job": "tidy_daily_0101",
  "action": "raw",
  "queries": [
-  {
-   "query": "query($o:OrganizationId!){ posts(first:100, input:{organizationId:$o, filter:{status:[scheduled]}, sort:[{field:dueAt,direction:asc}]}) { edges { node { id dueAt status channelId text schedulingType shareMode assets { __typename ... on VideoAsset { source status } ... on ImageAsset { source } } metadata { __typename ... on InstagramPostMetadata { type shouldShareToFeed isAiGenerated firstComment } ... on FacebookPostMetadata { type title firstComment } ... on YoutubePostMetadata { title madeForKids privacy notifySubscribers isAiGenerated embeddable license category { id } } } } } } }",
-   "variables": {
-    "o": "6b03d77b07e3daab80249d82"
-   }
-  },
-  {
-   "query": "query($o:OrganizationId!){ posts(first:100, input:{organizationId:$o, filter:{status:[scheduled]}, sort:[{field:dueAt,direction:asc}]}) { edges { node { id dueAt status channelId text schedulingType shareMode assets { __typename ... on VideoAsset { source status } ... on ImageAsset { source } } metadata { __typename ... on InstagramPostMetadata { type shouldShareToFeed isAiGenerated firstComment } ... on FacebookPostMetadata { type title firstComment } ... on YoutubePostMetadata { title madeForKids privacy notifySubscribers isAiGenerated embeddable license } } } } } }",
-   "variables": {
-    "o": "6b03d77b07e3daab80249d82"
-   }
-  },
   {
    "query": "mutation($i: EditPostInput!){ editPost(input:$i){ __typename ... on PostActionSuccess { post { id dueAt status } } ... on MutationError { message } } }",
    "variables": {
     "i": {
      "id": "6b361eda5871fb99d5c66ba1",
-     "text": "Gol Gol Rani 🌈 | गोल गोल रानी इत्ता इत्ता पानी — Hindi Rhyme for Kids in Hindi & English | Golu & Dost\nHappy New Year! Golu and friends play “How much water?” — feet, knees, waist, shoulders… head! — and Golu's trunk fountain makes a rainbow 🐘\nपैर · घुटने · कमर · कंधे · सिर — play it with your little one 🙌\nSend it to a parent of a toddler 📩\n👉 YouTube: https://www.youtube.com/@golu_dost1\n\n▶️ YouTube: https://youtube.com/@golu_dost1\n📸 Instagram: https://www.instagram.com/goluanddost\n👍 Facebook: https://www.facebook.com/profile.php?id=61596727383088\n\n#GolGolRani #KidsLearning #HindiRhymes #ToddlerLearning #KidsVideos #NurseryRhymes #बच्चोंकीकविता #HindiForKids #KidsSongs #ParentingIndia #GoluAndDost #HappyNewYear #fbreels #facebookreels #creator #smallcreator"
+     "text": "Gol Gol Rani 🌈 | गोल गोल रानी इत्ता इत्ता पानी — Hindi Rhyme for Kids in Hindi & English | Golu & Dost\nHappy New Year! Golu and friends play “How much water?” — feet, knees, waist, shoulders… head! — and Golu's trunk fountain makes a rainbow 🐘\nपैर · घुटने · कमर · कंधे · सिर — play it with your little one 🙌\nSend it to a parent of a toddler 📩\n👉 YouTube: https://www.youtube.com/@golu_dost1\n\n📸 Instagram: https://www.instagram.com/goluanddost\n👍 Facebook: https://www.facebook.com/profile.php?id=61596727383088\n\n#GolGolRani #KidsLearning #HindiRhymes #ToddlerLearning #GoluAndDost"
     }
    }
   },
@@ -28,7 +16,7 @@
    "variables": {
     "i": {
      "id": "6b361ed91ce30ac4b762bf04",
-     "text": "Gol Gol Rani — Hindi rhyme for kids in Hindi & English 🐘🌈\nNew Year's morning! Golu, Pari and Chintu play the circle game “कितना पानी? / How much water?” — up to the feet, knees, waist, shoulders… head! Then Golu's trunk fountain makes a rainbow 🌈\nYour child learns पैर · घुटने · कमर · कंधे · सिर — Feet, Knees, Waist, Shoulders, Head — and can play the game at home 🙌\nKnow a parent of a toddler? Send this to them 📩\nHappy New Year from Golu & Dost! New cartoon every day — full episodes on YouTube (link in bio 👆)\n\n▶️ YouTube: https://youtube.com/@golu_dost1\n📸 Instagram: https://www.instagram.com/goluanddost\n👍 Facebook: https://www.facebook.com/profile.php?id=61596727383088\nLink in bio 👆\n\n#GolGolRani #HindiRhymes #KidsLearning #ToddlerLearning #KidsVideos #NurseryRhymes #बच्चोंकीकविता #HindiForKids #KidsSongs #ParentingIndia #GoluAndDost #HappyNewYear #instareels #reelsinstagram #explorepage #creator #smallcreator"
+     "text": "Gol Gol Rani — Hindi rhyme for kids in Hindi & English 🐘🌈\nNew Year's morning! Golu, Pari and Chintu play the circle game “कितना पानी? / How much water?” — up to the feet, knees, waist, shoulders… head! Then Golu's trunk fountain makes a rainbow 🌈\nYour child learns पैर · घुटने · कमर · कंधे · सिर — Feet, Knees, Waist, Shoulders, Head — and can play the game at home 🙌\nKnow a parent of a toddler? Send this to them 📩\nHappy New Year from Golu & Dost! New cartoon every day — full episodes on YouTube (link in bio 👆)\n\n▶️ YouTube: https://youtube.com/@golu_dost1\n📸 Instagram: https://www.instagram.com/goluanddost\n👍 Facebook: https://www.facebook.com/profile.php?id=61596727383088\nLink in bio 👆\n\n#GolGolRani #HindiRhymes #KidsLearning #ToddlerLearning #GoluAndDost"
     }
    }
   },
@@ -37,7 +25,7 @@
    "variables": {
     "i": {
      "id": "6b3642f40ddb17bb3e65349a",
-     "text": "कौन-सा रंग? 🎨 | Guess the Colour Riddle for Kids in Hindi & English | Golu & Dost\nGolu's magic paintbrush swishes every colour away! Solve the riddles to bring them back — आसमान, सूरज, पत्ते… which colour? Bunny asks “मेरी बारी?” and answers the last one 💚\nPause and let your child answer: नीला Blue · पीला Yellow · हरा Green ✨\nSend it to a parent of a toddler 📩\n👉 YouTube: https://www.youtube.com/@golu_dost1\n\n▶️ YouTube: https://youtube.com/@golu_dost1\n📸 Instagram: https://www.instagram.com/goluanddost\n👍 Facebook: https://www.facebook.com/profile.php?id=61596727383088\n\n#LearnColours #KidsQuiz #KidsLearning #HindiRhymes #ToddlerLearning #KidsVideos #बच्चोंकीकविता #HindiForKids #KidsSongs #ParentingIndia #GoluAndDost #fbreels #facebookreels #creator #smallcreator"
+     "text": "कौन-सा रंग? 🎨 | Guess the Colour Riddle for Kids in Hindi & English | Golu & Dost\nGolu's magic paintbrush swishes every colour away! Solve the riddles to bring them back — आसमान, सूरज, पत्ते… which colour? Bunny asks “मेरी बारी?” and answers the last one 💚\nPause and let your child answer: नीला Blue · पीला Yellow · हरा Green ✨\nSend it to a parent of a toddler 📩\n👉 YouTube: https://www.youtube.com/@golu_dost1\n\n📸 Instagram: https://www.instagram.com/goluanddost\n👍 Facebook: https://www.facebook.com/profile.php?id=61596727383088\n\n#LearnColours #KidsQuiz #KidsLearning #HindiRhymes #GoluAndDost"
     }
    }
   },
@@ -46,7 +34,7 @@
    "variables": {
     "i": {
      "id": "6b3642f32d966fc1e328a009",
-     "text": "Guess the colour riddle for kids in Hindi & English 🎨 कौन-सा रंग?\nGolu's new magic paintbrush swishes all the colours away 😮 — solve 3 riddles to bring them back: the sky, the sun and the leaves! Bunny waits for her turn and gets the last one 💚\nPause and let your little one answer before Golu — नीला Blue · पीला Yellow · हरा Green ✨\nKnow a parent of a toddler? Send this to them 📩\nNew Golu cartoon every day — full episodes on YouTube (link in bio 👆)\n\n▶️ YouTube: https://youtube.com/@golu_dost1\n📸 Instagram: https://www.instagram.com/goluanddost\n👍 Facebook: https://www.facebook.com/profile.php?id=61596727383088\nLink in bio 👆\n\n#LearnColours #KidsQuiz #KidsLearning #HindiRhymes #ToddlerLearning #KidsVideos #NurseryRhymes #बच्चोंकीकविता #HindiForKids #KidsSongs #ParentingIndia #GoluAndDost #instareels #reelsinstagram #explorepage #creator #smallcreator"
+     "text": "Guess the colour riddle for kids in Hindi & English 🎨 कौन-सा रंग?\nGolu's new magic paintbrush swishes all the colours away 😮 — solve 3 riddles to bring them back: the sky, the sun and the leaves! Bunny waits for her turn and gets the last one 💚\nPause and let your little one answer before Golu — नीला Blue · पीला Yellow · हरा Green ✨\nKnow a parent of a toddler? Send this to them 📩\nNew Golu cartoon every day — full episodes on YouTube (link in bio 👆)\n\n▶️ YouTube: https://youtube.com/@golu_dost1\n📸 Instagram: https://www.instagram.com/goluanddost\n👍 Facebook: https://www.facebook.com/profile.php?id=61596727383088\nLink in bio 👆\n\n#LearnColours #KidsQuiz #KidsLearning #HindiRhymes #GoluAndDost"
     }
    }
   },
@@ -55,18 +43,12 @@
    "variables": {
     "i": {
      "id": "6b3250860ccd8b28dfb676a2",
-     "text": "नाव की कविता — Row Row Row Your Boat in Hindi and English! बच्चों की कविता with Golu the baby elephant.\nHindi rhymes for kids, nursery rhymes in Hindi, a boat song for toddlers — and slow, fast, together in Hindi & English.\n\nबनी तेज़, गोलू धीरे… नाव चलती ही नहीं! फिर सब साथ-साथ चप्पू चलाते हैं।\nBunny rows fast, Golu rows slow, and the boat won't go. Then they row together… and find a surprise at the end!\nचप्पू चलाओ, नाव चलाओ, धीरे-धीरे पानी में! हँसते-गाते, हँसते-गाते, सपनों की कहानी में!\nधीरे — Slow · तेज़ — Fast · साथ-साथ — Together\nअसली नाव में हमेशा बड़ों के साथ, लाइफ़ जैकेट पहनकर! In a real boat: always with a grown-up and a life jacket.\nगोलू की कविता #11 · Golu's Rhymes — traditional rhyme with our own Hindi words and our own music. नए वीडियो रोज़ — A new cartoon every day.\nHindi Rhymes for Kids playlist: https://www.youtube.com/playlist?list=PLU_6cS2QtwHs\nChannel: https://www.youtube.com/@golu_dost1\n\n▶️ YouTube: https://youtube.com/@golu_dost1\n📸 Instagram: https://www.instagram.com/goluanddost\n👍 Facebook: https://www.facebook.com/profile.php?id=61596727383088\n\n#HindiRhymes #KidsLearning #shorts #youtubeshorts #RowRowRowYourBoat #बच्चोंकीकविता #HindiForKids #NurseryRhymes #ToddlerLearning #KidsSongs #GoluAndDost #creator #smallcreator"
+     "text": "नाव की कविता — Row Row Row Your Boat in Hindi and English! बच्चों की कविता with Golu the baby elephant.\nHindi rhymes for kids, nursery rhymes in Hindi, a boat song for toddlers — and slow, fast, together in Hindi & English.\n\nबनी तेज़, गोलू धीरे… नाव चलती ही नहीं! फिर सब साथ-साथ चप्पू चलाते हैं।\nBunny rows fast, Golu rows slow, and the boat won't go. Then they row together… and find a surprise at the end!\nचप्पू चलाओ, नाव चलाओ, धीरे-धीरे पानी में! हँसते-गाते, हँसते-गाते, सपनों की कहानी में!\nधीरे — Slow · तेज़ — Fast · साथ-साथ — Together\nअसली नाव में हमेशा बड़ों के साथ, लाइफ़ जैकेट पहनकर! In a real boat: always with a grown-up and a life jacket.\nगोलू की कविता #11 · Golu's Rhymes — traditional rhyme with our own Hindi words and our own music. नए वीडियो रोज़ — A new cartoon every day.\nHindi Rhymes for Kids playlist: https://www.youtube.com/playlist?list=PLU_6cS2QtwHs\n\n📸 Instagram: https://www.instagram.com/goluanddost\n👍 Facebook: https://www.facebook.com/profile.php?id=61596727383088\n\n#HindiRhymes #KidsLearning #shorts #RowRowRowYourBoat #GoluAndDost"
     }
    }
   },
   {
    "query": "query($o:OrganizationId!){ posts(first:100, input:{organizationId:$o, filter:{status:[scheduled]}, sort:[{field:dueAt,direction:asc}]}) { edges { node { id dueAt status channelId text schedulingType shareMode assets { __typename ... on VideoAsset { source status } ... on ImageAsset { source } } metadata { __typename ... on InstagramPostMetadata { type shouldShareToFeed isAiGenerated firstComment } ... on FacebookPostMetadata { type title firstComment } ... on YoutubePostMetadata { title madeForKids privacy notifySubscribers isAiGenerated embeddable license } } } } } }",
-   "variables": {
-    "o": "6b03d77b07e3daab80249d82"
-   }
-  },
-  {
-   "query": "query($o:OrganizationId!){ posts(first:100, input:{organizationId:$o, filter:{status:[sent]}, sort:[{field:dueAt,direction:desc}]}) { edges { node { dueAt channelId text } } } }",
    "variables": {
     "o": "6b03d77b07e3daab80249d82"
    }

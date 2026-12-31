@@ -66,6 +66,27 @@ jobs:
               try: return r.status_code, r.json()
               except Exception: return r.status_code, r.text[:1000]
           MUT = 'mutation($i: CreatePostInput!){ createPost(input:$i){ ... on PostActionSuccess { post { id dueAt status } } ... on MutationError { message } } }'
+          # Daily captions: at most 5 hashtags (reach-bait tags dropped first, #GoluAndDost and #shorts kept) and one YouTube link.
+          BAIT = {'fbreels', 'facebookreels', 'instareels', 'reelsinstagram', 'explorepage', 'youtubeshorts', 'creator', 'smallcreator'}
+          YT_URL = re.compile(r'https?://(?:www\.|m\.)?(?:youtube\.com|youtu\.be)/\S+')
+          def tidy(text, most=5):
+              text = text.replace('____golu__dost', 'goluanddost')
+              tags = list(dict.fromkeys(re.findall(r'(?<!\S)#(?!\d+(?:\s|$))(\S+)', text)))
+              good = [t for t in tags if t.lower() not in BAIT]
+              must = [t for t in good if t.lower() in ('goluanddost', 'shorts')]
+              keep = set(must + [t for t in good if t not in must][:most - len(must)])
+              out, linked, used = [], False, set()
+              for line in text.split('\n'):
+                  if YT_URL.search(line):
+                      if linked and len(YT_URL.sub('', line).strip()) <= 40: continue
+                      if linked: line = YT_URL.sub('', line).rstrip()
+                      linked = True
+                  def tag(m):
+                      if m.group(1) not in keep or m.group(1) in used: return ''
+                      used.add(m.group(1)); return m.group(0)
+                  new = re.sub(r'(?<!\S)#(?!\d+(?:\s|$))(\S+)', tag, line)
+                  out.append(re.sub(r' {2,}', ' ', new).strip() if new != line else line)
+              return re.sub(r'\n{3,}', '\n\n', '\n'.join(out)).strip()
           def do_buffer(jid, fid):
               job = json.loads(get(f'https://drive.google.com/uc?export=download&id={fid}'))
               hosted, res = {}, []
@@ -80,7 +101,7 @@ jobs:
                           hosted[d] = f"https://raw.githubusercontent.com/{os.environ['REPO']}/media/media/{name}"
                           print('hosted', name, n, flush=True)
                       url = hosted[d]
-                  inp = {'channelId': p['channelId'], 'text': p.get('text', '').replace('____golu__dost', 'goluanddost'), 'schedulingType': 'automatic', 'needsApproval': False,
+                  inp = {'channelId': p['channelId'], 'text': tidy(p.get('text', '')), 'schedulingType': 'automatic', 'needsApproval': False,
                          'assets': [{('image' if p.get('is_image') else 'video'): {'url': url}}] if url else [], 'mode': 'customScheduled' if p.get('dueAt') else 'addToQueue'}
                   if p.get('dueAt'): inp['dueAt'] = p['dueAt']
                   inp.update(p.get('extra', {}))
