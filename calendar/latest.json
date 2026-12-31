@@ -1,23 +1,62 @@
 {
  "dry_run": false,
- "ran_at": "2026-12-31T12:41:04.245502+00:00",
+ "ran_at": "2026-12-31T14:45:12.410264+00:00",
  "deleted": [
   {
-   "id": "6b20ce2f08e878e28e7542b8",
+   "id": "6b24d764081fd37b14aa7aaa",
    "resp": {
     "data": {
      "deletePost": {
-      "__typename": "VoidMutationError",
-      "message": "Post not found"
+      "__typename": "DeletePostSuccess"
+     }
+    }
+   }
+  },
+  {
+   "id": "6b2f702c2b0a871074280e83",
+   "resp": {
+    "data": {
+     "deletePost": {
+      "__typename": "DeletePostSuccess"
+     }
+    }
+   }
+  },
+  {
+   "id": "6b2f702d73b72b98a403abc3",
+   "resp": {
+    "data": {
+     "deletePost": {
+      "__typename": "DeletePostSuccess"
+     }
+    }
+   }
+  },
+  {
+   "id": "6b2f702e2b0a871074280e87",
+   "resp": {
+    "data": {
+     "deletePost": {
+      "__typename": "DeletePostSuccess"
+     }
+    }
+   }
+  },
+  {
+   "id": "6b2f702f9150bd720a953546",
+   "resp": {
+    "data": {
+     "deletePost": {
+      "__typename": "DeletePostSuccess"
      }
     }
    }
   }
  ],
  "scheduled_before": {
-  "Instagram": 9,
-  "Facebook": 8,
-  "YouTube": 6
+  "Facebook": 7,
+  "Instagram": 8,
+  "YouTube": 1
  },
  "duplicates_skipped": [
   {
@@ -26,28 +65,22 @@
    "video": "dec24_baarah-mahine.mp4"
   }
  ],
- "missing_future": 287,
- "created": [],
- "refused": [
+ "missing_future": 261,
+ "created": [
   {
-   "channel": "YouTube",
-   "dueAt": "2027-01-07T07:30:00.000Z",
-   "video": "short_sabziyan.mp4",
-   "resp": {
-    "data": {
-     "createPost": {
-      "message": "Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
-     }
-    }
-   }
+   "channel": "Facebook",
+   "dueAt": "2027-01-02T07:30:00.000Z",
+   "video": "short_golu-ke-phal.mp4",
+   "id": "6b366a7f897ea290661ce2dd"
   }
  ],
+ "refused": [],
  "scheduled_after": {
-  "Instagram": 9,
   "Facebook": 8,
-  "YouTube": 10
+  "Instagram": 8,
+  "YouTube": 1
  },
- "still_waiting": 287,
+ "still_waiting": 260,
  "next_waiting": [
   {
    "channel": "Instagram",
@@ -70,12 +103,12 @@
    "video": "short_golu-ke-phal.mp4"
   },
   {
-   "channel": "Facebook",
-   "dueAt": "2027-01-02T07:30:00.000Z",
-   "video": "short_golu-ke-phal.mp4"
+   "channel": "Instagram",
+   "dueAt": "2027-01-02T09:30:00.000Z",
+   "video": "story_khilone-wapas.mp4"
   },
   {
-   "channel": "Instagram",
+   "channel": "Facebook",
    "dueAt": "2027-01-02T09:30:00.000Z",
    "video": "story_khilone-wapas.mp4"
   }

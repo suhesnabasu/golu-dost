@@ -1,0 +1,116 @@
+{
+ "dry_run": false,
+ "ran_at": "2026-12-31T14:45:12.410264+00:00",
+ "deleted": [
+  {
+   "id": "6b24d764081fd37b14aa7aaa",
+   "resp": {
+    "data": {
+     "deletePost": {
+      "__typename": "DeletePostSuccess"
+     }
+    }
+   }
+  },
+  {
+   "id": "6b2f702c2b0a871074280e83",
+   "resp": {
+    "data": {
+     "deletePost": {
+      "__typename": "DeletePostSuccess"
+     }
+    }
+   }
+  },
+  {
+   "id": "6b2f702d73b72b98a403abc3",
+   "resp": {
+    "data": {
+     "deletePost": {
+      "__typename": "DeletePostSuccess"
+     }
+    }
+   }
+  },
+  {
+   "id": "6b2f702e2b0a871074280e87",
+   "resp": {
+    "data": {
+     "deletePost": {
+      "__typename": "DeletePostSuccess"
+     }
+    }
+   }
+  },
+  {
+   "id": "6b2f702f9150bd720a953546",
+   "resp": {
+    "data": {
+     "deletePost": {
+      "__typename": "DeletePostSuccess"
+     }
+    }
+   }
+  }
+ ],
+ "scheduled_before": {
+  "Facebook": 7,
+  "Instagram": 8,
+  "YouTube": 1
+ },
+ "duplicates_skipped": [
+  {
+   "channel": "Facebook",
+   "dueAt": "2027-01-01T14:00:00.000Z",
+   "video": "dec24_baarah-mahine.mp4"
+  }
+ ],
+ "missing_future": 261,
+ "created": [
+  {
+   "channel": "Facebook",
+   "dueAt": "2027-01-02T07:30:00.000Z",
+   "video": "short_golu-ke-phal.mp4",
+   "id": "6b366a7f897ea290661ce2dd"
+  }
+ ],
+ "refused": [],
+ "scheduled_after": {
+  "Facebook": 8,
+  "Instagram": 8,
+  "YouTube": 1
+ },
+ "still_waiting": 260,
+ "next_waiting": [
+  {
+   "channel": "Instagram",
+   "dueAt": "2027-01-01T11:30:00.000Z",
+   "video": "golu-worksheet-2027-01-01.jpg"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2027-01-01T14:00:00.000Z",
+   "video": "dec24_baarah-mahine.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2027-01-02T04:30:00.000Z",
+   "video": "story_baadal-garje.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2027-01-02T07:30:00.000Z",
+   "video": "short_golu-ke-phal.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2027-01-02T09:30:00.000Z",
+   "video": "story_khilone-wapas.mp4"
+  },
+  {
+   "channel": "Facebook",
+   "dueAt": "2027-01-02T09:30:00.000Z",
+   "video": "story_khilone-wapas.mp4"
+  }
+ ]
+}
