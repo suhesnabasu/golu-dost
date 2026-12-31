@@ -1,14 +1,21 @@
 {
- "dry_run": true,
- "ran_at": "2026-12-31T12:38:37.395097+00:00",
+ "dry_run": false,
+ "ran_at": "2026-12-31T12:41:04.245502+00:00",
  "deleted": [
   {
    "id": "6b20ce2f08e878e28e7542b8",
-   "dry_run": true
+   "resp": {
+    "data": {
+     "deletePost": {
+      "__typename": "VoidMutationError",
+      "message": "Post not found"
+     }
+    }
+   }
   }
  ],
  "scheduled_before": {
-  "Instagram": 8,
+  "Instagram": 9,
   "Facebook": 8,
   "YouTube": 6
  },
@@ -20,27 +27,27 @@
   }
  ],
  "missing_future": 287,
- "created": [
+ "created": [],
+ "refused": [
   {
    "channel": "YouTube",
    "dueAt": "2027-01-07T07:30:00.000Z",
    "video": "short_sabziyan.mp4",
-   "dry_run": true
-  },
-  {
-   "channel": "YouTube",
-   "dueAt": "2027-01-08T04:30:00.000Z",
-   "video": "short_darwaze-mein-atka.mp4",
-   "dry_run": true
+   "resp": {
+    "data": {
+     "createPost": {
+      "message": "Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
+     }
+    }
+   }
   }
  ],
- "refused": [],
  "scheduled_after": {
-  "Instagram": 8,
+  "Instagram": 9,
   "Facebook": 8,
-  "YouTube": 8
+  "YouTube": 10
  },
- "still_waiting": 285,
+ "still_waiting": 287,
  "next_waiting": [
   {
    "channel": "Instagram",

@@ -1,0 +1,83 @@
+{
+ "dry_run": false,
+ "ran_at": "2026-12-31T12:41:04.245502+00:00",
+ "deleted": [
+  {
+   "id": "6b20ce2f08e878e28e7542b8",
+   "resp": {
+    "data": {
+     "deletePost": {
+      "__typename": "VoidMutationError",
+      "message": "Post not found"
+     }
+    }
+   }
+  }
+ ],
+ "scheduled_before": {
+  "Instagram": 9,
+  "Facebook": 8,
+  "YouTube": 6
+ },
+ "duplicates_skipped": [
+  {
+   "channel": "Facebook",
+   "dueAt": "2027-01-01T14:00:00.000Z",
+   "video": "dec24_baarah-mahine.mp4"
+  }
+ ],
+ "missing_future": 287,
+ "created": [],
+ "refused": [
+  {
+   "channel": "YouTube",
+   "dueAt": "2027-01-07T07:30:00.000Z",
+   "video": "short_sabziyan.mp4",
+   "resp": {
+    "data": {
+     "createPost": {
+      "message": "Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
+     }
+    }
+   }
+  }
+ ],
+ "scheduled_after": {
+  "Instagram": 9,
+  "Facebook": 8,
+  "YouTube": 10
+ },
+ "still_waiting": 287,
+ "next_waiting": [
+  {
+   "channel": "Instagram",
+   "dueAt": "2027-01-01T11:30:00.000Z",
+   "video": "golu-worksheet-2027-01-01.jpg"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2027-01-01T14:00:00.000Z",
+   "video": "dec24_baarah-mahine.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2027-01-02T04:30:00.000Z",
+   "video": "story_baadal-garje.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2027-01-02T07:30:00.000Z",
+   "video": "short_golu-ke-phal.mp4"
+  },
+  {
+   "channel": "Facebook",
+   "dueAt": "2027-01-02T07:30:00.000Z",
+   "video": "short_golu-ke-phal.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2027-01-02T09:30:00.000Z",
+   "video": "story_khilone-wapas.mp4"
+  }
+ ]
+}
