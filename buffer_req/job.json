@@ -1,87 +1,59 @@
 {
- "job": "move_countdown_0101",
+ "job": "read_types_0101",
  "action": "raw",
  "queries": [
   {
-   "query": "mutation($i: EditPostInput!){ editPost(input:$i){ __typename ... on PostActionSuccess { post { id dueAt status } } ... on MutationError { message } } }",
+   "query": "query($n:String!){ __type(name:$n){ name kind possibleTypes{name} fields{ name type{ name kind ofType{ name kind ofType{ name kind ofType{name kind} } } } } } }",
    "variables": {
-    "i": {
-     "id": "6b2e1f9e2b0a871074b98451",
-     "text": "पॉप! तीन, दो, एक... नया साल मुबारक! 🎆\nPop! Three, two, one... Happy New Year!\nउल्टी गिनती 3-2-1 — A 3-2-1 countdown in Hindi & English.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#HappyNewYear #NayaSaalMubarak #HindiForKids #KidsLearning #GoluAndDost",
-     "schedulingType": "automatic",
-     "mode": "customScheduled",
-     "dueAt": "2027-01-01T03:30:00.000Z",
-     "assets": [
-      {
-       "video": {
-        "url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/holiday_golu-ka-naya-saal.mp4"
-       }
-      }
-     ],
-     "metadata": {
-      "instagram": {
-       "type": "reel",
-       "shouldShareToFeed": true,
-       "isAiGenerated": true
-      }
-     }
-    }
+    "n": "Post"
    }
   },
   {
-   "query": "mutation($i: EditPostInput!){ editPost(input:$i){ __typename ... on PostActionSuccess { post { id dueAt status } } ... on MutationError { message } } }",
+   "query": "query($n:String!){ __type(name:$n){ name kind possibleTypes{name} fields{ name type{ name kind ofType{ name kind ofType{ name kind ofType{name kind} } } } } } }",
    "variables": {
-    "i": {
-     "id": "6b2b77a1c6a47845f39fcd23",
-     "text": "पॉप! तीन, दो, एक... नया साल मुबारक! 🎆\nPop! Three, two, one... Happy New Year!\nउल्टी गिनती 3-2-1 — A 3-2-1 countdown in Hindi & English.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n🖍️ आज की क्विज़ शीट · Today's quiz sheet: https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/quiz/golu-quiz-2027-01-01.pdf\n👉 YouTube: https://www.youtube.com/@golu_dost1\n\n#HappyNewYear #NayaSaalMubarak #HindiForKids #KidsLearning #GoluAndDost",
-     "schedulingType": "automatic",
-     "mode": "customScheduled",
-     "dueAt": "2027-01-01T03:30:00.000Z",
-     "assets": [
-      {
-       "video": {
-        "url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/holiday_golu-ka-naya-saal.mp4"
-       }
-      }
-     ],
-     "metadata": {
-      "facebook": {
-       "type": "reel"
-      }
-     }
-    }
+    "n": "VideoAsset"
    }
   },
   {
-   "query": "mutation($i: EditPostInput!){ editPost(input:$i){ __typename ... on PostActionSuccess { post { id dueAt status } } ... on MutationError { message } } }",
+   "query": "query($n:String!){ __type(name:$n){ name kind possibleTypes{name} fields{ name type{ name kind ofType{ name kind ofType{ name kind ofType{name kind} } } } } } }",
    "variables": {
-    "i": {
-     "id": "6b2e1f9e6a8dfd2bf7ae5e83",
-     "text": "",
-     "schedulingType": "automatic",
-     "mode": "customScheduled",
-     "dueAt": "2027-01-01T03:35:00.000Z",
-     "assets": [
-      {
-       "video": {
-        "url": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/holiday_golu-ka-naya-saal.mp4"
-       }
-      }
-     ],
-     "metadata": {
-      "instagram": {
-       "type": "story",
-       "shouldShareToFeed": false,
-       "isAiGenerated": true
-      }
-     }
-    }
+    "n": "PostMetadata"
    }
   },
   {
-   "query": "query($o:OrganizationId!){ posts(first:100, input:{organizationId:$o, filter:{status:[scheduled]}, sort:[{field:dueAt,direction:asc}]}) { edges { node { id dueAt status channelId text assets { __typename } } } } }",
+   "query": "query($n:String!){ __type(name:$n){ name kind possibleTypes{name} fields{ name type{ name kind ofType{ name kind ofType{ name kind ofType{name kind} } } } } } }",
    "variables": {
-    "o": "6b03d77b07e3daab80249d82"
+    "n": "YoutubePostMetadata"
+   }
+  },
+  {
+   "query": "query($n:String!){ __type(name:$n){ name kind possibleTypes{name} fields{ name type{ name kind ofType{ name kind ofType{ name kind ofType{name kind} } } } } } }",
+   "variables": {
+    "n": "InstagramPostMetadata"
+   }
+  },
+  {
+   "query": "query($n:String!){ __type(name:$n){ name kind possibleTypes{name} fields{ name type{ name kind ofType{ name kind ofType{ name kind ofType{name kind} } } } } } }",
+   "variables": {
+    "n": "FacebookPostMetadata"
+   }
+  },
+  {
+   "query": "query($n:String!){ __type(name:$n){ name inputFields{ name type{ name kind ofType{ name kind ofType{ name kind } } } } } }",
+   "variables": {
+    "n": "PostInputMetaData"
+   }
+  },
+  {
+   "query": "query($n:String!){ __type(name:$n){ name inputFields{ name type{ name kind ofType{ name kind ofType{ name kind } } } } } }",
+   "variables": {
+    "n": "YoutubePostMetadataInput"
+   }
+  },
+  {
+   "query": "query($n:String!){ __type(name:$n){ name inputFields{ name type{ name kind ofType{ name kind ofType{ name kind } } } } } }",
+   "variables": {
+    "n": "VideoAssetInput"
    }
   }
  ]
