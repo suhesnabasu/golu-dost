@@ -1,0 +1,15 @@
+# Ep66 — Brief (Stage 2)
+- **Title:** उत्साहित होना ठीक है 🎉 | Feeling Excited Story for Kids in Hindi | Golu & Dost #shorts
+- **Series:** गोलू की कहानियाँ #17 / Golu's Stories #17 (badge)
+- **Type:** भावनाएँ / feelings story (EXCITEMENT — new feeling for the channel) — evening slot, New Year's Eve (Thu 31 Dec 2026, 18:00 IST). Morning Ep65 = learning (countdown) on the rooftop → different type, set and mood.
+- **Setting:** Golu's BEDROOM at night (Ep44/52 set: indigo wall, round window with smiling moon + stars, bedside lamp LEFT, headboard, coral quilt, Bunny's pillow). New-Year dressing: battery fairy lights ON (no flames), NEW paper "2027" BUNTING (5 pennants) across the headboard. Bunny SLEEPS OVER again (Ep52 callback).
+- **Cast:** Golu (sits in bed, no winter clothes indoors, orange scarf + yellow knot + scarf tail), Bunny (on her pillow LEFT, too excited to sleep), Mithu (window sill RIGHT); kids' chorus off-screen.
+- **Learning goal:** name the feeling — उत्साहित / Excited ("उत्साहित होना ठीक है / It's okay to feel excited") and one calm-down tool — गहरी साँस / Deep breath ("फूल सूँघो… फूँ…"). Gentle truth: नया साल सुबह आएगा — जब हम उठेंगे / New Year comes in the morning, when we wake up.
+- **Emotional beat:** Bunny bounces and can't sleep (fun, not naughty) → Golu names the feeling kindly (never "शांत हो जाओ!" / "calm down!") → breathe together (viewer joins) → Bunny feels better and calm → sleep.
+- **Running gags:** Mithu's hat #59 = a paper "2027" bunting PENNANT shaken loose by Bunny's bounce ("Flag hat! Flag hat!"); Mithu repeats twice ("Excited! Excited!") only after Golu names it in Hindi.
+- **Bunny's patience arc:** two foot taps → "मेरी बारी? मैं बत्ती बुझाऊँ?" → waits for two nods → "हाँ, बनी! धीरे से!" → she taps the lamp: big lamp off, the fairy lights soften to a glow.
+- **Callbacks:** Ep52 sleepover + Bunny's sleep rig + Z z; Ep61/65 "नया साल" thread (New Year is tomorrow); Ep8/Ep60 breathing tool ("रुको, साँस लो").
+- **Length target:** 40–48 s (story).
+- **Hook (frame 1):** Bunny mid-BOUNCE above her pillow, arms up, ears flying, eyes wide; Golu awake looking at her; card "नया साल कब आएगा? / When is New Year?" on screen at 0 s.
+- **Loop:** everyone asleep, lights low… then Bunny's eyes POP open and she springs up again (boing) into exactly the frame-1 bounce pose with the lamp back on — the replay starts with her question again (comic tag).
+- **Safety:** electric lights only, no fireworks/candles; nobody stays up till midnight; nobody jumps off the bed (Bunny bounces ON her pillow).

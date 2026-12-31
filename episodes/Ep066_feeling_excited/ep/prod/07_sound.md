@@ -1,0 +1,5 @@
+# Ep66 — Music & sound plan (Stage 7)
+- Song: music_gm.make_song, NEW seed 619, prog 1, 120 bpm (beat 0.5 s), soft night bed (≈50 % gain under the hook and the bounce, 30 % during the breathing g5–g7/b3, back to 55 % for sleep). Golu-theme chimes at the hat, "It's okay", lamp-off and good-night. Generated 1.5 s longer than the video (loop).
+- Character colours: Bunny's hops = pizzicato-feel boing (synth BOING, Ep50 recipe 330→150 Hz glide, 0.12 vol); Mithu = whistle-like pop; Golu = xylophone chimes.
+- Voices always on top; music ducks 70 % under any voice envelope; SFX 0.12–0.35; mix loudnorm −14 LUFS / −1 dBTP; the render's AAC is replaced by assets/song.mp3 before branding (Ep24/40 rule).
+- Cue sheet: written by timing.py from the real Fish durations (cue_sheet_timing.json) and audio.py (sfx_cues.json): boing on each hop; whoosh-short + pop + sparkle for the pennant hat; pop on each card; sparkle on g3; synth breath IN (rising filtered noise 2 s) under g5 and breath OUT (falling noise 2.4 s) under g6; tap ×2 (foot taps); click-soft on the lamp switch (and again in the loop); chime on good night; boing + click in the loop tag.

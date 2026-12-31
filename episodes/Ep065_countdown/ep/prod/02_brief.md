@@ -1,0 +1,13 @@
+# Ep65 — Brief (Stage 2)
+- **Title:** उल्टी गिनती 10 से 1 🎈 | New Year Countdown for Kids — गोलू सीखो #5 / Learn with Golu #5
+- **Type:** सीखो (learning) + त्योहार (New Year's Eve special). Different from Ep64 (silent slapstick) and from Ep51/Ep63 (counting UP 1–10): this counts DOWN 10→1.
+- **Picked from research (prod/01_research.md) because:** "new year countdown for kids" peaks on 31 Dec (our post day 11:00 IST), "ulti ginti 10 se 1" has almost no kids' videos, counting backwards stays evergreen.
+- **Setting:** the Ep59 ROOFTOP छत re-lit at WINTER DUSK on New Year's Eve (peach horizon → periwinkle sky #4B4FA8 at most, never black, early stars, rising moon), Ep59 parapet + water tank + drying line; NEW: 10 battery FAIRY BULBS clipped along the drying line (one lights per count), 3 balloons (Ep50 red balloon + yellow + sky-blue) hidden behind the parapet for the payoff. Ground level only, nobody near the parapet top.
+- **Cast:** Golu (Ep20 green sweater + pink cap + Ep63 red shoes), Bunny (on her पीढ़ा right), Mithu (on his pole left). Kids' chorus off-screen.
+- **Learning goal:** उल्टी गिनती / Countdown; numbers दस→एक / Ten→One (Hindi then English pair per number, Bunny says the last three); नया साल मुबारक / Happy New Year.
+- **Emotional beat:** Bunny's excitement — she shouts "एक! नया साल!" too early (hook) → learns to wait → asks "मेरी बारी?" and gets to say the LAST three numbers (patience arc payoff: waiting gives her the best part).
+- **Running gags:** Mithu repeats twice; Mithu's HAT #58 = Bunny's paper PINWHEEL चकरी blown onto his head by her zoom ("Spin hat! Spin hat!"); Golu's trumpet "पूँ-पूँ!" instead of fireworks.
+- **Callbacks:** Ep61 "शुक्रवार को — नया साल!" (tonight is the night), Ep50 red balloon, Bunny patience arc, Ep59 rooftop.
+- **Length:** ~34 s.
+- **Loop:** last 0.5 s: lights go off in a sparkle sweep, balloons sink, pinwheel floats back to Bunny, Bunny zips off right → frame 1 = Bunny zooming back in shouting "एक!".
+- **Safety:** no fireworks, crackers, bangs, candles or flames; confetti is paper; balloons never pop and have no strings near mouths.
