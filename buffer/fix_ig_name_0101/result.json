@@ -1,0 +1,1671 @@
+{
+ "job": "fix_ig_name_0101",
+ "key_present": true,
+ "raw": [
+  [
+   200,
+   {
+    "errors": [
+     {
+      "message": "Cannot query field \"id\" on type \"YoutubeCategory\".",
+      "locations": [
+       {
+        "line": 1,
+        "column": 575
+       }
+      ],
+      "extensions": {
+       "code": "GRAPHQL_VALIDATION_FAILED"
+      }
+     }
+    ]
+   }
+  ],
+  [
+   200,
+   {
+    "data": {
+     "posts": {
+      "edges": [
+       {
+        "node": {
+         "id": "6b2e1f9e2b0a871074b98451",
+         "dueAt": "2027-01-01T03:30:00.000Z",
+         "status": "scheduled",
+         "channelId": "6b03d7e48541f09ecb7188b5",
+         "text": "पॉप! तीन, दो, एक... नया साल मुबारक! 🎆\nPop! Three, two, one... Happy New Year!\nउल्टी गिनती 3-2-1 — A 3-2-1 countdown in Hindi & English.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#HappyNewYear #NayaSaalMubarak #HindiForKids #KidsLearning #GoluAndDost",
+         "schedulingType": "automatic",
+         "shareMode": "customScheduled",
+         "assets": [
+          {
+           "__typename": "VideoAsset",
+           "source": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/holiday_golu-ka-naya-saal.mp4",
+           "status": "ready"
+          }
+         ],
+         "metadata": {
+          "__typename": "InstagramPostMetadata",
+          "type": "reel",
+          "shouldShareToFeed": true,
+          "isAiGenerated": true,
+          "firstComment": null
+         }
+        }
+       },
+       {
+        "node": {
+         "id": "6b2b77a1c6a47845f39fcd23",
+         "dueAt": "2027-01-01T03:30:00.000Z",
+         "status": "scheduled",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": "पॉप! तीन, दो, एक... नया साल मुबारक! 🎆\nPop! Three, two, one... Happy New Year!\nउल्टी गिनती 3-2-1 — A 3-2-1 countdown in Hindi & English.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n🖍️ आज की क्विज़ शीट · Today's quiz sheet: https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/quiz/golu-quiz-2027-01-01.pdf\n👉 YouTube: https://www.youtube.com/@golu_dost1\n\n#HappyNewYear #NayaSaalMubarak #HindiForKids #KidsLearning #GoluAndDost",
+         "schedulingType": "automatic",
+         "shareMode": "customScheduled",
+         "assets": [
+          {
+           "__typename": "VideoAsset",
+           "source": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/holiday_golu-ka-naya-saal.mp4",
+           "status": "ready"
+          }
+         ],
+         "metadata": {
+          "__typename": "FacebookPostMetadata",
+          "type": "reel",
+          "title": null,
+          "firstComment": null
+         }
+        }
+       },
+       {
+        "node": {
+         "id": "6b2e1f9e6a8dfd2bf7ae5e83",
+         "dueAt": "2027-01-01T03:35:00.000Z",
+         "status": "scheduled",
+         "channelId": "6b03d7e48541f09ecb7188b5",
+         "text": "",
+         "schedulingType": "automatic",
+         "shareMode": "customScheduled",
+         "assets": [
+          {
+           "__typename": "VideoAsset",
+           "source": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/holiday_golu-ka-naya-saal.mp4",
+           "status": "ready"
+          }
+         ],
+         "metadata": {
+          "__typename": "InstagramPostMetadata",
+          "type": "story",
+          "shouldShareToFeed": false,
+          "isAiGenerated": true,
+          "firstComment": null
+         }
+        }
+       },
+       {
+        "node": {
+         "id": "6b361eda5871fb99d5c66ba1",
+         "dueAt": "2027-01-01T05:30:00.000Z",
+         "status": "scheduled",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": "Gol Gol Rani 🌈 | गोल गोल रानी इत्ता इत्ता पानी — Hindi Rhyme for Kids in Hindi & English | Golu & Dost\nHappy New Year! Golu and friends play “How much water?” — feet, knees, waist, shoulders… head! — and Golu's trunk fountain makes a rainbow 🐘\nपैर · घुटने · कमर · कंधे · सिर — play it with your little one 🙌\nSend it to a parent of a toddler 📩\n👉 YouTube: https://www.youtube.com/@golu_dost1\n\n▶️ YouTube: https://youtube.com/@golu_dost1\n📸 Instagram: https://www.instagram.com/____golu__dost\n👍 Facebook: https://www.facebook.com/profile.php?id=61596727383088\n\n#GolGolRani #KidsLearning #HindiRhymes #ToddlerLearning #KidsVideos #NurseryRhymes #बच्चोंकीकविता #HindiForKids #KidsSongs #ParentingIndia #GoluAndDost #HappyNewYear #fbreels #facebookreels #creator #smallcreator",
+         "schedulingType": "automatic",
+         "shareMode": "customScheduled",
+         "assets": [
+          {
+           "__typename": "VideoAsset",
+           "source": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/ep067_1231m_1873NNHd.mp4",
+           "status": "ready"
+          }
+         ],
+         "metadata": {
+          "__typename": "FacebookPostMetadata",
+          "type": "reel",
+          "title": null,
+          "firstComment": null
+         }
+        }
+       },
+       {
+        "node": {
+         "id": "6b361ed91ce30ac4b762bf04",
+         "dueAt": "2027-01-01T05:30:00.000Z",
+         "status": "scheduled",
+         "channelId": "6b03d7e48541f09ecb7188b5",
+         "text": "Gol Gol Rani — Hindi rhyme for kids in Hindi & English 🐘🌈\nNew Year's morning! Golu, Pari and Chintu play the circle game “कितना पानी? / How much water?” — up to the feet, knees, waist, shoulders… head! Then Golu's trunk fountain makes a rainbow 🌈\nYour child learns पैर · घुटने · कमर · कंधे · सिर — Feet, Knees, Waist, Shoulders, Head — and can play the game at home 🙌\nKnow a parent of a toddler? Send this to them 📩\nHappy New Year from Golu & Dost! New cartoon every day — full episodes on YouTube (link in bio 👆)\n\n▶️ YouTube: https://youtube.com/@golu_dost1\n📸 Instagram: https://www.instagram.com/____golu__dost\n👍 Facebook: https://www.facebook.com/profile.php?id=61596727383088\nLink in bio 👆\n\n#GolGolRani #HindiRhymes #KidsLearning #ToddlerLearning #KidsVideos #NurseryRhymes #बच्चोंकीकविता #HindiForKids #KidsSongs #ParentingIndia #GoluAndDost #HappyNewYear #instareels #reelsinstagram #explorepage #creator #smallcreator",
+         "schedulingType": "automatic",
+         "shareMode": "customScheduled",
+         "assets": [
+          {
+           "__typename": "VideoAsset",
+           "source": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/ep067_1231m_1873NNHd.mp4",
+           "status": "ready"
+          }
+         ],
+         "metadata": {
+          "__typename": "InstagramPostMetadata",
+          "type": "reel",
+          "shouldShareToFeed": true,
+          "isAiGenerated": true,
+          "firstComment": null
+         }
+        }
+       },
+       {
+        "node": {
+         "id": "6b361eda1ce30ac4b762bf06",
+         "dueAt": "2027-01-01T05:35:00.000Z",
+         "status": "scheduled",
+         "channelId": "6b03d7e48541f09ecb7188b5",
+         "text": "",
+         "schedulingType": "automatic",
+         "shareMode": "customScheduled",
+         "assets": [
+          {
+           "__typename": "VideoAsset",
+           "source": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/ep067_1231m_1873NNHd.mp4",
+           "status": "ready"
+          }
+         ],
+         "metadata": {
+          "__typename": "InstagramPostMetadata",
+          "type": "story",
+          "shouldShareToFeed": false,
+          "isAiGenerated": true,
+          "firstComment": null
+         }
+        }
+       },
+       {
+        "node": {
+         "id": "6b35fcdd5871fb99d5b7db46",
+         "dueAt": "2027-01-01T07:30:00.000Z",
+         "status": "scheduled",
+         "channelId": "6b03d7e48541f09ecb7188b5",
+         "text": "🪺 अरे! बया का घोंसला गोलू के सिर पर गिर गया!\nOh! The weaver bird's nest fell on Golu's head!\nऊपर, नीचे, ऊपर, नीचे — Over and under, how weaving holds together.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n👪 Watch birds from far, and never touch a nest.\n\n#WeaverBird #NatureForKids #HindiForKids #KidsLearning #GoluAndDost",
+         "schedulingType": "automatic",
+         "shareMode": "customScheduled",
+         "assets": [
+          {
+           "__typename": "VideoAsset",
+           "source": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_baya-ka-ghonsla.mp4",
+           "status": "ready"
+          }
+         ],
+         "metadata": {
+          "__typename": "InstagramPostMetadata",
+          "type": "reel",
+          "shouldShareToFeed": true,
+          "isAiGenerated": true,
+          "firstComment": null
+         }
+        }
+       },
+       {
+        "node": {
+         "id": "6b34e40a897ea2906672045c",
+         "dueAt": "2027-01-01T07:30:00.000Z",
+         "status": "scheduled",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": "🪺 अरे! बया का घोंसला गोलू के सिर पर गिर गया!\nOh! The weaver bird's nest fell on Golu's head!\nऊपर, नीचे, ऊपर, नीचे — Over and under, how weaving holds together.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n👪 Watch birds from far, and never touch a nest.\n\n#WeaverBird #NatureForKids #HindiForKids #KidsLearning #GoluAndDost",
+         "schedulingType": "automatic",
+         "shareMode": "customScheduled",
+         "assets": [
+          {
+           "__typename": "VideoAsset",
+           "source": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_baya-ka-ghonsla.mp4",
+           "status": "ready"
+          }
+         ],
+         "metadata": {
+          "__typename": "FacebookPostMetadata",
+          "type": "post",
+          "title": null,
+          "firstComment": null
+         }
+        }
+       },
+       {
+        "node": {
+         "id": "6b35fce01ce30ac4b7544eee",
+         "dueAt": "2027-01-01T09:30:00.000Z",
+         "status": "scheduled",
+         "channelId": "6b03d7e48541f09ecb7188b5",
+         "text": "🌅 नया साल आया! सबको नमस्ते!\nThe New Year is here! Hello, everyone!\nनया साल मुबारक — A New Year morning song.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#HappyNewYear #HindiRhymes #HindiForKids #KidsLearning #GoluAndDost",
+         "schedulingType": "automatic",
+         "shareMode": "customScheduled",
+         "assets": [
+          {
+           "__typename": "VideoAsset",
+           "source": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/dec24_naya-saal-aaya.mp4",
+           "status": "ready"
+          }
+         ],
+         "metadata": {
+          "__typename": "InstagramPostMetadata",
+          "type": "reel",
+          "shouldShareToFeed": true,
+          "isAiGenerated": true,
+          "firstComment": null
+         }
+        }
+       },
+       {
+        "node": {
+         "id": "6b3530d32d966fc1e3b3a6cf",
+         "dueAt": "2027-01-01T09:30:00.000Z",
+         "status": "scheduled",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": "🌅 नया साल आया! सबको नमस्ते!\nThe New Year is here! Hello, everyone!\nनया साल मुबारक — A New Year morning song.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#HappyNewYear #HindiRhymes #HindiForKids #KidsLearning #GoluAndDost",
+         "schedulingType": "automatic",
+         "shareMode": "customScheduled",
+         "assets": [
+          {
+           "__typename": "VideoAsset",
+           "source": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/dec24_naya-saal-aaya.mp4",
+           "status": "ready"
+          }
+         ],
+         "metadata": {
+          "__typename": "FacebookPostMetadata",
+          "type": "post",
+          "title": null,
+          "firstComment": null
+         }
+        }
+       },
+       {
+        "node": {
+         "id": "6b35fce0066df54c82ecc443",
+         "dueAt": "2027-01-01T11:30:00.000Z",
+         "status": "scheduled",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": "🖍️ बिंदु मिलाओ: बारह महीने\nJoin the Dots: Twelve Months · Free worksheet\n\nमहीनों के नाम बोलते हुए 1 से 12 तक जोड़ो, फिर वापस 1 पर।\nSay the months. Join 1 to 12, then go back to 1.\n\nसेव कीजिए, प्रिंट कीजिए और बच्चे के साथ कीजिए ✏️ Save, print and do it together!\n🖨️ A4 PDF: https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/worksheets/golu-worksheet-2027-01-01.pdf\n\n#KidsWorksheet #FreePrintable #HindiForKids #PreschoolActivities #KidsLearning #GoluAndDost",
+         "schedulingType": "automatic",
+         "shareMode": "customScheduled",
+         "assets": [
+          {
+           "__typename": "ImageAsset",
+           "source": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/worksheets/golu-worksheet-2027-01-01.jpg"
+          }
+         ],
+         "metadata": {
+          "__typename": "FacebookPostMetadata",
+          "type": "post",
+          "title": null,
+          "firstComment": null
+         }
+        }
+       },
+       {
+        "node": {
+         "id": "6b3642f40ddb17bb3e65349a",
+         "dueAt": "2027-01-01T12:30:00.000Z",
+         "status": "scheduled",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": "कौन-सा रंग? 🎨 | Guess the Colour Riddle for Kids in Hindi & English | Golu & Dost\nGolu's magic paintbrush swishes every colour away! Solve the riddles to bring them back — आसमान, सूरज, पत्ते… which colour? Bunny asks “मेरी बारी?” and answers the last one 💚\nPause and let your child answer: नीला Blue · पीला Yellow · हरा Green ✨\nSend it to a parent of a toddler 📩\n👉 YouTube: https://www.youtube.com/@golu_dost1\n\n▶️ YouTube: https://youtube.com/@golu_dost1\n📸 Instagram: https://www.instagram.com/____golu__dost\n👍 Facebook: https://www.facebook.com/profile.php?id=61596727383088\n\n#LearnColours #KidsQuiz #KidsLearning #HindiRhymes #ToddlerLearning #KidsVideos #बच्चोंकीकविता #HindiForKids #KidsSongs #ParentingIndia #GoluAndDost #fbreels #facebookreels #creator #smallcreator",
+         "schedulingType": "automatic",
+         "shareMode": "customScheduled",
+         "assets": [
+          {
+           "__typename": "VideoAsset",
+           "source": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/ep068_1231e_1vYc3K0j.mp4",
+           "status": "ready"
+          }
+         ],
+         "metadata": {
+          "__typename": "FacebookPostMetadata",
+          "type": "reel",
+          "title": null,
+          "firstComment": null
+         }
+        }
+       },
+       {
+        "node": {
+         "id": "6b3642f32d966fc1e328a009",
+         "dueAt": "2027-01-01T12:30:00.000Z",
+         "status": "scheduled",
+         "channelId": "6b03d7e48541f09ecb7188b5",
+         "text": "Guess the colour riddle for kids in Hindi & English 🎨 कौन-सा रंग?\nGolu's new magic paintbrush swishes all the colours away 😮 — solve 3 riddles to bring them back: the sky, the sun and the leaves! Bunny waits for her turn and gets the last one 💚\nPause and let your little one answer before Golu — नीला Blue · पीला Yellow · हरा Green ✨\nKnow a parent of a toddler? Send this to them 📩\nNew Golu cartoon every day — full episodes on YouTube (link in bio 👆)\n\n▶️ YouTube: https://youtube.com/@golu_dost1\n📸 Instagram: https://www.instagram.com/____golu__dost\n👍 Facebook: https://www.facebook.com/profile.php?id=61596727383088\nLink in bio 👆\n\n#LearnColours #KidsQuiz #KidsLearning #HindiRhymes #ToddlerLearning #KidsVideos #NurseryRhymes #बच्चोंकीकविता #HindiForKids #KidsSongs #ParentingIndia #GoluAndDost #instareels #reelsinstagram #explorepage #creator #smallcreator",
+         "schedulingType": "automatic",
+         "shareMode": "customScheduled",
+         "assets": [
+          {
+           "__typename": "VideoAsset",
+           "source": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/ep068_1231e_1vYc3K0j.mp4",
+           "status": "ready"
+          }
+         ],
+         "metadata": {
+          "__typename": "InstagramPostMetadata",
+          "type": "reel",
+          "shouldShareToFeed": true,
+          "isAiGenerated": true,
+          "firstComment": null
+         }
+        }
+       },
+       {
+        "node": {
+         "id": "6b364d082d966fc1e32ddd8f",
+         "dueAt": "2027-01-01T12:35:00.000Z",
+         "status": "scheduled",
+         "channelId": "6b03d7e48541f09ecb7188b5",
+         "text": "",
+         "schedulingType": "automatic",
+         "shareMode": "customScheduled",
+         "assets": [
+          {
+           "__typename": "VideoAsset",
+           "source": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/ep068_1231e_r1_1vYc3K0j.mp4",
+           "status": "ready"
+          }
+         ],
+         "metadata": {
+          "__typename": "InstagramPostMetadata",
+          "type": "story",
+          "shouldShareToFeed": false,
+          "isAiGenerated": true,
+          "firstComment": null
+         }
+        }
+       },
+       {
+        "node": {
+         "id": "6b360cb65871fb99d5be4113",
+         "dueAt": "2027-01-02T04:30:00.000Z",
+         "status": "scheduled",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": "⛈️ चमक! एक... दो... तीन... गड़गड़! बादल कितनी दूर है?\nFlash! One... two... three... boom! How far away is the cloud?\nचमक पहले, आवाज़ बाद में — Light first, sound later; counting 1 to 8.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n⚠️ When you hear thunder, go inside a solid house, never under a tree, and wait 30 minutes after the last thunder.\n\n#Thunder #ScienceForKids #HindiForKids #KidsLearning #GoluAndDost",
+         "schedulingType": "automatic",
+         "shareMode": "customScheduled",
+         "assets": [
+          {
+           "__typename": "VideoAsset",
+           "source": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_baadal-garje.mp4",
+           "status": "ready"
+          }
+         ],
+         "metadata": {
+          "__typename": "FacebookPostMetadata",
+          "type": "post",
+          "title": null,
+          "firstComment": null
+         }
+        }
+       },
+       {
+        "node": {
+         "id": "6b366a7f897ea290661ce2dd",
+         "dueAt": "2027-01-02T07:30:00.000Z",
+         "status": "scheduled",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": "🥭 फलों वाली गाड़ी आई! कौन-सा फल लोगे?\nThe fruit cart is here! Which fruit do you want?\nफलों के नाम — Fruit names.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#FruitsSong #HindiRhymes #HindiForKids #KidsLearning #GoluAndDost",
+         "schedulingType": "automatic",
+         "shareMode": "customScheduled",
+         "assets": [
+          {
+           "__typename": "VideoAsset",
+           "source": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/short_golu-ke-phal.mp4",
+           "status": "ready"
+          }
+         ],
+         "metadata": {
+          "__typename": "FacebookPostMetadata",
+          "type": "reel",
+          "title": null,
+          "firstComment": null
+         }
+        }
+       },
+       {
+        "node": {
+         "id": "6b3250860ccd8b28dfb676a2",
+         "dueAt": "2027-01-06T12:30:00.000Z",
+         "status": "scheduled",
+         "channelId": "6b03d8468541f09ecb7195b7",
+         "text": "नाव की कविता — Row Row Row Your Boat in Hindi and English! बच्चों की कविता with Golu the baby elephant.\nHindi rhymes for kids, nursery rhymes in Hindi, a boat song for toddlers — and slow, fast, together in Hindi & English.\n\nबनी तेज़, गोलू धीरे… नाव चलती ही नहीं! फिर सब साथ-साथ चप्पू चलाते हैं।\nBunny rows fast, Golu rows slow, and the boat won't go. Then they row together… and find a surprise at the end!\nचप्पू चलाओ, नाव चलाओ, धीरे-धीरे पानी में! हँसते-गाते, हँसते-गाते, सपनों की कहानी में!\nधीरे — Slow · तेज़ — Fast · साथ-साथ — Together\nअसली नाव में हमेशा बड़ों के साथ, लाइफ़ जैकेट पहनकर! In a real boat: always with a grown-up and a life jacket.\nगोलू की कविता #11 · Golu's Rhymes — traditional rhyme with our own Hindi words and our own music. नए वीडियो रोज़ — A new cartoon every day.\nHindi Rhymes for Kids playlist: https://www.youtube.com/playlist?list=PLU_6cS2QtwHs\nChannel: https://www.youtube.com/@golu_dost1\n\n▶️ YouTube: https://youtube.com/@golu_dost1\n📸 Instagram: https://www.instagram.com/____golu__dost\n👍 Facebook: https://www.facebook.com/profile.php?id=61596727383088\n\n#HindiRhymes #KidsLearning #shorts #youtubeshorts #RowRowRowYourBoat #बच्चोंकीकविता #HindiForKids #NurseryRhymes #ToddlerLearning #KidsSongs #GoluAndDost #creator #smallcreator",
+         "schedulingType": "automatic",
+         "shareMode": "customScheduled",
+         "assets": [
+          {
+           "__typename": "VideoAsset",
+           "source": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/ep062_1228e_1Hgmtw5k.mp4",
+           "status": "ready"
+          }
+         ],
+         "metadata": {
+          "__typename": "YoutubePostMetadata",
+          "title": "नाव चलाओ 🚣 Row Row Row Your Boat | Hindi Rhymes for Kids | Golu & Dost #shorts",
+          "madeForKids": true,
+          "privacy": "public",
+          "notifySubscribers": true,
+          "isAiGenerated": false,
+          "embeddable": true,
+          "license": "youtube"
+         }
+        }
+       }
+      ]
+     }
+    }
+   }
+  ],
+  [
+   200,
+   {
+    "data": {
+     "editPost": {
+      "__typename": "PostActionSuccess",
+      "post": {
+       "id": "6b361eda5871fb99d5c66ba1",
+       "dueAt": "2027-01-01T05:30:00.000Z",
+       "status": "scheduled"
+      }
+     }
+    }
+   }
+  ],
+  [
+   200,
+   {
+    "data": {
+     "editPost": {
+      "__typename": "PostActionSuccess",
+      "post": {
+       "id": "6b361ed91ce30ac4b762bf04",
+       "dueAt": "2027-01-01T05:30:00.000Z",
+       "status": "scheduled"
+      }
+     }
+    }
+   }
+  ],
+  [
+   200,
+   {
+    "data": {
+     "editPost": {
+      "__typename": "PostActionSuccess",
+      "post": {
+       "id": "6b3642f40ddb17bb3e65349a",
+       "dueAt": "2027-01-01T12:30:00.000Z",
+       "status": "scheduled"
+      }
+     }
+    }
+   }
+  ],
+  [
+   200,
+   {
+    "data": {
+     "editPost": {
+      "__typename": "PostActionSuccess",
+      "post": {
+       "id": "6b3642f32d966fc1e328a009",
+       "dueAt": "2027-01-01T12:30:00.000Z",
+       "status": "scheduled"
+      }
+     }
+    }
+   }
+  ],
+  [
+   200,
+   {
+    "data": {
+     "editPost": {
+      "__typename": "PostActionSuccess",
+      "post": {
+       "id": "6b3250860ccd8b28dfb676a2",
+       "dueAt": "2027-01-06T12:30:00.000Z",
+       "status": "scheduled"
+      }
+     }
+    }
+   }
+  ],
+  [
+   200,
+   {
+    "data": {
+     "posts": {
+      "edges": [
+       {
+        "node": {
+         "id": "6b2e1f9e2b0a871074b98451",
+         "dueAt": "2027-01-01T03:30:00.000Z",
+         "status": "scheduled",
+         "channelId": "6b03d7e48541f09ecb7188b5",
+         "text": "पॉप! तीन, दो, एक... नया साल मुबारक! 🎆\nPop! Three, two, one... Happy New Year!\nउल्टी गिनती 3-2-1 — A 3-2-1 countdown in Hindi & English.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#HappyNewYear #NayaSaalMubarak #HindiForKids #KidsLearning #GoluAndDost",
+         "schedulingType": "automatic",
+         "shareMode": "customScheduled",
+         "assets": [
+          {
+           "__typename": "VideoAsset",
+           "source": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/holiday_golu-ka-naya-saal.mp4",
+           "status": "ready"
+          }
+         ],
+         "metadata": {
+          "__typename": "InstagramPostMetadata",
+          "type": "reel",
+          "shouldShareToFeed": true,
+          "isAiGenerated": true,
+          "firstComment": null
+         }
+        }
+       },
+       {
+        "node": {
+         "id": "6b2b77a1c6a47845f39fcd23",
+         "dueAt": "2027-01-01T03:30:00.000Z",
+         "status": "scheduled",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": "पॉप! तीन, दो, एक... नया साल मुबारक! 🎆\nPop! Three, two, one... Happy New Year!\nउल्टी गिनती 3-2-1 — A 3-2-1 countdown in Hindi & English.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n🖍️ आज की क्विज़ शीट · Today's quiz sheet: https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/quiz/golu-quiz-2027-01-01.pdf\n👉 YouTube: https://www.youtube.com/@golu_dost1\n\n#HappyNewYear #NayaSaalMubarak #HindiForKids #KidsLearning #GoluAndDost",
+         "schedulingType": "automatic",
+         "shareMode": "customScheduled",
+         "assets": [
+          {
+           "__typename": "VideoAsset",
+           "source": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/holiday_golu-ka-naya-saal.mp4",
+           "status": "ready"
+          }
+         ],
+         "metadata": {
+          "__typename": "FacebookPostMetadata",
+          "type": "reel",
+          "title": null,
+          "firstComment": null
+         }
+        }
+       },
+       {
+        "node": {
+         "id": "6b2e1f9e6a8dfd2bf7ae5e83",
+         "dueAt": "2027-01-01T03:35:00.000Z",
+         "status": "scheduled",
+         "channelId": "6b03d7e48541f09ecb7188b5",
+         "text": "",
+         "schedulingType": "automatic",
+         "shareMode": "customScheduled",
+         "assets": [
+          {
+           "__typename": "VideoAsset",
+           "source": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/holiday_golu-ka-naya-saal.mp4",
+           "status": "ready"
+          }
+         ],
+         "metadata": {
+          "__typename": "InstagramPostMetadata",
+          "type": "story",
+          "shouldShareToFeed": false,
+          "isAiGenerated": true,
+          "firstComment": null
+         }
+        }
+       },
+       {
+        "node": {
+         "id": "6b361eda5871fb99d5c66ba1",
+         "dueAt": "2027-01-01T05:30:00.000Z",
+         "status": "scheduled",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": "Gol Gol Rani 🌈 | गोल गोल रानी इत्ता इत्ता पानी — Hindi Rhyme for Kids in Hindi & English | Golu & Dost\nHappy New Year! Golu and friends play “How much water?” — feet, knees, waist, shoulders… head! — and Golu's trunk fountain makes a rainbow 🐘\nपैर · घुटने · कमर · कंधे · सिर — play it with your little one 🙌\nSend it to a parent of a toddler 📩\n👉 YouTube: https://www.youtube.com/@golu_dost1\n\n▶️ YouTube: https://youtube.com/@golu_dost1\n📸 Instagram: https://www.instagram.com/goluanddost\n👍 Facebook: https://www.facebook.com/profile.php?id=61596727383088\n\n#GolGolRani #KidsLearning #HindiRhymes #ToddlerLearning #KidsVideos #NurseryRhymes #बच्चोंकीकविता #HindiForKids #KidsSongs #ParentingIndia #GoluAndDost #HappyNewYear #fbreels #facebookreels #creator #smallcreator",
+         "schedulingType": "automatic",
+         "shareMode": "customScheduled",
+         "assets": [
+          {
+           "__typename": "VideoAsset",
+           "source": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/ep067_1231m_1873NNHd.mp4",
+           "status": "ready"
+          }
+         ],
+         "metadata": {
+          "__typename": "FacebookPostMetadata",
+          "type": "reel",
+          "title": null,
+          "firstComment": null
+         }
+        }
+       },
+       {
+        "node": {
+         "id": "6b361ed91ce30ac4b762bf04",
+         "dueAt": "2027-01-01T05:30:00.000Z",
+         "status": "scheduled",
+         "channelId": "6b03d7e48541f09ecb7188b5",
+         "text": "Gol Gol Rani — Hindi rhyme for kids in Hindi & English 🐘🌈\nNew Year's morning! Golu, Pari and Chintu play the circle game “कितना पानी? / How much water?” — up to the feet, knees, waist, shoulders… head! Then Golu's trunk fountain makes a rainbow 🌈\nYour child learns पैर · घुटने · कमर · कंधे · सिर — Feet, Knees, Waist, Shoulders, Head — and can play the game at home 🙌\nKnow a parent of a toddler? Send this to them 📩\nHappy New Year from Golu & Dost! New cartoon every day — full episodes on YouTube (link in bio 👆)\n\n▶️ YouTube: https://youtube.com/@golu_dost1\n📸 Instagram: https://www.instagram.com/goluanddost\n👍 Facebook: https://www.facebook.com/profile.php?id=61596727383088\nLink in bio 👆\n\n#GolGolRani #HindiRhymes #KidsLearning #ToddlerLearning #KidsVideos #NurseryRhymes #बच्चोंकीकविता #HindiForKids #KidsSongs #ParentingIndia #GoluAndDost #HappyNewYear #instareels #reelsinstagram #explorepage #creator #smallcreator",
+         "schedulingType": "automatic",
+         "shareMode": "customScheduled",
+         "assets": [
+          {
+           "__typename": "VideoAsset",
+           "source": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/ep067_1231m_1873NNHd.mp4",
+           "status": "ready"
+          }
+         ],
+         "metadata": {
+          "__typename": "InstagramPostMetadata",
+          "type": "reel",
+          "shouldShareToFeed": true,
+          "isAiGenerated": true,
+          "firstComment": null
+         }
+        }
+       },
+       {
+        "node": {
+         "id": "6b361eda1ce30ac4b762bf06",
+         "dueAt": "2027-01-01T05:35:00.000Z",
+         "status": "scheduled",
+         "channelId": "6b03d7e48541f09ecb7188b5",
+         "text": "",
+         "schedulingType": "automatic",
+         "shareMode": "customScheduled",
+         "assets": [
+          {
+           "__typename": "VideoAsset",
+           "source": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/ep067_1231m_1873NNHd.mp4",
+           "status": "ready"
+          }
+         ],
+         "metadata": {
+          "__typename": "InstagramPostMetadata",
+          "type": "story",
+          "shouldShareToFeed": false,
+          "isAiGenerated": true,
+          "firstComment": null
+         }
+        }
+       },
+       {
+        "node": {
+         "id": "6b35fcdd5871fb99d5b7db46",
+         "dueAt": "2027-01-01T07:30:00.000Z",
+         "status": "scheduled",
+         "channelId": "6b03d7e48541f09ecb7188b5",
+         "text": "🪺 अरे! बया का घोंसला गोलू के सिर पर गिर गया!\nOh! The weaver bird's nest fell on Golu's head!\nऊपर, नीचे, ऊपर, नीचे — Over and under, how weaving holds together.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n👪 Watch birds from far, and never touch a nest.\n\n#WeaverBird #NatureForKids #HindiForKids #KidsLearning #GoluAndDost",
+         "schedulingType": "automatic",
+         "shareMode": "customScheduled",
+         "assets": [
+          {
+           "__typename": "VideoAsset",
+           "source": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_baya-ka-ghonsla.mp4",
+           "status": "ready"
+          }
+         ],
+         "metadata": {
+          "__typename": "InstagramPostMetadata",
+          "type": "reel",
+          "shouldShareToFeed": true,
+          "isAiGenerated": true,
+          "firstComment": null
+         }
+        }
+       },
+       {
+        "node": {
+         "id": "6b34e40a897ea2906672045c",
+         "dueAt": "2027-01-01T07:30:00.000Z",
+         "status": "scheduled",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": "🪺 अरे! बया का घोंसला गोलू के सिर पर गिर गया!\nOh! The weaver bird's nest fell on Golu's head!\nऊपर, नीचे, ऊपर, नीचे — Over and under, how weaving holds together.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n👪 Watch birds from far, and never touch a nest.\n\n#WeaverBird #NatureForKids #HindiForKids #KidsLearning #GoluAndDost",
+         "schedulingType": "automatic",
+         "shareMode": "customScheduled",
+         "assets": [
+          {
+           "__typename": "VideoAsset",
+           "source": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_baya-ka-ghonsla.mp4",
+           "status": "ready"
+          }
+         ],
+         "metadata": {
+          "__typename": "FacebookPostMetadata",
+          "type": "post",
+          "title": null,
+          "firstComment": null
+         }
+        }
+       },
+       {
+        "node": {
+         "id": "6b35fce01ce30ac4b7544eee",
+         "dueAt": "2027-01-01T09:30:00.000Z",
+         "status": "scheduled",
+         "channelId": "6b03d7e48541f09ecb7188b5",
+         "text": "🌅 नया साल आया! सबको नमस्ते!\nThe New Year is here! Hello, everyone!\nनया साल मुबारक — A New Year morning song.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#HappyNewYear #HindiRhymes #HindiForKids #KidsLearning #GoluAndDost",
+         "schedulingType": "automatic",
+         "shareMode": "customScheduled",
+         "assets": [
+          {
+           "__typename": "VideoAsset",
+           "source": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/dec24_naya-saal-aaya.mp4",
+           "status": "ready"
+          }
+         ],
+         "metadata": {
+          "__typename": "InstagramPostMetadata",
+          "type": "reel",
+          "shouldShareToFeed": true,
+          "isAiGenerated": true,
+          "firstComment": null
+         }
+        }
+       },
+       {
+        "node": {
+         "id": "6b3530d32d966fc1e3b3a6cf",
+         "dueAt": "2027-01-01T09:30:00.000Z",
+         "status": "scheduled",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": "🌅 नया साल आया! सबको नमस्ते!\nThe New Year is here! Hello, everyone!\nनया साल मुबारक — A New Year morning song.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#HappyNewYear #HindiRhymes #HindiForKids #KidsLearning #GoluAndDost",
+         "schedulingType": "automatic",
+         "shareMode": "customScheduled",
+         "assets": [
+          {
+           "__typename": "VideoAsset",
+           "source": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/dec24_naya-saal-aaya.mp4",
+           "status": "ready"
+          }
+         ],
+         "metadata": {
+          "__typename": "FacebookPostMetadata",
+          "type": "post",
+          "title": null,
+          "firstComment": null
+         }
+        }
+       },
+       {
+        "node": {
+         "id": "6b35fce0066df54c82ecc443",
+         "dueAt": "2027-01-01T11:30:00.000Z",
+         "status": "scheduled",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": "🖍️ बिंदु मिलाओ: बारह महीने\nJoin the Dots: Twelve Months · Free worksheet\n\nमहीनों के नाम बोलते हुए 1 से 12 तक जोड़ो, फिर वापस 1 पर।\nSay the months. Join 1 to 12, then go back to 1.\n\nसेव कीजिए, प्रिंट कीजिए और बच्चे के साथ कीजिए ✏️ Save, print and do it together!\n🖨️ A4 PDF: https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/worksheets/golu-worksheet-2027-01-01.pdf\n\n#KidsWorksheet #FreePrintable #HindiForKids #PreschoolActivities #KidsLearning #GoluAndDost",
+         "schedulingType": "automatic",
+         "shareMode": "customScheduled",
+         "assets": [
+          {
+           "__typename": "ImageAsset",
+           "source": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/worksheets/golu-worksheet-2027-01-01.jpg"
+          }
+         ],
+         "metadata": {
+          "__typename": "FacebookPostMetadata",
+          "type": "post",
+          "title": null,
+          "firstComment": null
+         }
+        }
+       },
+       {
+        "node": {
+         "id": "6b3642f40ddb17bb3e65349a",
+         "dueAt": "2027-01-01T12:30:00.000Z",
+         "status": "scheduled",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": "कौन-सा रंग? 🎨 | Guess the Colour Riddle for Kids in Hindi & English | Golu & Dost\nGolu's magic paintbrush swishes every colour away! Solve the riddles to bring them back — आसमान, सूरज, पत्ते… which colour? Bunny asks “मेरी बारी?” and answers the last one 💚\nPause and let your child answer: नीला Blue · पीला Yellow · हरा Green ✨\nSend it to a parent of a toddler 📩\n👉 YouTube: https://www.youtube.com/@golu_dost1\n\n▶️ YouTube: https://youtube.com/@golu_dost1\n📸 Instagram: https://www.instagram.com/goluanddost\n👍 Facebook: https://www.facebook.com/profile.php?id=61596727383088\n\n#LearnColours #KidsQuiz #KidsLearning #HindiRhymes #ToddlerLearning #KidsVideos #बच्चोंकीकविता #HindiForKids #KidsSongs #ParentingIndia #GoluAndDost #fbreels #facebookreels #creator #smallcreator",
+         "schedulingType": "automatic",
+         "shareMode": "customScheduled",
+         "assets": [
+          {
+           "__typename": "VideoAsset",
+           "source": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/ep068_1231e_1vYc3K0j.mp4",
+           "status": "ready"
+          }
+         ],
+         "metadata": {
+          "__typename": "FacebookPostMetadata",
+          "type": "reel",
+          "title": null,
+          "firstComment": null
+         }
+        }
+       },
+       {
+        "node": {
+         "id": "6b3642f32d966fc1e328a009",
+         "dueAt": "2027-01-01T12:30:00.000Z",
+         "status": "scheduled",
+         "channelId": "6b03d7e48541f09ecb7188b5",
+         "text": "Guess the colour riddle for kids in Hindi & English 🎨 कौन-सा रंग?\nGolu's new magic paintbrush swishes all the colours away 😮 — solve 3 riddles to bring them back: the sky, the sun and the leaves! Bunny waits for her turn and gets the last one 💚\nPause and let your little one answer before Golu — नीला Blue · पीला Yellow · हरा Green ✨\nKnow a parent of a toddler? Send this to them 📩\nNew Golu cartoon every day — full episodes on YouTube (link in bio 👆)\n\n▶️ YouTube: https://youtube.com/@golu_dost1\n📸 Instagram: https://www.instagram.com/goluanddost\n👍 Facebook: https://www.facebook.com/profile.php?id=61596727383088\nLink in bio 👆\n\n#LearnColours #KidsQuiz #KidsLearning #HindiRhymes #ToddlerLearning #KidsVideos #NurseryRhymes #बच्चोंकीकविता #HindiForKids #KidsSongs #ParentingIndia #GoluAndDost #instareels #reelsinstagram #explorepage #creator #smallcreator",
+         "schedulingType": "automatic",
+         "shareMode": "customScheduled",
+         "assets": [
+          {
+           "__typename": "VideoAsset",
+           "source": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/ep068_1231e_1vYc3K0j.mp4",
+           "status": "ready"
+          }
+         ],
+         "metadata": {
+          "__typename": "InstagramPostMetadata",
+          "type": "reel",
+          "shouldShareToFeed": true,
+          "isAiGenerated": true,
+          "firstComment": null
+         }
+        }
+       },
+       {
+        "node": {
+         "id": "6b364d082d966fc1e32ddd8f",
+         "dueAt": "2027-01-01T12:35:00.000Z",
+         "status": "scheduled",
+         "channelId": "6b03d7e48541f09ecb7188b5",
+         "text": "",
+         "schedulingType": "automatic",
+         "shareMode": "customScheduled",
+         "assets": [
+          {
+           "__typename": "VideoAsset",
+           "source": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/ep068_1231e_r1_1vYc3K0j.mp4",
+           "status": "ready"
+          }
+         ],
+         "metadata": {
+          "__typename": "InstagramPostMetadata",
+          "type": "story",
+          "shouldShareToFeed": false,
+          "isAiGenerated": true,
+          "firstComment": null
+         }
+        }
+       },
+       {
+        "node": {
+         "id": "6b360cb65871fb99d5be4113",
+         "dueAt": "2027-01-02T04:30:00.000Z",
+         "status": "scheduled",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": "⛈️ चमक! एक... दो... तीन... गड़गड़! बादल कितनी दूर है?\nFlash! One... two... three... boom! How far away is the cloud?\nचमक पहले, आवाज़ बाद में — Light first, sound later; counting 1 to 8.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n⚠️ When you hear thunder, go inside a solid house, never under a tree, and wait 30 minutes after the last thunder.\n\n#Thunder #ScienceForKids #HindiForKids #KidsLearning #GoluAndDost",
+         "schedulingType": "automatic",
+         "shareMode": "customScheduled",
+         "assets": [
+          {
+           "__typename": "VideoAsset",
+           "source": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/story_baadal-garje.mp4",
+           "status": "ready"
+          }
+         ],
+         "metadata": {
+          "__typename": "FacebookPostMetadata",
+          "type": "post",
+          "title": null,
+          "firstComment": null
+         }
+        }
+       },
+       {
+        "node": {
+         "id": "6b366a7f897ea290661ce2dd",
+         "dueAt": "2027-01-02T07:30:00.000Z",
+         "status": "scheduled",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": "🥭 फलों वाली गाड़ी आई! कौन-सा फल लोगे?\nThe fruit cart is here! Which fruit do you want?\nफलों के नाम — Fruit names.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#FruitsSong #HindiRhymes #HindiForKids #KidsLearning #GoluAndDost",
+         "schedulingType": "automatic",
+         "shareMode": "customScheduled",
+         "assets": [
+          {
+           "__typename": "VideoAsset",
+           "source": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/short_golu-ke-phal.mp4",
+           "status": "ready"
+          }
+         ],
+         "metadata": {
+          "__typename": "FacebookPostMetadata",
+          "type": "reel",
+          "title": null,
+          "firstComment": null
+         }
+        }
+       },
+       {
+        "node": {
+         "id": "6b3250860ccd8b28dfb676a2",
+         "dueAt": "2027-01-06T12:30:00.000Z",
+         "status": "scheduled",
+         "channelId": "6b03d8468541f09ecb7195b7",
+         "text": "नाव की कविता — Row Row Row Your Boat in Hindi and English! बच्चों की कविता with Golu the baby elephant.\nHindi rhymes for kids, nursery rhymes in Hindi, a boat song for toddlers — and slow, fast, together in Hindi & English.\n\nबनी तेज़, गोलू धीरे… नाव चलती ही नहीं! फिर सब साथ-साथ चप्पू चलाते हैं।\nBunny rows fast, Golu rows slow, and the boat won't go. Then they row together… and find a surprise at the end!\nचप्पू चलाओ, नाव चलाओ, धीरे-धीरे पानी में! हँसते-गाते, हँसते-गाते, सपनों की कहानी में!\nधीरे — Slow · तेज़ — Fast · साथ-साथ — Together\nअसली नाव में हमेशा बड़ों के साथ, लाइफ़ जैकेट पहनकर! In a real boat: always with a grown-up and a life jacket.\nगोलू की कविता #11 · Golu's Rhymes — traditional rhyme with our own Hindi words and our own music. नए वीडियो रोज़ — A new cartoon every day.\nHindi Rhymes for Kids playlist: https://www.youtube.com/playlist?list=PLU_6cS2QtwHs\nChannel: https://www.youtube.com/@golu_dost1\n\n▶️ YouTube: https://youtube.com/@golu_dost1\n📸 Instagram: https://www.instagram.com/goluanddost\n👍 Facebook: https://www.facebook.com/profile.php?id=61596727383088\n\n#HindiRhymes #KidsLearning #shorts #youtubeshorts #RowRowRowYourBoat #बच्चोंकीकविता #HindiForKids #NurseryRhymes #ToddlerLearning #KidsSongs #GoluAndDost #creator #smallcreator",
+         "schedulingType": "automatic",
+         "shareMode": "customScheduled",
+         "assets": [
+          {
+           "__typename": "VideoAsset",
+           "source": "https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/media/ep062_1228e_1Hgmtw5k.mp4",
+           "status": "ready"
+          }
+         ],
+         "metadata": {
+          "__typename": "YoutubePostMetadata",
+          "title": "नाव चलाओ 🚣 Row Row Row Your Boat | Hindi Rhymes for Kids | Golu & Dost #shorts",
+          "madeForKids": true,
+          "privacy": "public",
+          "notifySubscribers": true,
+          "isAiGenerated": false,
+          "embeddable": true,
+          "license": "youtube"
+         }
+        }
+       }
+      ]
+     }
+    }
+   }
+  ],
+  [
+   200,
+   {
+    "data": {
+     "posts": {
+      "edges": [
+       {
+        "node": {
+         "dueAt": "2026-12-31T14:00:00.000Z",
+         "channelId": "6b03d7e48541f09ecb7188b5",
+         "text": "🐜 एक-दो! एक-दो! गोलू चींटियों की लाइन में!\nOne-two! One-two! Golu joins the line of ants!\nपहले तैयारी, फिर मस्ती — Get ready first, then have fun.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#AntAndGrasshopper #AesopFables #HindiForKids #KidsLearning #GoluAndDost"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-31T14:00:00.000Z",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": "🐜 एक-दो! एक-दो! गोलू चींटियों की लाइन में!\nOne-two! One-two! Golu joins the line of ants!\nपहले तैयारी, फिर मस्ती — Get ready first, then have fun.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#AntAndGrasshopper #AesopFables #HindiForKids #KidsLearning #GoluAndDost"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-31T12:35:00.000Z",
+         "channelId": "6b03d7e48541f09ecb7188b5",
+         "text": ""
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-31T12:30:00.000Z",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": "उत्साहित होना ठीक है 🎉 | Feeling Excited Story for Kids in Hindi & English | Golu & Dost\nBunny is too excited to sleep on New Year's Eve! Golu says “उत्साहित होना ठीक है — It's okay to feel excited!” and everyone breathes together: फूल सूँघो… फूँ… 🌸\nTry the deep breath with your child at bedtime — शुभ रात्रि! Happy New Year ✨\nSend it to a parent of a toddler 📩\n👉 YouTube: https://www.youtube.com/@golu_dost1\n\n▶️ YouTube: https://youtube.com/@golu_dost1\n📸 Instagram: https://www.instagram.com/____golu__dost\n👍 Facebook: https://www.facebook.com/profile.php?id=61596727383088\n\n#BedtimeStory #FeelingsForKids #KidsLearning #HindiRhymes #ToddlerLearning #KidsVideos #बच्चोंकीकविता #HindiForKids #KidsSongs #ParentingIndia #GoluAndDost #fbreels #facebookreels #creator #smallcreator"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-31T12:30:00.000Z",
+         "channelId": "6b03d7e48541f09ecb7188b5",
+         "text": "Feeling excited story for kids in Hindi & English 🎉 उत्साहित होना ठीक है!\nBunny is too excited to sleep on New Year's Eve — boing, boing! 🐰 Golu names the feeling and everyone takes a deep breath together: smell the flower… blow slowly 🌸\nTry it with your little one at bedtime tonight — गहरी साँस, शुभ रात्रि! Happy New Year ✨\nKnow a parent of a toddler? Send this to them 📩\nNew Golu cartoon every day — full episodes on YouTube (link in bio 👆)\n\n▶️ YouTube: https://youtube.com/@golu_dost1\n📸 Instagram: https://www.instagram.com/____golu__dost\n👍 Facebook: https://www.facebook.com/profile.php?id=61596727383088\nLink in bio 👆\n\n#BedtimeStory #FeelingsForKids #NewYear #KidsLearning #HindiRhymes #ToddlerLearning #KidsVideos #बच्चोंकीकविता #HindiForKids #KidsSongs #ParentingIndia #GoluAndDost #instareels #reelsinstagram #explorepage #creator #smallcreator"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-31T09:31:49.000Z",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": ""
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-31T09:30:00.000Z",
+         "channelId": "6b03d7e48541f09ecb7188b5",
+         "text": "🤝 नए साल का एक छोटा-सा वादा!\nOne little New Year promise!\nगिनती 1 से 3 — Small promises, kept every day.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#NewYearPromise #GoodHabits #HindiForKids #KidsLearning #GoluAndDost"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-31T09:30:00.000Z",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": "🤝 नए साल का एक छोटा-सा वादा!\nOne little New Year promise!\nगिनती 1 से 3 — Small promises, kept every day.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#NewYearPromise #GoodHabits #HindiForKids #KidsLearning #GoluAndDost"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-31T07:31:32.000Z",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": ""
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-31T07:30:00.000Z",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": "🔟 दस, नौ, आठ... उलटी गिनती शुरू!\nTen, nine, eight... the countdown begins!\nउलटी गिनती 10 से 1 — Count down from 10 to 1.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#Countdown #HappyNewYear #HindiForKids #KidsLearning #GoluAndDost"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-31T05:35:00.000Z",
+         "channelId": "6b03d7e48541f09ecb7188b5",
+         "text": ""
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-31T05:31:02.000Z",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": ""
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-31T05:30:00.000Z",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": "उल्टी गिनती 10 से 1 🎈 | New Year Countdown for Kids in Hindi & English | Golu & Dost\nBunny shouts “एक! नया साल!” too early — first the countdown! Golu counts दस, नौ, आठ…, the kids answer Ten, Nine, Eight…, and Bunny gets the last three after asking “मेरी बारी?” 🙌\nCount down together tonight — नया साल मुबारक! Happy New Year! ✨\nSend it to a parent of a toddler 📩\n👉 YouTube: https://www.youtube.com/@golu_dost1\n\n▶️ YouTube: https://youtube.com/@golu_dost1\n📸 Instagram: https://www.instagram.com/____golu__dost\n👍 Facebook: https://www.facebook.com/profile.php?id=61596727383088\n\n#Countdown #NewYear #KidsLearning #HindiRhymes #ToddlerLearning #KidsVideos #बच्चोंकीकविता #HindiForKids #KidsSongs #ParentingIndia #GoluAndDost #fbreels #facebookreels #creator #smallcreator"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-31T05:30:00.000Z",
+         "channelId": "6b03d7e48541f09ecb7188b5",
+         "text": "New Year countdown for kids in Hindi & English 🎈 उल्टी गिनती 10 से 1!\nBunny shouts “One! New Year!” way too early 😄 — so Golu teaches the countdown: दस, नौ, आठ… and Bunny waits for her turn to say the last three!\nCount down with your little one tonight — तीन, दो, एक… नया साल मुबारक! Happy New Year! ✨\nKnow a parent of a toddler? Send this to them 📩\nNew Golu cartoon every day — full episodes on YouTube (link in bio 👆)\n\n▶️ YouTube: https://youtube.com/@golu_dost1\n📸 Instagram: https://www.instagram.com/____golu__dost\n👍 Facebook: https://www.facebook.com/profile.php?id=61596727383088\nLink in bio 👆\n\n#Countdown #NewYear #KidsLearning #HindiRhymes #ToddlerLearning #KidsVideos #NurseryRhymes #बच्चोंकीकविता #HindiForKids #KidsSongs #ParentingIndia #GoluAndDost #instareels #reelsinstagram #explorepage #creator #smallcreator"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-30T14:06:47.000Z",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": ""
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-30T14:00:00.000Z",
+         "channelId": "6b03d7e48541f09ecb7188b5",
+         "text": "🐋 ये टापू तो साँस ले रहा है!\nThis island is breathing!\nज़ोर से और धीरे — Loud and soft.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#Sinbad #WhaleStory #HindiForKids #KidsLearning #GoluAndDost"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-30T14:00:00.000Z",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": "🐋 ये टापू तो साँस ले रहा है!\nThis island is breathing!\nज़ोर से और धीरे — Loud and soft.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#Sinbad #WhaleStory #HindiForKids #KidsLearning #GoluAndDost"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-30T12:35:00.000Z",
+         "channelId": "6b03d7e48541f09ecb7188b5",
+         "text": ""
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-30T12:32:10.000Z",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": ""
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-30T12:30:00.000Z",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": "माला गिर गई! 🌼😂 | Golu Masti #3 — The Slippy Garland | Funny New Year Cartoon for Kids in Hindi | Golu & Dost\nGolu hooks one end of the marigold garland… and the other end slips! Bunny tries to help (hop-hop-BOING!), Golu ends up wearing it like a wig — and Mithu has the clever idea. ता-दा! 😂\nA silent comedy for little ones — laugh together!\nSend it to a parent of a toddler 📩\n👉 YouTube: https://www.youtube.com/@golu_dost1\n\n▶️ YouTube: https://youtube.com/@golu_dost1\n📸 Instagram: https://www.instagram.com/____golu__dost\n👍 Facebook: https://www.facebook.com/profile.php?id=61596727383088\n\n#FunnyCartoon #KidsCartoon #KidsLearning #ToddlerLearning #KidsVideos #HindiForKids #बच्चोंकाकार्टून #NewYearCartoon #ParentingIndia #GoluAndDost #fbreels #facebookreels #creator #smallcreator"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-30T12:30:00.000Z",
+         "channelId": "6b03d7e48541f09ecb7188b5",
+         "text": "Funny New Year cartoon for kids 🌼😂 Hindi & English\nGolu wants to hang a marigold garland for New Year — but it keeps slipping! गिर गई! FLOP! A silent slapstick with no words, just giggles: watch how Mithu solves it 🦜\nCount the BOINGs with your little one and laugh together 😄\nKnow a parent of a toddler? Send this to them 📩\nNew Golu cartoon every day — full episodes on YouTube (link in bio 👆)\n\n▶️ YouTube: https://youtube.com/@golu_dost1\n📸 Instagram: https://www.instagram.com/____golu__dost\n👍 Facebook: https://www.facebook.com/profile.php?id=61596727383088\nLink in bio 👆\n\n#FunnyCartoon #KidsCartoon #NewYearCartoon #KidsLearning #ToddlerLearning #KidsVideos #HindiForKids #बच्चोंकाकार्टून #ParentingIndia #GoluAndDost #instareels #reelsinstagram #explorepage #creator #smallcreator"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-30T09:32:00.000Z",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": ""
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-30T09:30:00.000Z",
+         "channelId": "6b03d7e48541f09ecb7188b5",
+         "text": "💧 टप-टप! पानी किसने पिया?\nDrip-drop! Who drank the water?\nभरा और खाली — Full and empty; close the tap.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#SaveWater #GoodHabits #HindiForKids #KidsLearning #GoluAndDost"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-30T09:30:00.000Z",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": "💧 टप-टप! पानी किसने पिया?\nDrip-drop! Who drank the water?\nभरा और खाली — Full and empty; close the tap.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#SaveWater #GoodHabits #HindiForKids #KidsLearning #GoluAndDost"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-30T05:35:00.000Z",
+         "channelId": "6b03d7e48541f09ecb7188b5",
+         "text": ""
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-30T05:30:45.000Z",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": ""
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-30T05:30:00.000Z",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": "One Two Buckle My Shoe 👞 | गिनती 1 से 10 — Counting Rhyme for Kids in Hindi & English | Golu & Dost\nKnock knock! Who's at the gate? Golu puts on his red shoes, Bunny asks “मेरी बारी?” and lays the sticks straight — and nine, ten, here comes Aunty Hen! 🐔\nएक-दो-तीन… दस · One to Ten — count along with your little one 🙌\nSend it to a parent of a toddler 📩\n👉 YouTube: https://www.youtube.com/@golu_dost1\n\n▶️ YouTube: https://youtube.com/@golu_dost1\n📸 Instagram: https://www.instagram.com/____golu__dost\n👍 Facebook: https://www.facebook.com/profile.php?id=61596727383088\n\n#OneTwoBuckleMyShoe #Counting #KidsLearning #HindiRhymes #ToddlerLearning #KidsVideos #NurseryRhymes #बच्चोंकीकविता #HindiForKids #KidsSongs #ParentingIndia #GoluAndDost #fbreels #facebookreels #creator #smallcreator"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-30T05:30:00.000Z",
+         "channelId": "6b03d7e48541f09ecb7188b5",
+         "text": "One Two Buckle My Shoe — counting 1 to 10 for kids in Hindi & English 👞🐔\nठक-ठक! Who's at the gate? Golu puts on his new red shoes, Bunny waits for her turn and lays the sticks straight — and on nine, ten… Aunty Hen comes in! 🌈\nYour child counts एक-दो-तीन… दस and One to Ten with Golu — and gets a turn to count at the end 🙌\nKnow a parent of a toddler? Send this to them 📩\nNew Golu cartoon every day — full episodes on YouTube (link in bio 👆)\n\n▶️ YouTube: https://youtube.com/@golu_dost1\n📸 Instagram: https://www.instagram.com/____golu__dost\n👍 Facebook: https://www.facebook.com/profile.php?id=61596727383088\nLink in bio 👆\n\n#OneTwoBuckleMyShoe #Counting #KidsLearning #HindiRhymes #ToddlerLearning #KidsVideos #NurseryRhymes #बच्चोंकीकविता #HindiForKids #KidsSongs #ParentingIndia #GoluAndDost #instareels #reelsinstagram #explorepage #creator #smallcreator"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-29T14:05:35.000Z",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": ""
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-29T14:00:00.000Z",
+         "channelId": "6b03d7e48541f09ecb7188b5",
+         "text": "🐻 अरे! नन्हे भालू की कुर्सी किसने तोड़ी?\nOh! Who broke Baby Bear's chair?\nगरम, ठंडा, एकदम सही — Hot, cold, just right; ask before you go in.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#ThreeBears #FairyTale #HindiForKids #KidsLearning #GoluAndDost"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-29T14:00:00.000Z",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": "🐻 अरे! नन्हे भालू की कुर्सी किसने तोड़ी?\nOh! Who broke Baby Bear's chair?\nगरम, ठंडा, एकदम सही — Hot, cold, just right; ask before you go in.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#ThreeBears #FairyTale #HindiForKids #KidsLearning #GoluAndDost"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-29T12:35:00.000Z",
+         "channelId": "6b03d7e48541f09ecb7188b5",
+         "text": ""
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-29T12:31:53.000Z",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": ""
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-29T12:30:00.000Z",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": "शरीर के अंग पहेली 👃 | Body Parts Riddle for Kids in Hindi & English | Golu & Dost\nक्लिक! 📸 A super close-up photo — guess the body part before it zooms out: नाक (Nose), कान (Ears), आँखें (Eyes)! Golu's trunk is his nose, and Bunny waits for her turn and finds her own ears 🐰\nPlay it at home: point and ask your little one “यह क्या है? What is it?” 🧡\nSend it to a parent of a toddler 📩\n👉 YouTube: https://www.youtube.com/@golu_dost1\n\n▶️ YouTube: https://youtube.com/@golu_dost1\n📸 Instagram: https://www.instagram.com/____golu__dost\n👍 Facebook: https://www.facebook.com/profile.php?id=61596727383088\n\n#BodyParts #KidsLearning #ToddlerLearning #KidsVideos #KidsQuiz #बच्चोंकीकविता #HindiForKids #KidsSongs #ParentingIndia #GoluAndDost #fbreels #facebookreels #creator #smallcreator"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-29T12:30:00.000Z",
+         "channelId": "6b03d7e48541f09ecb7188b5",
+         "text": "Body parts for kids in Hindi & English 👃👂👀\nClick! 📸 Mithu's toy camera takes a super close-up photo — is it a trunk? long ears? shiny eyes? Guess before it zooms out!\nYour child learns नाक Nose, कान Ears, आँखें Eyes — and what they do: सूँघो Smell, सुनो Hear, देखो See 💛\nPlay it at home: point and ask “यह क्या है? What is it?”\nKnow a parent of a toddler? Send this to them 📩\nNew Golu cartoon every day — full episodes on YouTube (link in bio 👆)\n\n▶️ YouTube: https://youtube.com/@golu_dost1\n📸 Instagram: https://www.instagram.com/____golu__dost\n👍 Facebook: https://www.facebook.com/profile.php?id=61596727383088\nLink in bio 👆\n\n#BodyParts #शरीरकेअंग #KidsRiddles #KidsLearning #ToddlerLearning #HindiForKids #KidsVideos #NurseryRhymes #बच्चोंकीकविता #KidsSongs #ParentingIndia #GoluAndDost #instareels #reelsinstagram #explorepage #creator #smallcreator"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-29T11:00:00.000Z",
+         "channelId": "6b03d7e48541f09ecb7188b5",
+         "text": "सही शब्द चुनो! Pick the Right Word 🖨️ Free worksheet\nतस्वीर देखो और सही नाम पर टिक लगाओ ✅ Look at the picture and tick the correct word.\n\nSave करें और print करके बच्चे के साथ खेलिए / Save & print for your little one 🖍️\nजवाब Comment में! Answers in the comments 👇\n\n▶️ YouTube: https://www.youtube.com/@golu_dost1 (Link in bio 👆)\n📸 Instagram: https://www.instagram.com/____golu__dost\n👍 Facebook: https://www.facebook.com/profile.php?id=61596727383088\n\n#KidsLearning #HindiRhymes #ToddlerLearning #KidsVideos #NurseryRhymes #बच्चोंकीकविता #HindiForKids #KidsSongs #ParentingIndia #GoluAndDost #instareels #reelsinstagram #explorepage #creator #smallcreator #views #viralreelschallenge #viral #viralreels #views1m #viralreelsシ #viralpost #1m #1MillionChallenge #1millionfollowers #KidsWorksheet #PreschoolActivities #EnglishForKids"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-29T11:00:00.000Z",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": "सही शब्द चुनो! Pick the Right Word 🖨️ Free worksheet\nतस्वीर देखो और सही नाम पर टिक लगाओ ✅ Look at the picture and tick the correct word.\n\nSave करें और print करके बच्चे के साथ खेलिए / Save & print for your little one 🖍️\nजवाब Comment में! Answers in the comments 👇\n\n▶️ YouTube: https://www.youtube.com/@golu_dost1\n📸 Instagram: https://www.instagram.com/____golu__dost\n👍 Facebook: https://www.facebook.com/profile.php?id=61596727383088\n\n#KidsLearning #KidsWorksheet #ToddlerLearning #KidsVideos #PreschoolActivities #बच्चोंकीकविता #HindiForKids #EnglishForKids #ParentingIndia #GoluAndDost #fbreels #facebookreels #creator #smallcreator #views #viralreelschallenge #viral #viralreelsfacebook #viralreels #views1m #viralreelsシ #viralpost #1m #1MillionChallenge #1millionfollowers"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-29T09:31:53.000Z",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": ""
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-29T09:30:00.000Z",
+         "channelId": "6b03d7e48541f09ecb7188b5",
+         "text": "👞 रात में जूते किसने बनाए?\nWho made the shoes at night?\nदायाँ और बायाँ, धन्यवाद — Left, right and saying thank you.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\nSound: \"Jingle_2.wav\" by deleted_user_877451 (BY 3.0) https://freesound.org/people/deleted_user_877451/sounds/74882\n\n#ElvesAndTheShoemaker #FairyTale #HindiForKids #KidsLearning #GoluAndDost"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-29T09:30:00.000Z",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": "👞 रात में जूते किसने बनाए?\nWho made the shoes at night?\nदायाँ और बायाँ, धन्यवाद — Left, right and saying thank you.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\nSound: \"Jingle_2.wav\" by deleted_user_877451 (BY 3.0) https://freesound.org/people/deleted_user_877451/sounds/74882\n\n#ElvesAndTheShoemaker #FairyTale #HindiForKids #KidsLearning #GoluAndDost"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-29T05:31:04.000Z",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": ""
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-29T05:30:00.000Z",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": "हफ़्ते के दिन 🚂 | Days of the Week for Kids in Hindi & English | Golu & Dost\nसोमवार (Monday), मंगलवार (Tuesday), बुधवार (Wednesday)… Golu's toy train adds one coloured carriage for each day, Bunny asks “मेरी बारी?” and says शुक्रवार, शनिवार, रविवार — and New Year comes on Friday! 🎉\nPlay it at home: ask your little one “आज कौन-सा दिन है? What day is it today?” 🧡\nSend it to a parent of a toddler 📩 नया साल मुबारक! Happy New Year!\n👉 YouTube: https://www.youtube.com/@golu_dost1\n\n▶️ YouTube: https://youtube.com/@golu_dost1\n📸 Instagram: https://www.instagram.com/____golu__dost\n👍 Facebook: https://www.facebook.com/profile.php?id=61596727383088\n\n#DaysOfTheWeek #KidsLearning #ToddlerLearning #KidsVideos #NurseryRhymes #बच्चोंकीकविता #HindiForKids #KidsSongs #ParentingIndia #GoluAndDost #fbreels #facebookreels #creator #smallcreator"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-29T05:30:00.000Z",
+         "channelId": "6b03d7e48541f09ecb7188b5",
+         "text": "Days of the week for kids in Hindi & English 🚂\nसोमवार, मंगलवार, बुधवार… रविवार! Golu's toy train gets one coloured carriage for every day — and Bunny finds out New Year comes on Friday 🎉\nYour child learns all 7 days in two languages, and Bunny learns to wait: “मैं इंतज़ार करूँगी!” 💛\nPlay it at home: say today's day together every morning — “आज कौन-सा दिन है?”\nKnow a parent of a toddler? Send this to them 📩\nNew Golu cartoon every day — full episodes on YouTube (link in bio 👆)\nनया साल मुबारक! Happy New Year! 🎉\n\n▶️ YouTube: https://youtube.com/@golu_dost1\n📸 Instagram: https://www.instagram.com/____golu__dost\n👍 Facebook: https://www.facebook.com/profile.php?id=61596727383088\nLink in bio 👆\n\n#DaysOfTheWeek #हफ़्तेकेदिन #KidsLearning #ToddlerLearning #HindiForKids #KidsVideos #NurseryRhymes #बच्चोंकीकविता #KidsSongs #ParentingIndia #GoluAndDost #instareels #reelsinstagram #explorepage #creator #smallcreator"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-28T14:05:09.000Z",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": ""
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-28T14:00:00.000Z",
+         "channelId": "6b03d7e48541f09ecb7188b5",
+         "text": "🪵 अरे! पिनोकियो की नाक लंबी हो रही है!\nOh! Pinocchio's nose is getting longer!\nलंबा और छोटा — Long and short; tell the truth.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#Pinocchio #TellTheTruth #HindiForKids #KidsLearning #GoluAndDost"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-28T14:00:00.000Z",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": "🪵 अरे! पिनोकियो की नाक लंबी हो रही है!\nOh! Pinocchio's nose is getting longer!\nलंबा और छोटा — Long and short; tell the truth.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#Pinocchio #TellTheTruth #HindiForKids #KidsLearning #GoluAndDost"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-28T12:35:00.000Z",
+         "channelId": "6b03d7e48541f09ecb7188b5",
+         "text": ""
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-28T12:32:18.000Z",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": ""
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-28T12:30:00.000Z",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": "उदास होना ठीक है 🖍️ | It's Okay to Feel Sad — Feelings Story for Kids in Hindi & English | Golu & Dost\nGolu's crayon breaks and he feels sad. He tells Bunny “मैं उदास हूँ।” She asks “मेरी बारी? मैं गले लगाऊँ?”, waits for his yes, and they breathe together — now there are two crayons 🌞\nउदास Sad · गले लगाओ A hug · साँस लो Breathe in · किसी को बताओ Tell someone\nAsk your little one: who do you tell when you feel sad? 💛\nSend it to a parent of a toddler 📩\n👉 YouTube: https://www.youtube.com/@golu_dost1\n\n▶️ YouTube: https://youtube.com/@golu_dost1\n📸 Instagram: https://www.instagram.com/____golu__dost\n👍 Facebook: https://www.facebook.com/profile.php?id=61596727383088\n\n#FeelingsForKids #KidsLearning #KidsStories #ToddlerLearning #KidsVideos #HindiKahani #बच्चोंकीकहानी #HindiForKids #ParentingIndia #GoluAndDost #fbreels #facebookreels #creator #smallcreator"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-28T12:30:00.000Z",
+         "channelId": "6b03d7e48541f09ecb7188b5",
+         "text": "It's okay to feel sad — a feelings story for kids in Hindi & English 🖍️\nGolu's favourite crayon breaks… he feels sad and says it: “मैं उदास हूँ।” Bunny asks before she hugs, they breathe slowly together — and now there are TWO crayons 🌞\nYour child learns उदास Sad · गले लगाओ A hug · साँस लो Breathe in — and that it helps to tell someone.\nAsk your little one: who do you tell when you feel sad? 💛\nKnow a parent of a toddler? Send this to them 📩\nNew Golu cartoon every day — full episodes on YouTube (link in bio 👆)\n\n▶️ YouTube: https://youtube.com/@golu_dost1\n📸 Instagram: https://www.instagram.com/____golu__dost\n👍 Facebook: https://www.facebook.com/profile.php?id=61596727383088\nLink in bio 👆\n\n#FeelingsForKids #KidsStories #KidsLearning #ToddlerLearning #KidsVideos #HindiKahani #बच्चोंकीकहानी #HindiForKids #ParentingIndia #GoluAndDost #instareels #reelsinstagram #explorepage #creator #smallcreator"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-28T12:30:00.000Z",
+         "channelId": "6b03d8468541f09ecb7195b7",
+         "text": "अक्कड़ बक्कड़ बम्बे बो — बच्चों की कविता हिंदी और इंग्लिश में! Akkad Bakkad Bambe Bo, a Hindi rhyme for kids with Golu.\nएक झूला, चार दोस्त… किसकी बारी? One swing, four friends — whose turn is it? Hindi rhymes for kids, nursery rhymes Hindi, 80 90 100 in Hindi.\n\nअक्कड़ बक्कड़ बम्बे बो, अस्सी नब्बे पूरे सौ, सौ में लगा धागा, चोर निकल के भागा!\nअस्सी — Eighty · नब्बे — Ninety · सौ — One hundred\nसबकी बारी आएगी — Everyone gets a turn! 🧶\nगोलू की कविता #10 · Golu's Rhymes — traditional rhyme with our own music. नए वीडियो रोज़ — A new cartoon every day.\nHindi Rhymes for Kids playlist: https://www.youtube.com/playlist?list=PLU_6cS2QtwHs\n\n▶️ YouTube: https://youtube.com/@golu_dost1\n📸 Instagram: https://www.instagram.com/____golu__dost\n👍 Facebook: https://www.facebook.com/profile.php?id=61596727383088\n\n#HindiRhymes #KidsLearning #shorts #youtubeshorts #AkkadBakkad #बच्चोंकीकविता #HindiForKids #NurseryRhymes #ToddlerLearning #KidsSongs #GoluAndDost #creator #smallcreator"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-28T09:31:34.000Z",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": ""
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-28T09:30:00.000Z",
+         "channelId": "6b03d7e48541f09ecb7188b5",
+         "text": "⛄ अरे! स्नोमैन को ठंड लगी!\nOh no! The snowman feels cold!\nबड़ा, मझोला, छोटा — Big, medium, small and sharing.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\nSound: \"Jingle_2.wav\" by deleted_user_877451 (BY 3.0) https://freesound.org/people/deleted_user_877451/sounds/74882\nSound: \"Slide Whistle, Descending, B (H4n).wav\" by InspectorJ (CC BY 4.0, trimmed) https://freesound.org/people/InspectorJ/sounds/410803\n\n#Snowman #Sharing #HindiForKids #KidsLearning #GoluAndDost"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-28T09:30:00.000Z",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": "⛄ अरे! स्नोमैन को ठंड लगी!\nOh no! The snowman feels cold!\nबड़ा, मझोला, छोटा — Big, medium, small and sharing.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\nSound: \"Jingle_2.wav\" by deleted_user_877451 (BY 3.0) https://freesound.org/people/deleted_user_877451/sounds/74882\nSound: \"Slide Whistle, Descending, B (H4n).wav\" by InspectorJ (CC BY 4.0, trimmed) https://freesound.org/people/InspectorJ/sounds/410803\n\n#Snowman #Sharing #HindiForKids #KidsLearning #GoluAndDost"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-28T05:35:00.000Z",
+         "channelId": "6b03d7e48541f09ecb7188b5",
+         "text": ""
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-28T05:31:16.000Z",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": ""
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-28T05:30:00.000Z",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": "दो चिड़िया कविता 🐦 | Two Little Dicky Birds — Rhyme for Kids in Hindi & English | Golu & Dost\nIt's Monday! Two little birds fly away and come back — but the yellow bird stays away. Bunny asks “मेरी बारी?”, waits, calls softly — and it comes back 🌼\nचिड़िया Bird · उड़ जाओ Fly away · वापस आओ Come back · “Two little dicky birds sitting on a wall!”\nDo the finger play with your little one 🙌\nSend it to a parent of a toddler 📩\n👉 YouTube: https://www.youtube.com/@golu_dost1\n\n▶️ YouTube: https://youtube.com/@golu_dost1\n📸 Instagram: https://www.instagram.com/____golu__dost\n👍 Facebook: https://www.facebook.com/profile.php?id=61596727383088\n\n#TwoLittleDickyBirds #KidsLearning #HindiRhymes #ToddlerLearning #KidsVideos #NurseryRhymes #बच्चोंकीकविता #HindiForKids #KidsSongs #ParentingIndia #GoluAndDost #fbreels #facebookreels #creator #smallcreator"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-27T14:03:27.000Z",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": ""
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-27T14:00:00.000Z",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": "🦢 सबसे अलग? तो क्या हुआ! आओ, दोस्त बनें!\nDifferent from everyone? So what! Let's be friends!\nदया और माफ़ी — Kindness and saying sorry.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#Kindness #DucklingStory #HindiForKids #KidsLearning #GoluAndDost"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-27T14:00:00.000Z",
+         "channelId": "6b03d7e48541f09ecb7188b5",
+         "text": "🦢 सबसे अलग? तो क्या हुआ! आओ, दोस्त बनें!\nDifferent from everyone? So what! Let's be friends!\nदया और माफ़ी — Kindness and saying sorry.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#Kindness #DucklingStory #HindiForKids #KidsLearning #GoluAndDost"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-27T12:35:00.000Z",
+         "channelId": "6b03d7e48541f09ecb7188b5",
+         "text": ""
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-27T12:31:32.000Z",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": ""
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-27T12:30:00.000Z",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": "कौन-सी गाड़ी? 🚲 | Guess the Vehicle — Riddle for Kids in Hindi & English | Golu & Dost\nA bell, a horn, a whirr… which vehicle is hiding behind the haystack? Bunny waits for her turn, listens first — and guesses right! 🛵🚁\nसाइकिल Cycle · स्कूटर Scooter · हेलीकॉप्टर Helicopter · “पहले सुनो, फिर बताओ! — Listen first, then guess!”\nPause at “बताओ!” and let your child answer first 🙌\nSend it to a parent of a toddler 📩\n👉 YouTube: https://www.youtube.com/@golu_dost1\n\n▶️ YouTube: https://youtube.com/@golu_dost1\n📸 Instagram: https://www.instagram.com/____golu__dost\n👍 Facebook: https://www.facebook.com/profile.php?id=61596727383088\n\n#VehiclesForKids #KidsQuiz #KidsLearning #HindiRhymes #ToddlerLearning #KidsVideos #NurseryRhymes #बच्चोंकीकविता #HindiForKids #KidsSongs #ParentingIndia #GoluAndDost #fbreels #facebookreels #creator #smallcreator"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-27T12:30:00.000Z",
+         "channelId": "6b03d7e48541f09ecb7188b5",
+         "text": "Guess the vehicle! Vehicle riddle for kids in Hindi & English 🚲🛵🚁\nट्रिंग-ट्रिंग! पीं-पीं! घर्र-घर्र! Something is hiding behind the haystack… Bunny asks “मेरी बारी?”, waits, listens first — and gets it right!\nYour child learns साइकिल Cycle · स्कूटर Scooter · हेलीकॉप्टर Helicopter + पहिये Wheels · घंटी Bell · पंखे Blades.\nPause at “बताओ!” and let your little one guess first 🙌\nKnow a parent of a toddler? Send this to them 📩\nNew Golu cartoon every day — full episodes on YouTube (link in bio 👆)\n\n▶️ YouTube: https://youtube.com/@golu_dost1\n📸 Instagram: https://www.instagram.com/____golu__dost\n👍 Facebook: https://www.facebook.com/profile.php?id=61596727383088\nLink in bio 👆\n\n#VehiclesForKids #KidsQuiz #KidsLearning #HindiRhymes #ToddlerLearning #KidsVideos #NurseryRhymes #बच्चोंकीकविता #HindiForKids #KidsSongs #ParentingIndia #GoluAndDost #instareels #reelsinstagram #explorepage #creator #smallcreator"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-27T09:31:38.000Z",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": ""
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-27T09:30:00.000Z",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": "🧣 सर्दी आई! स्वेटर, टोपी, मोज़े पहनो!\nWinter is here! Sweater, cap and socks on!\nस्वेटर, टोपी, मोज़े — Warm clothes song.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#WinterSong #HindiRhymes #HindiForKids #KidsLearning #GoluAndDost"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-27T09:30:00.000Z",
+         "channelId": "6b03d7e48541f09ecb7188b5",
+         "text": "🧣 सर्दी आई! स्वेटर, टोपी, मोज़े पहनो!\nWinter is here! Sweater, cap and socks on!\nस्वेटर, टोपी, मोज़े — Warm clothes song.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#WinterSong #HindiRhymes #HindiForKids #KidsLearning #GoluAndDost"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-27T05:35:00.000Z",
+         "channelId": "6b03d7e48541f09ecb7188b5",
+         "text": ""
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-27T05:30:49.000Z",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": ""
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-27T05:30:00.000Z",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": "बारिश जाओ कविता 🌧️ | Rain Rain Go Away — Rhyme for Kids in Hindi & English | Golu & Dost\nIt rains, so Golu and friends sing to the sleepy cloud. Then thick fog rolls in! Bunny asks “मेरी बारी?”, waits, sings — and the sun comes out 🌈\nबारिश Rain · कोहरा Fog · धूप Sun · “Rain, rain, go away, come again another day!”\nSing it with your little one on a rainy or foggy morning 🙌\nSend it to a parent of a toddler 📩\n👉 YouTube: https://www.youtube.com/@golu_dost1\n\n▶️ YouTube: https://youtube.com/@golu_dost1\n📸 Instagram: https://www.instagram.com/____golu__dost\n👍 Facebook: https://www.facebook.com/profile.php?id=61596727383088\n\n#RainRainGoAway #KidsLearning #HindiRhymes #ToddlerLearning #KidsVideos #NurseryRhymes #बच्चोंकीकविता #HindiForKids #KidsSongs #ParentingIndia #GoluAndDost #fbreels #facebookreels #creator #smallcreator"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-27T05:30:00.000Z",
+         "channelId": "6b03d7e48541f09ecb7188b5",
+         "text": "Rain Rain Go Away rhyme for kids in Hindi & English 🌧️\nबारिश आई… Golu sings “बादल भैया, जाओ ना!” — then thick fog rolls in! Bunny waits for her turn, sings “कोहरा-कोहरा, जाओ ना!” and the sun comes out 🌈\nYour child learns बारिश Rain · कोहरा Fog · धूप Sun — and sings along: “Rain, rain, go away, come again another day!” 🙌\nPerfect for a rainy or foggy winter morning — sing it together.\nKnow a parent of a toddler? Send this to them 📩\nNew Golu cartoon every day — full episodes on YouTube (link in bio 👆)\n\n▶️ YouTube: https://youtube.com/@golu_dost1\n📸 Instagram: https://www.instagram.com/____golu__dost\n👍 Facebook: https://www.facebook.com/profile.php?id=61596727383088\nLink in bio 👆\n\n#RainRainGoAway #WeatherForKids #KidsLearning #HindiRhymes #ToddlerLearning #KidsVideos #NurseryRhymes #बच्चोंकीकविता #HindiForKids #KidsSongs #ParentingIndia #GoluAndDost #instareels #reelsinstagram #explorepage #creator #smallcreator"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-27T05:30:00.000Z",
+         "channelId": "6b03d8468541f09ecb7195b7",
+         "text": "गोलू का क्रिसमस, भाग 3 🎁 वाह! कितने सारे तोहफ़े! अब सांता दादा को भी तोहफ़ा!\nGolu's Christmas, Part 3: So many gifts! Now a gift for Santa Dada too!\nतोहफ़ा, धन्यवाद, मेरी क्रिसमस — Learn gift, thank you and Merry Christmas in Hindi & English.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n🖍️ आज की क्विज़ शीट · Today's quiz sheet: https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/quiz/golu-quiz-2026-12-25.pdf\n\n#MerryChristmas #ChristmasForKids #HindiForKids #KidsLearning #GoluAndDost #Shorts"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-26T14:03:30.000Z",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": ""
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-26T14:00:00.000Z",
+         "channelId": "6b03d7e48541f09ecb7188b5",
+         "text": "सांता के तोहफ़े 🎁 Count Santa's Gifts 1 to 10 for Kids in Hindi | Golu & Dost\n\nअपने बच्चे के साथ देखिए 🎶 Watch with your little one!\n\n▶️ YouTube: https://youtube.com/@golu_dost1\n📸 Instagram: https://www.instagram.com/____golu__dost\n👍 Facebook: https://www.facebook.com/profile.php?id=61596727383088\nLink in bio 👆\n\n#KidsLearning #HindiRhymes #ToddlerLearning #KidsVideos #HindiForKids #ParentingIndia #GoluAndDost"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-26T14:00:00.000Z",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": "सांता के तोहफ़े 🎁 Count Santa's Gifts 1 to 10 for Kids in Hindi | Golu & Dost\n\nअपने बच्चे के साथ देखिए 🎶 Watch with your little one!\n\n▶️ YouTube: https://youtube.com/@golu_dost1\n📸 Instagram: https://www.instagram.com/____golu__dost\n👍 Facebook: https://www.facebook.com/profile.php?id=61596727383088\n\n#KidsLearning #HindiRhymes #ToddlerLearning #KidsVideos #HindiForKids #ParentingIndia #GoluAndDost"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-26T12:35:00.000Z",
+         "channelId": "6b03d7e48541f09ecb7188b5",
+         "text": ""
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-26T12:31:24.000Z",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": ""
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-26T12:30:00.000Z",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": "धन्यवाद कहो 🧦 | Thank You Story for Kids in Hindi & English | Golu & Dost\nNani sent Golu a parcel — “बस… मोज़े?” Bunny turns a sock over: a little knitted Golu! Nani made them with love, so Golu says “धन्यवाद, नानी!” 💗\nWords: धन्यवाद (Thank you), आपका स्वागत है (You're welcome), मोज़े (Socks). तोहफ़ा मिले तो कहो — धन्यवाद! When you get a gift, say thank you!\nSend it to a parent of a toddler 📩\n👉 YouTube: https://www.youtube.com/@golu_dost1\n\n▶️ YouTube: https://youtube.com/@golu_dost1\n📸 Instagram: https://www.instagram.com/____golu__dost\n👍 Facebook: https://www.facebook.com/profile.php?id=61596727383088\n\n#MoralStory #KidsLearning #ThankYou #ToddlerLearning #KidsVideos #HindiKahani #बच्चोंकीकहानी #HindiForKids #GoodManners #ParentingIndia #GoluAndDost #fbreels #facebookreels #creator #smallcreator"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-26T12:30:00.000Z",
+         "channelId": "6b03d7e48541f09ecb7188b5",
+         "text": "Thank you story for kids in Hindi & English 🧦 धन्यवाद कहो!\nNani's parcel… “just socks?” 🙁 Then Bunny spots a little knitted elephant on them — Nani made them with love 💗 Golu says “धन्यवाद, नानी! Thank you!” and his toes get warm and cosy.\nYour child learns धन्यवाद Thank you · आपका स्वागत है You're welcome — and that every gift deserves a thank-you.\nAsk your little one: who will you thank today? 💬\nKnow a parent of a toddler? Send this to them 📩\nNew Golu cartoon every day — full episodes on YouTube (link in bio 👆)\n\n▶️ YouTube: https://youtube.com/@golu_dost1\n📸 Instagram: https://www.instagram.com/____golu__dost\n👍 Facebook: https://www.facebook.com/profile.php?id=61596727383088\nLink in bio 👆\n\n#MoralStory #ThankYou #KidsLearning #ToddlerLearning #HindiForKids #HindiKahani #GoodManners #बच्चोंकीकहानी #KidsVideos #ParentingIndia #GoluAndDost #instareels #reelsinstagram #explorepage #creator #smallcreator"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-26T09:31:03.000Z",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": ""
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-26T09:30:00.000Z",
+         "channelId": "6b03d7e48541f09ecb7188b5",
+         "text": "खोया रेनडियर 🦌 The Lost Reindeer for Kids in Hindi | Golu & Dost\n\nअपने बच्चे के साथ देखिए 🎶 Watch with your little one!\n\n▶️ YouTube: https://youtube.com/@golu_dost1\n📸 Instagram: https://www.instagram.com/____golu__dost\n👍 Facebook: https://www.facebook.com/profile.php?id=61596727383088\nLink in bio 👆\n\n#KidsLearning #HindiRhymes #ToddlerLearning #KidsVideos #HindiForKids #ParentingIndia #GoluAndDost"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-26T09:30:00.000Z",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": "खोया रेनडियर 🦌 The Lost Reindeer for Kids in Hindi | Golu & Dost\n\nअपने बच्चे के साथ देखिए 🎶 Watch with your little one!\n\n▶️ YouTube: https://youtube.com/@golu_dost1\n📸 Instagram: https://www.instagram.com/____golu__dost\n👍 Facebook: https://www.facebook.com/profile.php?id=61596727383088\n\n#KidsLearning #HindiRhymes #ToddlerLearning #KidsVideos #HindiForKids #ParentingIndia #GoluAndDost"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-26T05:35:00.000Z",
+         "channelId": "6b03d7e48541f09ecb7188b5",
+         "text": ""
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-26T05:30:41.000Z",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": ""
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-26T05:30:00.000Z",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": "पानी पियो 💧 | Drink Water — Good Habits for Kids in Hindi & English | Golu & Dost\nBunny drinks too fast and gets hiccups! Golu shows how: sit down and sip slowly. Bunny asks “मेरी बारी?”, waits, sits and sips — hiccups gone!\nपानी Water · प्यास Thirsty · धीरे-धीरे Slowly · बैठो Sit · ठंड में भी पानी पियो! Drink water in winter too!\nPlay it before snack time and let your little one sip along 🙌\nSend it to a parent of a toddler 📩\n👉 YouTube: https://www.youtube.com/@golu_dost1\n\n▶️ YouTube: https://youtube.com/@golu_dost1\n📸 Instagram: https://www.instagram.com/____golu__dost\n👍 Facebook: https://www.facebook.com/profile.php?id=61596727383088\n\n#GoodHabits #DrinkWater #KidsLearning #HindiRhymes #ToddlerLearning #KidsVideos #NurseryRhymes #बच्चोंकीकविता #HindiForKids #ParentingIndia #GoluAndDost #fbreels #facebookreels #creator #smallcreator"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-26T05:30:00.000Z",
+         "channelId": "6b03d7e48541f09ecb7188b5",
+         "text": "Drink water habit for kids in Hindi & English 💧\nपानी पियो! Bunny gulps too fast — हिक! हिक! — so Golu shows the way: बैठकर, धीरे-धीरे, घूँट-घूँट.\nYour child learns पानी Water · प्यास Thirsty · धीरे-धीरे Slowly · बैठो Sit — and “ठंड में भी पानी पियो! / Drink water in winter too!” 🙌\nPlay it before snack time and let your little one sip along.\nKnow a parent of a toddler? Send this to them 📩\nNew Golu cartoon every day — full episodes on YouTube (link in bio 👆)\n\n▶️ YouTube: https://youtube.com/@golu_dost1\n📸 Instagram: https://www.instagram.com/____golu__dost\n👍 Facebook: https://www.facebook.com/profile.php?id=61596727383088\nLink in bio 👆\n\n#GoodHabits #DrinkWater #पानीपियो #KidsLearning #HindiRhymes #ToddlerLearning #KidsVideos #NurseryRhymes #बच्चोंकीकविता #HindiForKids #KidsSongs #ParentingIndia #GoluAndDost #instareels #reelsinstagram #explorepage #creator #smallcreator"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-26T05:30:00.000Z",
+         "channelId": "6b03d8468541f09ecb7195b7",
+         "text": "गोलू का क्रिसमस, भाग 2 🦌 छोटू, कहाँ हो? तीसरा हिरन खो गया!\nGolu's Christmas, Part 2: Chhotu, where are you? The third reindeer is lost!\nहिरन, बर्फ़, ढूँढो; गिनती 1 से 3 — Learn reindeer, snow and find, and count 1 to 3, in Hindi & English.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n🖍️ आज की क्विज़ शीट · Today's quiz sheet: https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/quiz/golu-quiz-2026-12-25.pdf\n\n#MerryChristmas #ChristmasForKids #HindiForKids #KidsLearning #GoluAndDost #Shorts"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-25T14:05:00.000Z",
+         "channelId": "6b03d7e48541f09ecb7188b5",
+         "text": ""
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-25T14:04:45.000Z",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": ""
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-25T14:00:00.000Z",
+         "channelId": "6b03d7e48541f09ecb7188b5",
+         "text": "गोलू का क्रिसमस, भाग 3 🎁 वाह! कितने सारे तोहफ़े! अब सांता दादा को भी तोहफ़ा!\nGolu's Christmas, Part 3: So many gifts! Now a gift for Santa Dada too!\nतोहफ़ा, धन्यवाद, मेरी क्रिसमस — Learn gift, thank you and Merry Christmas in Hindi & English.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#MerryChristmas #ChristmasForKids #HindiForKids #KidsLearning #GoluAndDost"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-25T14:00:00.000Z",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": "गोलू का क्रिसमस, भाग 3 🎁 वाह! कितने सारे तोहफ़े! अब सांता दादा को भी तोहफ़ा!\nGolu's Christmas, Part 3: So many gifts! Now a gift for Santa Dada too!\nतोहफ़ा, धन्यवाद, मेरी क्रिसमस — Learn gift, thank you and Merry Christmas in Hindi & English.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n🖍️ आज की क्विज़ शीट · Today's quiz sheet: https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/quiz/golu-quiz-2026-12-25.pdf\n👉 YouTube: https://www.youtube.com/@youtubesbasu\n\n#MerryChristmas #ChristmasForKids #HindiForKids #KidsLearning #GoluAndDost"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-25T12:35:00.000Z",
+         "channelId": "6b03d7e48541f09ecb7188b5",
+         "text": ""
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-25T12:32:05.000Z",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": ""
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-25T12:31:47.000Z",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": ""
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-25T12:30:00.000Z",
+         "channelId": "6b03d7e48541f09ecb7188b5",
+         "text": "गोलू का क्रिसमस, भाग 2 🦌 छोटू, कहाँ हो? तीसरा हिरन खो गया!\nGolu's Christmas, Part 2: Chhotu, where are you? The third reindeer is lost!\nहिरन, बर्फ़, ढूँढो; गिनती 1 से 3 — Learn reindeer, snow and find, and count 1 to 3, in Hindi & English.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n\n#MerryChristmas #ChristmasForKids #HindiForKids #KidsLearning #GoluAndDost"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-25T12:30:00.000Z",
+         "channelId": "6b03d7e48541f09ecb7188b5",
+         "text": "Hot or cold? 🥛🍦 A riddle for kids in Hindi & English\nगरम या ठंडा? Golu looks for the clue: भाप उठे तो गरम, बर्फ़ हो तो ठंडा!\nYour child learns गरम Hot · ठंडा Cold · भाप Steam · बर्फ़ Ice — and the safety rule “छूना नहीं, बड़ों से पूछो! / Don't touch — ask a grown-up!” 🙌\nPause at every “तुम बताओ!” and let your little one shout the answer.\nKnow a parent of a toddler? Send this to them 📩\nNew Golu cartoon every day — full episodes on YouTube (link in bio 👆)\n\n▶️ YouTube: https://youtube.com/@golu_dost1\n📸 Instagram: https://www.instagram.com/____golu__dost\n👍 Facebook: https://www.facebook.com/profile.php?id=61596727383088\nLink in bio 👆\n\n#HotAndCold #KidsQuiz #पहेली #KidsLearning #HindiRhymes #ToddlerLearning #KidsVideos #NurseryRhymes #बच्चोंकीकविता #HindiForKids #KidsSongs #ParentingIndia #GoluAndDost #instareels #reelsinstagram #explorepage #creator #smallcreator"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-25T12:30:00.000Z",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": "गरम या ठंडा? 🥛 | Hot or Cold? — Riddle for Kids in Hindi & English | Golu & Dost\nMilk, ice cream, roti, water with ice… look for the clue and tell Golu: hot or cold? Steam means hot, ice means cold! Bunny asks “मेरी बारी?” and reads the steam herself.\nगरम Hot · ठंडा Cold · भाप Steam · बर्फ़ Ice · छूना नहीं, बड़ों से पूछो! Don't touch — ask a grown-up!\nPause at every “तुम बताओ!” and let your little one answer 🙌\nSend it to a parent of a toddler 📩\n👉 YouTube: https://www.youtube.com/@golu_dost1\n\n▶️ YouTube: https://youtube.com/@golu_dost1\n📸 Instagram: https://www.instagram.com/____golu__dost\n👍 Facebook: https://www.facebook.com/profile.php?id=61596727383088\n\n#HotAndCold #KidsQuiz #KidsLearning #HindiRhymes #ToddlerLearning #KidsVideos #NurseryRhymes #बच्चोंकीकविता #HindiForKids #ParentingIndia #GoluAndDost #fbreels #facebookreels #creator #smallcreator"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-25T12:30:00.000Z",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": "गोलू का क्रिसमस, भाग 2 🦌 छोटू, कहाँ हो? तीसरा हिरन खो गया!\nGolu's Christmas, Part 2: Chhotu, where are you? The third reindeer is lost!\nहिरन, बर्फ़, ढूँढो; गिनती 1 से 3 — Learn reindeer, snow and find, and count 1 to 3, in Hindi & English.\nअपने बच्चे के साथ देखिए 👶 Watch with your little one!\n\nनई गोलू कार्टून हर दिन · A new Golu cartoon every day\n🖍️ आज की क्विज़ शीट · Today's quiz sheet: https://raw.githubusercontent.com/suhesnabasu/golu-dost/media/quiz/golu-quiz-2026-12-25.pdf\n👉 YouTube: https://www.youtube.com/@youtubesbasu\n\n#MerryChristmas #ChristmasForKids #HindiForKids #KidsLearning #GoluAndDost"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-25T11:00:00.000Z",
+         "channelId": "6b03d7e48541f09ecb7188b5",
+         "text": "पहला अक्षर कौन सा? Hindi First Letter 🖨️ Free worksheet\n\nकुत्ता, बिल्ली, चींटी… हर नाम किस हिंदी अक्षर से शुरू होता है? सही अक्षर पर गोला लगाओ! ✏️\nCircle the Hindi letter each word starts with — a fun varnamala (क ख ग) practice for toddlers & preschoolers.\n\nSave करें और print करके बच्चे के साथ खेलिए / Save & print for your little one 🖨️\nजवाब Comment में! Answers in the comments 👇\n\nhttps://www.youtube.com/@golu_dost1\n\n▶️ YouTube: https://youtube.com/@golu_dost1\n📸 Instagram: https://www.instagram.com/____golu__dost\n👍 Facebook: https://www.facebook.com/profile.php?id=61596727383088\nLink in bio 👆\n\n#KidsLearning #HindiRhymes #ToddlerLearning #KidsVideos #NurseryRhymes #बच्चोंकीकविता #HindiForKids #KidsSongs #ParentingIndia #GoluAndDost #instareels #reelsinstagram #explorepage #creator #smallcreator #views #viralreelschallenge #viral #viralreels #views1m #viralreelsシ #viralpost #1m #1MillionChallenge #1millionfollowers #KidsWorksheet #PreschoolActivities #Varnamala"
+        }
+       },
+       {
+        "node": {
+         "dueAt": "2026-12-25T11:00:00.000Z",
+         "channelId": "6b03d8178541f09ecb718f64",
+         "text": "पहला अक्षर कौन सा? Hindi First Letter 🖨️ Free worksheet\n\nकुत्ता, बिल्ली, चींटी… हर नाम किस हिंदी अक्षर से शुरू होता है? सही अक्षर पर गोला लगाओ! ✏️\nCircle the Hindi letter each word starts with — a fun varnamala (क ख ग) practice for toddlers & preschoolers.\n\nSave करें और print करके बच्चे के साथ खेलिए / Save & print for your little one 🖨️\nजवाब Comment में! Answers in the comments 👇\n\nhttps://www.youtube.com/@golu_dost1\n\n▶️ YouTube: https://youtube.com/@golu_dost1\n📸 Instagram: https://www.instagram.com/____golu__dost\n👍 Facebook: https://www.facebook.com/profile.php?id=61596727383088\n\n#KidsWorksheet #HindiForKids #ToddlerLearning #PreschoolActivities #Varnamala #KidsLearning #बच्चोंकीकविता #ParentingIndia #GoluAndDost #fbreels #facebookreels #creator #smallcreator #views #viralreelschallenge #viral #viralreelsfacebook #viralreels #views1m #viralreelsシ #viralpost #1m #1MillionChallenge #1millionfollowers"
+        }
+       }
+      ]
+     }
+    }
+   }
+  ]
+ ]
+}
