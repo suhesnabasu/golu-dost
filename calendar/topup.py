@@ -93,6 +93,9 @@ def main():
             out["error"] = r
             return out
         recent += [e["node"] for e in r["data"]["posts"]["edges"]]
+        # The calendar's own posts never block each other (a worksheet can share a topic with a song).
+        own = {sig(p["channelId"], p["dueAt"], p.get("text")) for p in cal["posts"]}
+        recent = [n for n in recent if not n.get("dueAt") or sig(n["channelId"], n["dueAt"], n.get("text")) not in own]
 
     now = dt.datetime.now(dt.timezone.utc)
     todo = []
