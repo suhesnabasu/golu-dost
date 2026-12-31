@@ -1,28 +1,22 @@
 {
- "dry_run": false,
- "ran_at": "2026-12-31T16:34:30.978801+00:00",
+ "dry_run": true,
+ "ran_at": "2026-12-31T18:27:56.612465+00:00",
  "deleted": [],
  "scheduled_before": {
-  "Facebook": 8,
   "Instagram": 8,
+  "Facebook": 8,
   "YouTube": 1
  },
- "duplicates_skipped": [
-  {
-   "channel": "Facebook",
-   "dueAt": "2027-01-01T14:00:00.000Z",
-   "video": "dec24_baarah-mahine.mp4"
-  }
- ],
- "missing_future": 260,
+ "duplicates_skipped": [],
+ "missing_future": 261,
  "created": [],
  "refused": [],
  "scheduled_after": {
-  "Facebook": 8,
   "Instagram": 8,
+  "Facebook": 8,
   "YouTube": 1
  },
- "still_waiting": 260,
+ "still_waiting": 261,
  "next_waiting": [
   {
    "channel": "Instagram",
@@ -31,6 +25,11 @@
   },
   {
    "channel": "Instagram",
+   "dueAt": "2027-01-01T14:00:00.000Z",
+   "video": "dec24_baarah-mahine.mp4"
+  },
+  {
+   "channel": "Facebook",
    "dueAt": "2027-01-01T14:00:00.000Z",
    "video": "dec24_baarah-mahine.mp4"
   },
@@ -46,11 +45,6 @@
   },
   {
    "channel": "Instagram",
-   "dueAt": "2027-01-02T09:30:00.000Z",
-   "video": "story_khilone-wapas.mp4"
-  },
-  {
-   "channel": "Facebook",
    "dueAt": "2027-01-02T09:30:00.000Z",
    "video": "story_khilone-wapas.mp4"
   }
