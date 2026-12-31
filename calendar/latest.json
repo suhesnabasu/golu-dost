@@ -1,6 +1,6 @@
 {
  "dry_run": false,
- "ran_at": "2026-12-31T08:05:01.320170+00:00",
+ "ran_at": "2026-12-31T11:14:29.401851+00:00",
  "deleted": [
   {
    "id": "6b20ce2f08e878e28e7542b8",
@@ -15,8 +15,8 @@
   }
  ],
  "scheduled_before": {
-  "Instagram": 8,
-  "Facebook": 7,
+  "Facebook": 8,
+  "Instagram": 9,
   "YouTube": 6
  },
  "duplicates_skipped": [
@@ -26,15 +26,8 @@
    "video": "dec24_baarah-mahine.mp4"
   }
  ],
- "missing_future": 336,
- "created": [
-  {
-   "channel": "Facebook",
-   "dueAt": "2027-01-02T04:30:00.000Z",
-   "video": "story_baadal-garje.mp4",
-   "id": "6b360cb65871fb99d5be4113"
-  }
- ],
+ "missing_future": 335,
+ "created": [],
  "refused": [
   {
    "channel": "YouTube",
@@ -50,8 +43,8 @@
   }
  ],
  "scheduled_after": {
-  "Instagram": 8,
   "Facebook": 8,
+  "Instagram": 9,
   "YouTube": 10
  },
  "still_waiting": 335,
