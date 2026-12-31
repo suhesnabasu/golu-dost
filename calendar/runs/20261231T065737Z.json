@@ -1,0 +1,102 @@
+{
+ "dry_run": false,
+ "ran_at": "2026-12-31T06:57:30.684240+00:00",
+ "deleted": [
+  {
+   "id": "6b20ce2f08e878e28e7542b8",
+   "resp": {
+    "data": {
+     "deletePost": {
+      "__typename": "VoidMutationError",
+      "message": "Post not found"
+     }
+    }
+   }
+  }
+ ],
+ "scheduled_before": {
+  "Facebook": 7,
+  "YouTube": 7,
+  "Instagram": 6
+ },
+ "duplicates_skipped": [
+  {
+   "channel": "Instagram",
+   "dueAt": "2026-12-31T07:30:00.000Z",
+   "video": "dec24_ulti-ginti.mp4"
+  }
+ ],
+ "missing_future": 340,
+ "created": [
+  {
+   "channel": "Instagram",
+   "dueAt": "2027-01-01T07:30:00.000Z",
+   "video": "story_baya-ka-ghonsla.mp4",
+   "id": "6b35fcdd5871fb99d5b7db46"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2027-01-01T09:30:00.000Z",
+   "video": "dec24_naya-saal-aaya.mp4",
+   "id": "6b35fce01ce30ac4b7544eee"
+  },
+  {
+   "channel": "Facebook",
+   "dueAt": "2027-01-01T11:30:00.000Z",
+   "video": "golu-worksheet-2027-01-01.jpg",
+   "id": "6b35fce0066df54c82ecc443"
+  }
+ ],
+ "refused": [
+  {
+   "channel": "YouTube",
+   "dueAt": "2027-01-07T07:30:00.000Z",
+   "video": "short_sabziyan.mp4",
+   "resp": {
+    "data": {
+     "createPost": {
+      "message": "Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
+     }
+    }
+   }
+  }
+ ],
+ "scheduled_after": {
+  "Facebook": 8,
+  "YouTube": 10,
+  "Instagram": 8
+ },
+ "still_waiting": 337,
+ "next_waiting": [
+  {
+   "channel": "Instagram",
+   "dueAt": "2027-01-01T11:30:00.000Z",
+   "video": "golu-worksheet-2027-01-01.jpg"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2027-01-01T14:00:00.000Z",
+   "video": "dec24_baarah-mahine.mp4"
+  },
+  {
+   "channel": "Facebook",
+   "dueAt": "2027-01-01T14:00:00.000Z",
+   "video": "dec24_baarah-mahine.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2027-01-02T04:30:00.000Z",
+   "video": "story_baadal-garje.mp4"
+  },
+  {
+   "channel": "Facebook",
+   "dueAt": "2027-01-02T04:30:00.000Z",
+   "video": "story_baadal-garje.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2027-01-02T07:30:00.000Z",
+   "video": "short_golu-ke-phal.mp4"
+  }
+ ]
+}

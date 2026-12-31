@@ -1,6 +1,6 @@
 {
  "dry_run": false,
- "ran_at": "2026-12-31T03:50:02.789214+00:00",
+ "ran_at": "2026-12-31T06:57:30.684240+00:00",
  "deleted": [
   {
    "id": "6b20ce2f08e878e28e7542b8",
@@ -15,9 +15,9 @@
   }
  ],
  "scheduled_before": {
-  "Facebook": 8,
-  "Instagram": 8,
-  "YouTube": 7
+  "Facebook": 7,
+  "YouTube": 7,
+  "Instagram": 6
  },
  "duplicates_skipped": [
   {
@@ -27,7 +27,26 @@
   }
  ],
  "missing_future": 340,
- "created": [],
+ "created": [
+  {
+   "channel": "Instagram",
+   "dueAt": "2027-01-01T07:30:00.000Z",
+   "video": "story_baya-ka-ghonsla.mp4",
+   "id": "6b35fcdd5871fb99d5b7db46"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2027-01-01T09:30:00.000Z",
+   "video": "dec24_naya-saal-aaya.mp4",
+   "id": "6b35fce01ce30ac4b7544eee"
+  },
+  {
+   "channel": "Facebook",
+   "dueAt": "2027-01-01T11:30:00.000Z",
+   "video": "golu-worksheet-2027-01-01.jpg",
+   "id": "6b35fce0066df54c82ecc443"
+  }
+ ],
  "refused": [
   {
    "channel": "YouTube",
@@ -44,28 +63,13 @@
  ],
  "scheduled_after": {
   "Facebook": 8,
-  "Instagram": 8,
-  "YouTube": 10
+  "YouTube": 10,
+  "Instagram": 8
  },
- "still_waiting": 340,
+ "still_waiting": 337,
  "next_waiting": [
   {
    "channel": "Instagram",
-   "dueAt": "2027-01-01T07:30:00.000Z",
-   "video": "story_baya-ka-ghonsla.mp4"
-  },
-  {
-   "channel": "Instagram",
-   "dueAt": "2027-01-01T09:30:00.000Z",
-   "video": "dec24_naya-saal-aaya.mp4"
-  },
-  {
-   "channel": "Instagram",
-   "dueAt": "2027-01-01T11:30:00.000Z",
-   "video": "golu-worksheet-2027-01-01.jpg"
-  },
-  {
-   "channel": "Facebook",
    "dueAt": "2027-01-01T11:30:00.000Z",
    "video": "golu-worksheet-2027-01-01.jpg"
   },
@@ -78,6 +82,21 @@
    "channel": "Facebook",
    "dueAt": "2027-01-01T14:00:00.000Z",
    "video": "dec24_baarah-mahine.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2027-01-02T04:30:00.000Z",
+   "video": "story_baadal-garje.mp4"
+  },
+  {
+   "channel": "Facebook",
+   "dueAt": "2027-01-02T04:30:00.000Z",
+   "video": "story_baadal-garje.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2027-01-02T07:30:00.000Z",
+   "video": "short_golu-ke-phal.mp4"
   }
  ]
 }
