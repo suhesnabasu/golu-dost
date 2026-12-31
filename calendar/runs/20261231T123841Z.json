@@ -1,0 +1,76 @@
+{
+ "dry_run": true,
+ "ran_at": "2026-12-31T12:38:37.395097+00:00",
+ "deleted": [
+  {
+   "id": "6b20ce2f08e878e28e7542b8",
+   "dry_run": true
+  }
+ ],
+ "scheduled_before": {
+  "Instagram": 8,
+  "Facebook": 8,
+  "YouTube": 6
+ },
+ "duplicates_skipped": [
+  {
+   "channel": "Facebook",
+   "dueAt": "2027-01-01T14:00:00.000Z",
+   "video": "dec24_baarah-mahine.mp4"
+  }
+ ],
+ "missing_future": 287,
+ "created": [
+  {
+   "channel": "YouTube",
+   "dueAt": "2027-01-07T07:30:00.000Z",
+   "video": "short_sabziyan.mp4",
+   "dry_run": true
+  },
+  {
+   "channel": "YouTube",
+   "dueAt": "2027-01-08T04:30:00.000Z",
+   "video": "short_darwaze-mein-atka.mp4",
+   "dry_run": true
+  }
+ ],
+ "refused": [],
+ "scheduled_after": {
+  "Instagram": 8,
+  "Facebook": 8,
+  "YouTube": 8
+ },
+ "still_waiting": 285,
+ "next_waiting": [
+  {
+   "channel": "Instagram",
+   "dueAt": "2027-01-01T11:30:00.000Z",
+   "video": "golu-worksheet-2027-01-01.jpg"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2027-01-01T14:00:00.000Z",
+   "video": "dec24_baarah-mahine.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2027-01-02T04:30:00.000Z",
+   "video": "story_baadal-garje.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2027-01-02T07:30:00.000Z",
+   "video": "short_golu-ke-phal.mp4"
+  },
+  {
+   "channel": "Facebook",
+   "dueAt": "2027-01-02T07:30:00.000Z",
+   "video": "short_golu-ke-phal.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2027-01-02T09:30:00.000Z",
+   "video": "story_khilone-wapas.mp4"
+  }
+ ]
+}
