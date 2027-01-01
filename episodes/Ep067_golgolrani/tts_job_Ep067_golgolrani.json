@@ -1,0 +1,176 @@
+{
+ "engine": "fish",
+ "model": "s2.1-pro-free",
+ "lines": [
+  {
+   "id": "h1",
+   "text": "[cheerful, excited little child] गोल-गोल-गोल… हा-हा! चक्कर आ गया!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "m1",
+   "text": "[squeaky, playful, fast little voice] Round and round! Round and round!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "g1",
+   "text": "[cheerful, excited little child] नए साल का पहला खेल — गोल गोल रानी!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "v1_a",
+   "text": "[happy children cheering together] गोल गोल रानी, इत्ता इत्ता पानी!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "v1_b",
+   "text": "[happy children cheering together] गोल गोल रानी, इत्ता इत्ता पानी!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "q1",
+   "text": "[cheerful, excited little child] कितना पानी?",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "a1_a",
+   "text": "[happy children cheering together] पैरों तक — Feet!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "a1_b",
+   "text": "[happy children cheering together] पैरों तक — Feet!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "a2_a",
+   "text": "[happy children cheering together] घुटनों तक — Knees!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "a2_b",
+   "text": "[happy children cheering together] घुटनों तक — Knees!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "a3_a",
+   "text": "[happy children cheering together] कमर तक — Waist!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "a3_b",
+   "text": "[happy children cheering together] कमर तक — Waist!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "a4_a",
+   "text": "[happy children cheering together] कंधों तक — Shoulders!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "a4_b",
+   "text": "[happy children cheering together] कंधों तक — Shoulders!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "a5_a",
+   "text": "[happy children cheering together] सिर तक — Head!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "a5_b",
+   "text": "[happy children cheering together] सिर तक — Head!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "g3",
+   "text": "[cheerful, excited little child] पानी का फ़व्वारा! फ़ुर्र-फ़ुर्र!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "m2",
+   "text": "[squeaky, playful, fast little voice] Umbrella hat! Umbrella hat!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "g4",
+   "text": "[cheerful, excited little child] पौधों को पानी!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "e1_a",
+   "text": "[happy children cheering together] Round and round, little queen! How much water?",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "e1_b",
+   "text": "[happy children cheering together] Round and round, little queen! How much water?",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "e2_a",
+   "text": "[happy children cheering together] Up to my feet! Up to my knees!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "e2_b",
+   "text": "[happy children cheering together] Up to my feet! Up to my knees!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "e3_a",
+   "text": "[happy children cheering together] Up to my waist! Up to my shoulders!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "e3_b",
+   "text": "[happy children cheering together] Up to my waist! Up to my shoulders!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "e4_a",
+   "text": "[happy children cheering together] Up to my head! Hooray!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "e4_b",
+   "text": "[happy children cheering together] Up to my head! Hooray!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "g5",
+   "text": "[cheerful, excited little child] नया साल मुबारक!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k1_a",
+   "text": "[happy children cheering together] Happy New Year!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k1_b",
+   "text": "[happy children cheering together] Happy New Year!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "x1",
+   "text": "[cheerful, excited little child] अब तुम खेलो — पैर, घुटने, कमर, कंधे, सिर!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "x2",
+   "text": "[cheerful, excited little child] कल फिर मिलेंगे!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "x3_a",
+   "text": "[happy children cheering together] See you tomorrow!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "x3_b",
+   "text": "[happy children cheering together] See you tomorrow!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  }
+ ]
+}
