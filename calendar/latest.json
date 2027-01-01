@@ -1,34 +1,15 @@
 {
  "dry_run": false,
- "ran_at": "2027-01-01T03:50:12.504173+00:00",
+ "ran_at": "2027-01-01T03:55:02.519553+00:00",
  "deleted": [],
  "scheduled_before": {
-  "Facebook": 7,
-  "Instagram": 6,
+  "Facebook": 8,
+  "Instagram": 8,
   "YouTube": 1
  },
  "duplicates_skipped": [],
- "missing_future": 261,
- "created": [
-  {
-   "channel": "Instagram",
-   "dueAt": "2027-01-01T11:30:00.000Z",
-   "video": "golu-worksheet-2027-01-01.jpg",
-   "id": "6b37227885d68a419c00b1dd"
-  },
-  {
-   "channel": "Instagram",
-   "dueAt": "2027-01-01T14:00:00.000Z",
-   "video": "dec24_baarah-mahine.mp4",
-   "id": "6b37227a1ce30ac4b7d36570"
-  },
-  {
-   "channel": "Facebook",
-   "dueAt": "2027-01-01T14:00:00.000Z",
-   "video": "dec24_baarah-mahine.mp4",
-   "id": "6b37227a57624d7ef78abc7d"
-  }
- ],
+ "missing_future": 258,
+ "created": [],
  "refused": [],
  "scheduled_after": {
   "Facebook": 8,
