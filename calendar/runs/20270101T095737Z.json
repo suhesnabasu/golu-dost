@@ -1,0 +1,52 @@
+{
+ "dry_run": false,
+ "ran_at": "2027-01-01T09:57:36.883344+00:00",
+ "deleted": [],
+ "scheduled_before": {
+  "Instagram": 9,
+  "Facebook": 8,
+  "YouTube": 1
+ },
+ "duplicates_skipped": [],
+ "missing_future": 255,
+ "created": [],
+ "refused": [],
+ "scheduled_after": {
+  "Instagram": 9,
+  "Facebook": 8,
+  "YouTube": 1
+ },
+ "still_waiting": 255,
+ "next_waiting": [
+  {
+   "channel": "Instagram",
+   "dueAt": "2027-01-02T09:30:00.000Z",
+   "video": "story_khilone-wapas.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2027-01-02T11:30:00.000Z",
+   "video": "golu-worksheet-2027-01-02.jpg"
+  },
+  {
+   "channel": "Facebook",
+   "dueAt": "2027-01-02T11:30:00.000Z",
+   "video": "golu-worksheet-2027-01-02.jpg"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2027-01-02T14:00:00.000Z",
+   "video": "story_kahani-panchatantra-hans-kachhua.mp4"
+  },
+  {
+   "channel": "Facebook",
+   "dueAt": "2027-01-02T14:00:00.000Z",
+   "video": "story_haar-gaya-toh-kya.mp4"
+  },
+  {
+   "channel": "Facebook",
+   "dueAt": "2027-01-03T04:30:00.000Z",
+   "video": "story_badi-mooli.mp4"
+  }
+ ]
+}
