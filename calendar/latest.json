@@ -1,34 +1,15 @@
 {
  "dry_run": false,
- "ran_at": "2027-01-01T12:43:21.022202+00:00",
+ "ran_at": "2027-01-01T13:00:15.836578+00:00",
  "deleted": [],
  "scheduled_before": {
-  "Facebook": 6,
-  "Instagram": 7,
+  "Facebook": 8,
+  "Instagram": 8,
   "YouTube": 1
  },
  "duplicates_skipped": [],
- "missing_future": 255,
- "created": [
-  {
-   "channel": "Instagram",
-   "dueAt": "2027-01-02T09:30:00.000Z",
-   "video": "story_khilone-wapas.mp4",
-   "id": "6b379f6d5491fab35021de68"
-  },
-  {
-   "channel": "Facebook",
-   "dueAt": "2027-01-02T11:30:00.000Z",
-   "video": "golu-worksheet-2027-01-02.jpg",
-   "id": "6b379f6d5871fb99d5675be5"
-  },
-  {
-   "channel": "Facebook",
-   "dueAt": "2027-01-02T14:00:00.000Z",
-   "video": "story_haar-gaya-toh-kya.mp4",
-   "id": "6b379f6fbb0f54f22d6b4cdb"
-  }
- ],
+ "missing_future": 252,
+ "created": [],
  "refused": [],
  "scheduled_after": {
   "Facebook": 8,
