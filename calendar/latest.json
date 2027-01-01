@@ -1,28 +1,15 @@
 {
  "dry_run": false,
- "ran_at": "2027-01-01T16:08:42.112983+00:00",
+ "ran_at": "2027-01-01T19:12:24.617452+00:00",
  "deleted": [],
  "scheduled_before": {
-  "Instagram": 7,
-  "Facebook": 7,
+  "Instagram": 8,
+  "Facebook": 8,
   "YouTube": 1
  },
  "duplicates_skipped": [],
- "missing_future": 252,
- "created": [
-  {
-   "channel": "Instagram",
-   "dueAt": "2027-01-02T11:30:00.000Z",
-   "video": "golu-worksheet-2027-01-02.jpg",
-   "id": "6b37cf8d392b2fb2d3c600e4"
-  },
-  {
-   "channel": "Facebook",
-   "dueAt": "2027-01-03T04:30:00.000Z",
-   "video": "story_badi-mooli.mp4",
-   "id": "6b37cf8f57624d7ef7d2510e"
-  }
- ],
+ "missing_future": 250,
+ "created": [],
  "refused": [],
  "scheduled_after": {
   "Instagram": 8,
