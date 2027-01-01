@@ -87,8 +87,17 @@ jobs:
                   new = re.sub(r'(?<!\S)#(?!\d+(?:\s|$))(\S+)', tag, line)
                   out.append(re.sub(r' {2,}', ' ', new).strip() if new != line else line)
               return re.sub(r'\n{3,}', '\n\n', '\n'.join(out)).strip()
+          # January 2027: calendar.json already posts one worksheet a day at 5 PM, so the older Tuesday/Friday worksheet
+          # job (wsMMDD_x, pictures only) is held, not posted. Jobs due in any other month post as before.
+          def extra_worksheet(jid, job):
+              posts = job.get('posts', [])
+              return bool(re.match(r'ws(?:quiz)?\d{4}', jid) and posts and all(p.get('is_image') and str(p.get('dueAt', '')).startswith('2027-01') for p in posts))
           def do_buffer(jid, fid):
               job = json.loads(get(f'https://drive.google.com/uc?export=download&id={fid}'))
+              if extra_worksheet(jid, job):
+                  json.dump({'job': jid, 'held': 'extra worksheet: January 2027 has its own daily one', 'results': []}, open('/tmp/res.json', 'w'))
+                  push_files('buffer', [(f'buffer/{jid}/result.json', '/tmp/res.json')], f'buffer held {jid}')
+                  print('held extra worksheet', jid, flush=True); return
               hosted, res = {}, []
               for p in job.get('posts', []):
                   url = p.get('video_url')
