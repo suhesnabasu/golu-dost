@@ -1,0 +1,52 @@
+{
+ "dry_run": false,
+ "ran_at": "2027-01-01T20:57:27.097923+00:00",
+ "deleted": [],
+ "scheduled_before": {
+  "Instagram": 8,
+  "Facebook": 8,
+  "YouTube": 1
+ },
+ "duplicates_skipped": [],
+ "missing_future": 250,
+ "created": [],
+ "refused": [],
+ "scheduled_after": {
+  "Instagram": 8,
+  "Facebook": 8,
+  "YouTube": 1
+ },
+ "still_waiting": 250,
+ "next_waiting": [
+  {
+   "channel": "Instagram",
+   "dueAt": "2027-01-02T14:00:00.000Z",
+   "video": "story_kahani-panchatantra-hans-kachhua.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2027-01-03T07:30:00.000Z",
+   "video": "short_golu-ki-gaadiyan.mp4"
+  },
+  {
+   "channel": "Facebook",
+   "dueAt": "2027-01-03T07:30:00.000Z",
+   "video": "short_golu-ki-gaadiyan.mp4"
+  },
+  {
+   "channel": "Facebook",
+   "dueAt": "2027-01-03T09:30:00.000Z",
+   "video": "story_mele-mein-kiska-oont.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2027-01-03T11:30:00.000Z",
+   "video": "golu-worksheet-2027-01-03.jpg"
+  },
+  {
+   "channel": "Facebook",
+   "dueAt": "2027-01-03T11:30:00.000Z",
+   "video": "golu-worksheet-2027-01-03.jpg"
+  }
+ ]
+}
