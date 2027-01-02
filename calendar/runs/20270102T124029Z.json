@@ -1,0 +1,59 @@
+{
+ "dry_run": false,
+ "ran_at": "2027-01-02T12:40:27.619186+00:00",
+ "deleted": [],
+ "scheduled_before": {
+  "Instagram": 8,
+  "Facebook": 7,
+  "YouTube": 1
+ },
+ "duplicates_skipped": [],
+ "missing_future": 253,
+ "created": [
+  {
+   "channel": "Facebook",
+   "dueAt": "2027-01-03T14:00:00.000Z",
+   "video": "story_kahani-alice.mp4",
+   "id": "6b38f03d5871fb99d5fc9eff"
+  }
+ ],
+ "refused": [],
+ "scheduled_after": {
+  "Instagram": 8,
+  "Facebook": 8,
+  "YouTube": 1
+ },
+ "still_waiting": 252,
+ "next_waiting": [
+  {
+   "channel": "Facebook",
+   "dueAt": "2027-01-04T04:30:00.000Z",
+   "video": "story_billi-ke-gale-mein-ghanti.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2027-01-04T07:30:00.000Z",
+   "video": "short_golu-ki-bus.mp4"
+  },
+  {
+   "channel": "Facebook",
+   "dueAt": "2027-01-04T07:30:00.000Z",
+   "video": "short_golu-ki-bus.mp4"
+  },
+  {
+   "channel": "Facebook",
+   "dueAt": "2027-01-04T09:30:00.000Z",
+   "video": "story_nanha-mehmaan.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2027-01-04T11:30:00.000Z",
+   "video": "golu-worksheet-2027-01-04.jpg"
+  },
+  {
+   "channel": "Facebook",
+   "dueAt": "2027-01-04T11:30:00.000Z",
+   "video": "golu-worksheet-2027-01-04.jpg"
+  }
+ ]
+}
