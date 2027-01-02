@@ -1,0 +1,261 @@
+{
+ "engine": "fish",
+ "model": "s2.1-pro-free",
+ "lines": [
+  {
+   "id": "b0",
+   "text": "[sweet, soft, giggly little girl] नया कैलेंडर!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "m1",
+   "text": "[squeaky, playful, fast little voice] Paper hat! Paper hat!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "g1",
+   "text": "[cheerful, excited little child] [giggles] अरे बनी! चलो, महीने सीखें!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "g2",
+   "text": "[cheerful, excited little child] सात दिन का हफ़्ता… बारह महीने का साल!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k1_a",
+   "text": "[happy children cheering together] Twelve months!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k1_b",
+   "text": "[happy children cheering together] Twelve months!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "h1",
+   "text": "[cheerful, excited little child] जनवरी!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k1x_a",
+   "text": "[happy children cheering together] January!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k1x_b",
+   "text": "[happy children cheering together] January!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "h2",
+   "text": "[cheerful, excited little child] फ़रवरी!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k2x_a",
+   "text": "[happy children cheering together] February!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k2x_b",
+   "text": "[happy children cheering together] February!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "h3",
+   "text": "[cheerful, excited little child] मार्च!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k3x_a",
+   "text": "[happy children cheering together] March!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k3x_b",
+   "text": "[happy children cheering together] March!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "h4",
+   "text": "[cheerful, excited little child] अप्रैल!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k4x_a",
+   "text": "[happy children cheering together] April!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k4x_b",
+   "text": "[happy children cheering together] April!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "h5",
+   "text": "[cheerful, excited little child] मई!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k5x_a",
+   "text": "[happy children cheering together] May!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k5x_b",
+   "text": "[happy children cheering together] May!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "h6",
+   "text": "[cheerful, excited little child] जून!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k6x_a",
+   "text": "[happy children cheering together] June!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k6x_b",
+   "text": "[happy children cheering together] June!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "m2",
+   "text": "[squeaky, playful, fast little voice] June! June!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "h7",
+   "text": "[cheerful, excited little child] जुलाई!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k7x_a",
+   "text": "[happy children cheering together] July!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k7x_b",
+   "text": "[happy children cheering together] July!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "h8",
+   "text": "[cheerful, excited little child] अगस्त!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k8x_a",
+   "text": "[happy children cheering together] August!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k8x_b",
+   "text": "[happy children cheering together] August!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "h9",
+   "text": "[cheerful, excited little child] सितंबर!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k9x_a",
+   "text": "[happy children cheering together] September!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k9x_b",
+   "text": "[happy children cheering together] September!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "b1",
+   "text": "[sweet, soft, giggly little girl] मेरी बारी? मैं बोलूँ?",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "g3",
+   "text": "[cheerful, excited little child] हाँ, बनी!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "h10",
+   "text": "[sweet, soft, giggly little girl] अक्टूबर!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "k10x_a",
+   "text": "[happy children cheering together] October!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k10x_b",
+   "text": "[happy children cheering together] October!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "h11",
+   "text": "[sweet, soft, giggly little girl] नवंबर!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "k11x_a",
+   "text": "[happy children cheering together] November!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k11x_b",
+   "text": "[happy children cheering together] November!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "h12",
+   "text": "[sweet, soft, giggly little girl] दिसंबर!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "k12x_a",
+   "text": "[happy children cheering together] December!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k12x_b",
+   "text": "[happy children cheering together] December!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "h5b",
+   "text": "[cheerful, excited little child] मई… मई!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "g4",
+   "text": "[cheerful, excited little child] [laughs] शाबाश, बनी! बारह महीने — पूरे!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "r0",
+   "text": "[cheerful, excited little child] चलो फिर से!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "x1",
+   "text": "[cheerful, excited little child] कल फिर मिलेंगे!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k5_a",
+   "text": "[happy children cheering together] See you tomorrow!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k5_b",
+   "text": "[happy children cheering together] See you tomorrow!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  }
+ ]
+}

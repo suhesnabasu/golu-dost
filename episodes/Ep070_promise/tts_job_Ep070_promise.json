@@ -1,0 +1,151 @@
+{
+ "engine": "fish",
+ "model": "s2.1-pro-free",
+ "lines": [
+  {
+   "id": "g0",
+   "text": "[cheerful, excited little child] अरे! इतना बड़ा लड्डू!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "m1",
+   "text": "[squeaky, playful, fast little voice] Big laddoo! Big laddoo!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "g1",
+   "text": "[cheerful, excited little child] नानी का लड्डू? संभाल के रखूँ?",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "g2",
+   "text": "[cheerful, excited little child] ठीक है! पक्का वादा!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k1_a",
+   "text": "[happy children cheering together] Promise!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k1_b",
+   "text": "[happy children cheering together] Promise!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "g3",
+   "text": "[cheerful, excited little child] जल्दी आना, चुनमुन!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "g4",
+   "text": "[cheerful, excited little child] कितनी मीठी ख़ुशबू!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "g5",
+   "text": "[cheerful, excited little child] नहीं-नहीं, सूँड! वादा किया है!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "b1",
+   "text": "[sweet, soft, giggly little girl] लड्डू!… किसका है?",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "g6",
+   "text": "[cheerful, excited little child] चुनमुन का! मैंने वादा किया है!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "b2",
+   "text": "[sweet, soft, giggly little girl] मेरी बारी? मैं भी पहरा दूँ?",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "g7",
+   "text": "[cheerful, excited little child] हाँ, बनी! साथ में पहरा!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k4_a",
+   "text": "[happy children cheering together] Guard!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k4_b",
+   "text": "[happy children cheering together] Guard!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "m2",
+   "text": "[squeaky, playful, fast little voice] Yummy! Yummy!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "g8",
+   "text": "[cheerful, excited little child] ना-ना, मिठू!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "b3",
+   "text": "[sweet, soft, giggly little girl] ये चुनमुन का है!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "m3",
+   "text": "[squeaky, playful, fast little voice] Promise! Promise!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "g9",
+   "text": "[cheerful, excited little child] लो, चुनमुन! तुम्हारा लड्डू — पूरा!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "g11",
+   "text": "[cheerful, excited little child] वादा किया, तो निभाओ!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k2_a",
+   "text": "[happy children cheering together] Keep your promise!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k2_b",
+   "text": "[happy children cheering together] Keep your promise!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  },
+  {
+   "id": "g10",
+   "text": "[cheerful, excited little child] हमारे लिए भी? धन्यवाद, चुनमुन!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "m4",
+   "text": "[squeaky, playful, fast little voice] Laddoo hat! Laddoo hat!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "g12",
+   "text": "[cheerful, excited little child] तुमने किससे वादा किया है?",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "x1",
+   "text": "[cheerful, excited little child] कल फिर मिलेंगे!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k3_a",
+   "text": "[happy children cheering together] See you tomorrow!",
+   "voice": "60d36b3f3a804b8fb28583667c3e8b9a"
+  },
+  {
+   "id": "k3_b",
+   "text": "[happy children cheering together] See you tomorrow!",
+   "voice": "c65c55c4368a4df791fa40508c588a92"
+  }
+ ]
+}

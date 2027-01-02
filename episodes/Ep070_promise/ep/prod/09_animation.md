@@ -1,0 +1,7 @@
+# Ep70 – Stage 9 Animation & build
+- Built with src gen_episode.py (Python → one HyperFrames composition index.html, GSAP paused timeline, 1080×1920, 53.75 s), helpers_part.py, golu_rig_ep20.py (template Golu v2 + yellow bow-knot + scarf tail + worry rig), bunny_v2.svg.txt, mithu_src.txt, props22.mouse() (Chunmun).
+- HyperFrames skills applied: character acting (takes: anticipation → squash → new face → settle; offset parts; blinks every 3.2 s offset per character; idle breathing/head bob on the 0.5 s beat), motion (arrivals on long ease-outs, exits shorter, beat grid 120 bpm), sound (effects only on visible causes, −14 LUFS), captions/cards (bilingual card per key line, English brightening on the kids' take, one card at a time).
+- Camera: locked wide with a 1.15 world zoom (no punch-ins — Mithu sits top-left under the cards).
+- Props moved only by attr-transform tweens on groups that carry a transform attribute's wrapper pattern (#lad via ladto(), #mz via mzto(), #dbunny via bdash(), pieces via fly()). Frame-1 states are gsap.set.
+- `hyperframes check`: 0 errors on contracts; layout flagged a content_overlap on the frame-1 card's Devanagari descender box (ड्डू) vs its English line — visually separate on every snapshot (accepted); warnings = the loop card shown 0.4 s at the end (intentional loop) and #wz world-zoom overflow (intentional).
+- Snapshots: prod/10_qa_contact_full.jpg (every 1 s) + character crops a/b/c + Mithu crop; re-cropped after the QA fixes.
