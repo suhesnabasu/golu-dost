@@ -1,10 +1,10 @@
 {
  "dry_run": false,
- "ran_at": "2027-01-02T09:23:54.686800+00:00",
+ "ran_at": "2027-01-02T12:30:59.570040+00:00",
  "deleted": [],
  "scheduled_before": {
+  "Facebook": 8,
   "Instagram": 10,
-  "Facebook": 9,
   "YouTube": 1
  },
  "duplicates_skipped": [],
@@ -12,8 +12,8 @@
  "created": [],
  "refused": [],
  "scheduled_after": {
+  "Facebook": 8,
   "Instagram": 10,
-  "Facebook": 9,
   "YouTube": 1
  },
  "still_waiting": 253,
