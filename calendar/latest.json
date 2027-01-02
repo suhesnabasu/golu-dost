@@ -1,29 +1,22 @@
 {
- "dry_run": false,
- "ran_at": "2027-01-02T05:44:15.265888+00:00",
+ "dry_run": true,
+ "ran_at": "2027-01-02T07:07:13.518489+00:00",
  "deleted": [],
  "scheduled_before": {
-  "Instagram": 7,
+  "Instagram": 8,
   "Facebook": 8,
   "YouTube": 1
  },
  "duplicates_skipped": [],
- "missing_future": 250,
- "created": [
-  {
-   "channel": "Instagram",
-   "dueAt": "2027-01-03T11:30:00.000Z",
-   "video": "golu-worksheet-2027-01-03.jpg",
-   "id": "6b388eaf4ded4d9c9158e58f"
-  }
- ],
+ "missing_future": 255,
+ "created": [],
  "refused": [],
  "scheduled_after": {
   "Instagram": 8,
   "Facebook": 8,
   "YouTube": 1
  },
- "still_waiting": 249,
+ "still_waiting": 255,
  "next_waiting": [
   {
    "channel": "Facebook",
