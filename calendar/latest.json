@@ -1,26 +1,20 @@
 {
  "dry_run": false,
- "ran_at": "2027-01-02T05:31:58.898928+00:00",
+ "ran_at": "2027-01-02T05:44:15.265888+00:00",
  "deleted": [],
  "scheduled_before": {
   "Instagram": 7,
-  "Facebook": 7,
+  "Facebook": 8,
   "YouTube": 1
  },
  "duplicates_skipped": [],
- "missing_future": 248,
+ "missing_future": 250,
  "created": [
   {
    "channel": "Instagram",
-   "dueAt": "2027-01-03T07:30:00.000Z",
-   "video": "short_golu-ki-gaadiyan.mp4",
-   "id": "6b388bcf4ded4d9c9157f4e5"
-  },
-  {
-   "channel": "Facebook",
-   "dueAt": "2027-01-03T09:30:00.000Z",
-   "video": "story_mele-mein-kiska-oont.mp4",
-   "id": "6b388bd05871fb99d5d09a09"
+   "dueAt": "2027-01-03T11:30:00.000Z",
+   "video": "golu-worksheet-2027-01-03.jpg",
+   "id": "6b388eaf4ded4d9c9158e58f"
   }
  ],
  "refused": [],
@@ -29,13 +23,8 @@
   "Facebook": 8,
   "YouTube": 1
  },
- "still_waiting": 246,
+ "still_waiting": 249,
  "next_waiting": [
-  {
-   "channel": "Instagram",
-   "dueAt": "2027-01-03T11:30:00.000Z",
-   "video": "golu-worksheet-2027-01-03.jpg"
-  },
   {
    "channel": "Facebook",
    "dueAt": "2027-01-03T11:30:00.000Z",
@@ -59,7 +48,12 @@
   {
    "channel": "Instagram",
    "dueAt": "2027-01-04T07:30:00.000Z",
-   "video": "short_aankh-naak-kaan.mp4"
+   "video": "short_golu-ki-bus.mp4"
+  },
+  {
+   "channel": "Facebook",
+   "dueAt": "2027-01-04T07:30:00.000Z",
+   "video": "short_golu-ki-bus.mp4"
   }
  ]
 }

@@ -1,0 +1,59 @@
+{
+ "dry_run": false,
+ "ran_at": "2027-01-02T05:44:15.265888+00:00",
+ "deleted": [],
+ "scheduled_before": {
+  "Instagram": 7,
+  "Facebook": 8,
+  "YouTube": 1
+ },
+ "duplicates_skipped": [],
+ "missing_future": 250,
+ "created": [
+  {
+   "channel": "Instagram",
+   "dueAt": "2027-01-03T11:30:00.000Z",
+   "video": "golu-worksheet-2027-01-03.jpg",
+   "id": "6b388eaf4ded4d9c9158e58f"
+  }
+ ],
+ "refused": [],
+ "scheduled_after": {
+  "Instagram": 8,
+  "Facebook": 8,
+  "YouTube": 1
+ },
+ "still_waiting": 249,
+ "next_waiting": [
+  {
+   "channel": "Facebook",
+   "dueAt": "2027-01-03T11:30:00.000Z",
+   "video": "golu-worksheet-2027-01-03.jpg"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2027-01-03T14:00:00.000Z",
+   "video": "story_kahani-alice.mp4"
+  },
+  {
+   "channel": "Facebook",
+   "dueAt": "2027-01-03T14:00:00.000Z",
+   "video": "story_kahani-alice.mp4"
+  },
+  {
+   "channel": "Facebook",
+   "dueAt": "2027-01-04T04:30:00.000Z",
+   "video": "story_billi-ke-gale-mein-ghanti.mp4"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2027-01-04T07:30:00.000Z",
+   "video": "short_golu-ki-bus.mp4"
+  },
+  {
+   "channel": "Facebook",
+   "dueAt": "2027-01-04T07:30:00.000Z",
+   "video": "short_golu-ki-bus.mp4"
+  }
+ ]
+}
