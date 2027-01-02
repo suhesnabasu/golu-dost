@@ -1,35 +1,38 @@
 {
  "dry_run": false,
- "ran_at": "2027-01-02T02:04:49.086047+00:00",
+ "ran_at": "2027-01-02T05:06:06.389599+00:00",
  "deleted": [],
  "scheduled_before": {
-  "Instagram": 8,
-  "Facebook": 8,
+  "Facebook": 7,
+  "Instagram": 7,
   "YouTube": 1
  },
  "duplicates_skipped": [],
  "missing_future": 250,
- "created": [],
- "refused": [],
- "scheduled_after": {
-  "Instagram": 8,
-  "Facebook": 8,
-  "YouTube": 1
- },
- "still_waiting": 250,
- "next_waiting": [
+ "created": [
   {
    "channel": "Instagram",
    "dueAt": "2027-01-02T14:00:00.000Z",
-   "video": "story_kahani-panchatantra-hans-kachhua.mp4"
-  },
-  {
-   "channel": "Instagram",
-   "dueAt": "2027-01-03T07:30:00.000Z",
-   "video": "short_golu-ki-gaadiyan.mp4"
+   "video": "story_kahani-panchatantra-hans-kachhua.mp4",
+   "id": "6b3885bf6f411e80c7dd5a53"
   },
   {
    "channel": "Facebook",
+   "dueAt": "2027-01-03T07:30:00.000Z",
+   "video": "short_golu-ki-gaadiyan.mp4",
+   "id": "6b3885c0392b2fb2d3169150"
+  }
+ ],
+ "refused": [],
+ "scheduled_after": {
+  "Facebook": 8,
+  "Instagram": 8,
+  "YouTube": 1
+ },
+ "still_waiting": 248,
+ "next_waiting": [
+  {
+   "channel": "Instagram",
    "dueAt": "2027-01-03T07:30:00.000Z",
    "video": "short_golu-ki-gaadiyan.mp4"
   },
@@ -47,6 +50,16 @@
    "channel": "Facebook",
    "dueAt": "2027-01-03T11:30:00.000Z",
    "video": "golu-worksheet-2027-01-03.jpg"
+  },
+  {
+   "channel": "Instagram",
+   "dueAt": "2027-01-03T14:00:00.000Z",
+   "video": "story_kahani-alice.mp4"
+  },
+  {
+   "channel": "Facebook",
+   "dueAt": "2027-01-03T14:00:00.000Z",
+   "video": "story_kahani-alice.mp4"
   }
  ]
 }
